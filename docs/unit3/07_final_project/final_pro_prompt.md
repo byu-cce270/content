@@ -9,7 +9,7 @@ Do [Part 1: Design](final_pro_proposal.md) first. This page picks up where it le
 - **A working app,** built as the web app or desktop app your spec describes.
 - **Substance:** The app must do real work for its users, such as calculating, simulating, mapping, scheduling, tracking, or managing something. A page that only shows fixed information is not enough.
 - **A final spec** (`spec.md`) updated to match what you actually built, including the Design review and Validation plan sections from Part 1.
-- **Validation results:** A **Validation results** section in the spec showing each hand-worked case, the app's output, and whether they match, plus your property checks and edge cases.
+- **Validation results:** A **Validation results** section in the spec showing each validation case, the app's output, and whether they match, plus your property checks and edge cases.
 - **Documentation:** A `README.md` at the top of the repository with:
     - What the app does and who it is for
     - How to use it, with at least two screenshots
@@ -30,7 +30,7 @@ Keep working in the team repository the way you did in Part 1: pull at the start
 
 This is a team project, and we grade it that way:
 
-- **Every team member commits and prompts.** Graders will look at the commit history and the prompt log to see that each team member made their own commits and entered their own prompts throughout the project, from their own computer and GitHub account. A repository where one person made all of the commits will lose points, even if the whole team met together.
+- **Every team member commits and prompts.** You all work in the same repository, but each of you pushes to it from your own computer while signed in to your own GitHub account, so the history records who made each change. Graders will look at the commit history and the prompt log to see that each team member committed and prompted throughout the project. A repository where one person made all of the commits will lose points, even if the whole team met together.
 - **Every team member turns in their chats.** The chats in `chats/` show how each person worked with the agent. A team member with no chats loses points for the team.
 
 !!! warning "Work with your group"

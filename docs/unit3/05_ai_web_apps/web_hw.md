@@ -35,7 +35,7 @@ Adjust the overview and the stages until they match what you have in mind. Then 
 
 Choose one of the eight problems below and build it as a single-file web app, following the workflow from the [reading](web_read.md) and the [in-class exercise](web_class.md):
 
-1. Write a first draft of the spec, including a validation case you have worked by hand. It can be short and rough, like the starting specs in the [in-class exercise](web_class.md#beam-designer).
+1. Write a first draft of the spec, including a validation case with an expected answer you know is correct. It can be short and rough, like the starting specs in the [in-class exercise](web_class.md#beam-designer).
 2. Work through the spec with the agent, first the whole spec and then one section at a time, asking it questions as well as giving it instructions (see [Before You Start](#before-you-start))
 3. Have the agent write an overview of the app and suggest the build stages, then build one stage at a time, starting with a mockup, and test and commit each stage
 4. Validate it against your hand calculation
@@ -49,7 +49,7 @@ Your spec must have these seven sections, described in [Write a spec](web_read.m
 3. **Calculations** - the equations, rules, or logic the app uses (formulas, thresholds, lookup tables, how downloaded data is processed), with every variable and its units defined
 4. **Outputs** - what the app shows: numbers with units, tables, plots, and diagrams
 5. **Look and feel** - the layout, what the app shows when it first opens, and how it works on a phone
-6. **Validation** - at least one case worked by hand, with exact inputs and expected outputs
+6. **Validation** - at least one case with exact inputs, the expected outputs, and where those expected values came from
 7. **Out of scope** - what the app will not do
 
 Each problem lists the features the app must have and a validation check. Building the must-haves is only the start: you must also **design and add at least two features of your own**. Each problem lists a few ideas to get you thinking, but they are examples, not a menu. At least one of your features must be your own idea, not one from the list. Good features come from asking who would use the app and what else they would want it to do.
@@ -236,7 +236,7 @@ A bridge design game. Design a truss bridge across a 60 ft gap, then drive vehic
 Upload these three files to Learning Suite:
 
 1. `index.html` - your app
-2. `spec.md` - your final spec, including your validation case, your hand calculation, and the app's results
+2. `spec.md` - your final spec, including your validation case, the source of its expected values, and the app's results
 3. `prompts.md` - the prompt log the agent kept, which you have read and corrected
 
 Paste your GitHub Pages address (for example, `https://your-username.github.io/your-repo-name/`) in the Learning Suite submission comments.
@@ -245,7 +245,7 @@ Paste your GitHub Pages address (for example, `https://your-username.github.io/y
 
 |                                         **Items**                                          | **Amount** |  
 |:------------------------------------------------------------------------------------------:|:----------:|
-|      Spec has all seven sections, with the calculations or rules written out and a hand-worked validation case           |     4      |
+|      Spec has all seven sections, with the calculations or rules written out and a validation case           |     4      |
 |                         All must-have features work                                        |     8      |
 |   At least two features of your own design work and are described in the spec (one must be your own idea)   |     6      |
 |              Validation check passes and is documented in the spec                         |     5      |

@@ -101,5 +101,5 @@ Threads that run through all four sections:
 
 - **In-class apps.** The web in-class page offers three apps, and the instructor picks one: Beam Designer, Site Runoff, or Concrete Pour Planner. Each spec has a Look and feel section, which is what makes the agent's first build look professional. Prototypes built by an agent from each spec, with screenshots, are in the instructor repo at `keys/unit3/05_ai_web_apps/prototypes/`. The desktop in-class builds Beam Designer in Tkinter, and the agent checks it against the spec's validation cases.
 - **Will It Break?** moved to the web homework as Problem 8, with Build and Test modes added to fix the confusing layout of the first prototype.
-- **Spec, validate, commit.** Every assignment requires `spec.md` with a hand-worked validation case. The final project adds the agent design review and a validation plan.
+- **Spec, validate, commit.** Every assignment requires `spec.md` with a validation case whose expected values come from a source the student trusts: a hand calculation, a reference, or published data. The final project adds the agent design review and a validation plan.
 - **Prompt log.** `prompts.md` replaces the AI comment rule in the agent sections and the final project, with the same −50% penalty if it's missing.

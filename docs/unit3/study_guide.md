@@ -315,7 +315,7 @@ This section covers running Python on your own computer, tracking code with Git 
     2. **Write and review the spec with the agent**, with nothing built: check the whole spec first, then work through it one section at a time.
     3. **Build in stages**: plan the stages with the agent, build a mockup first, then build and test one stage at a time.
     4. Run the app and check for errors (the browser's developer console, or the terminal for Python).
-    5. **Validate** against a hand-worked case.
+    5. **Validate** against a case whose answer you know is correct.
     6. Commit after each stage that works, after reviewing the changes in Source Control.
     7. Add one feature at a time: work it out with the agent, update the spec, then build, test, and commit.
 * **Web Apps**: A single **index.html** file holds the HTML (content), CSS (appearance), and JavaScript (behavior). Publish it from a public repository with **GitHub Pages**.
@@ -707,7 +707,7 @@ d) apply
 
 9. You should use xlsxwriter when you need more control over the Excel output than pandas provides, such as applying custom cell formatting (colors, borders), writing formulas, creating charts, or inserting images.
 
-10. (1) Write a first draft of the spec describing the purpose, inputs, calculations, outputs, look and feel, a hand-worked validation case, and what is out of scope. (2) Work through the spec with the agent, with nothing built: first the whole spec, then one section at a time. (3) Have the agent build the app in stages, starting with a mockup, one stage at a time. (4) Run the app and check for errors. (5) Validate the app against the hand-worked case. (6) Review the changes and commit after each stage that works. (7) Add features one at a time, working each out with the agent and updating the spec first, then testing and committing after each one. Working in small steps makes it possible to understand what the agent did and to find what broke.
+10. (1) Write a first draft of the spec describing the purpose, inputs, calculations, outputs, look and feel, a validation case, and what is out of scope. (2) Work through the spec with the agent, with nothing built: first the whole spec, then one section at a time. (3) Have the agent build the app in stages, starting with a mockup, one stage at a time. (4) Run the app and check for errors. (5) Validate the app against the validation case. (6) Review the changes and commit after each stage that works. (7) Add features one at a time, working each out with the agent and updating the spec first, then testing and committing after each one. Working in small steps makes it possible to understand what the agent did and to find what broke.
 
 11. Method 1: Reshaping with .reshape(): x.reshape((5, 1)). Method 2: Slicing with np.newaxis: x[:, np.newaxis].
 

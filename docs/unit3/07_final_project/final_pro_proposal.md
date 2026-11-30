@@ -30,7 +30,7 @@ Your team chooses the problem. We recommend one from your major: civil engineeri
 
 - **A real user.** You can name who would use the app and what it helps them do.
 - **Substance.** The app does real work for its users, such as calculating, simulating, mapping, scheduling, tracking, or managing something. A page that only shows fixed information isn't enough.
-- **Checkable answers.** You can work at least three cases by hand or find them in a reference, so you can prove the app is right.
+- **Checkable answers.** You can get at least three cases with answers you know are correct, so you can prove the app is right. See [Plan the Validation](#step-5-plan-the-validation).
 - **The right size.** Your team can build a working first version in a week and spend the rest of the time improving and validating it. If you can't describe the first version in two sentences, narrow the problem.
 
 Before you go on, describe your problem to a TA or the instructor in a few sentences and get their approval. They will help you scale it up or down.
@@ -103,6 +103,11 @@ As a team, start with an outline of your idea in `spec.md`. Use the sections you
 
 Each section can start as a rough list. If your app schedules, tracks, or follows rules instead of calculating, put those rules under Calculations.
 
+!!! warning "Everyone works on the spec"
+    `spec.md` is the first thing your team builds together, and the commit history is how we see who built it. Every team member should write part of the spec and **commit and push their own work** from their own GitHub account. A spec with one person's name on every commit will lose teamwork points, even if the team talked it through together.
+
+    Commit and push often, in small pieces, rather than saving everything for the end. If two of you edit the same part of the spec at once, you will get a merge conflict. Don't untangle it by hand, and don't start over: your agent can read both versions, explain the difference, and combine them. See [When Two People Change the Same Lines](#when-two-people-change-the-same-lines).
+
 Then have the agent help you get the spec ready to build, the same way you did in the [web apps homework](../05_ai_web_apps/web_read.md#2-write-and-review-the-spec-with-the-agent):
 
 !!! prompt "Prompt"
@@ -119,6 +124,16 @@ Read the review as a team and decide which suggestions to take. You don't have t
 
 ## Step 5: Plan the Validation
 
+**Validation** means checking what your app produces against answers you already know are correct. A **validation case** is a set of inputs together with the output the app should give for them.
+
+You are not expected to solve these problems yourself. Take them from a source you trust:
+
+- A worked example in a textbook, a design manual, or a code handbook
+- A problem from a previous homework, exam, or class handout
+- Published data, a manufacturer's table, or a record from a real project
+
+What matters is that you know the answer is right and that you write down where it came from. If an expected value is wrong, the agent will happily build an app that matches it.
+
 Before you build, decide how you will prove the app's results are right, so you aren't tempted to accept whatever the app produces. The agent can do most of this. Ask it to draft the plan:
 
 !!! prompt "Prompt"
@@ -128,11 +143,11 @@ Before you build, decide how you will prove the app's results are right, so you 
 - **Property checks** are things that must be true even without an exact answer, such as totals adding up, or an output that should increase when an input increases.
 - **Edge cases** are inputs at the limits, such as zero, very large values, or missing data, and what the app should do with each.
 
-Your team's job is to check the test cases. Work each one by hand, or find it in a textbook, a manual, or a previous homework, and write down where each expected value came from. If an expected value is wrong, the agent will build the app to match it.
+Your team's job is to confirm the test cases. The agent can suggest them, but it cannot tell you whether its expected values are right. For each case, find a source you trust for the expected values, and record that source in the spec. Once the app runs, validating it is simply comparing what the app gives you against those numbers.
 
 ## Step 6: Plan the Teamwork
 
-Everyone on the team works on the app. That is the point of sharing a Git repository. Graders will check the commit history and the prompt log to see that every team member entered their own prompts and made their own commits, from their own computer and GitHub account, throughout the project.
+Everyone on the team works on the app. That is the point of sharing a Git repository: you all push to the same place, and because each of you is signed in to VS Code with your own GitHub account, the history shows who made each change. Graders will check the commit history and the prompt log to see that every team member prompted and committed throughout the project.
 
 Add a **Team workflow** section to the spec that says who is responsible for which features and other parts of the project.
 
@@ -146,7 +161,7 @@ Only one team member needs to turn in the design. Upload `spec.md` to Learning S
 |:-------------------------------------------------------------------------------:|:----------:|
 |  Spec: Purpose, Users, Inputs, Calculations, Outputs, Screens, Out of scope     |     10     |
 |                 Design review: suggestions and team decisions                   |     6      |
-|      Validation plan: 3+ hand-worked cases with sources, property checks, edge cases |  10     |
+|      Validation plan: 3+ validation cases with sources, property checks, edge cases |  10     |
 |                  Platform, structure, and team workflow                         |     4      |
 |                 <div style="text-align: right">**Total**</div>                  |   **30**   |
 
