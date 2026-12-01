@@ -1,6 +1,6 @@
-#  Final Project Design
+# Part 1: Design
 
-**Purpose:** Choose a problem, then design your app before you build it: set up your team's repository, write the spec, have the agent review it, and plan how you will prove the app's answers are right.
+**Purpose:** Choose a problem, then design your app before you build it: set up your team's repository, write the spec, have the agent review it, and plan how you will show the app works.
 
 Work with your [team](final_pro_class.md#your-team).
 
@@ -152,7 +152,7 @@ Before any code is written, ask the agent to critique your spec:
 !!! prompt "Prompt"
     Read spec.md and review the design. Don't write any code. Point out any problems and suggest improvements.
 
-Read the review as a team and decide which suggestions to take and which to ignore/delete. Iterate until you are happy with the spec. Then commit and push it.
+Read the review as a team and decide which suggestions to take. Iterate until you are happy with the spec. Then commit and push it.
 
 ## Step 5: Plan the Validation
 
@@ -180,7 +180,7 @@ Only one team member needs to turn in the design. Upload `spec.md` to Learning S
 |                                    **Item**                                     | **Amount** |
 |:-------------------------------------------------------------------------------:|:----------:|
 |  Spec: Purpose, Users, Inputs, Calculations, Outputs, Screens, Out of scope     |     10     |
-|                 Design review: suggestions and team decisions                   |     6      |
+| Design review: prompt logs show the team had the agent review the spec and acted on it |     6      |
 |      Validation plan: what will be tested, what should happen, and how you will check it |  10     |
 |                  Platform, structure, and team workflow                         |     4      |
 |                 <div style="text-align: right">**Total**</div>                  |   **30**   |

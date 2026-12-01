@@ -26,7 +26,7 @@ The build and the presentation are graded together as the 100-point final projec
 ## Things to Know Before You Start
 
 - **Choose the problem carefully.** It is the hardest part of the project. Read [Choosing a Problem](final_pro_design.md#step-1-choose-a-problem), and get a TA's or the instructor's approval for your problem before you write the spec.
-- **Design before you build.** Your spec asks for more than the homework specs did: who the users are, what each screen shows, the agent's design review and what you decided about it, and a validation plan, all before any code.
+- **Design before you build.** Your spec asks for more than the homework specs did: who the users are, what each screen shows, and a validation plan. Have the agent review it before any code.
 - **Teamwork is graded.** Your team shares **one** repository. Each of you works on your own computer, signed in to VS Code with your own GitHub account, and pushes to that shared repository, so every commit carries the name of whoever made it. Graders read the commit history and the prompt log to see that everyone contributed throughout the project, and each team member turns in their own agent chats. See [How Teamwork Is Graded](final_pro_project.md#how-teamwork-is-graded).
 - **Tell us early.** If you are having trouble working with a team member, tell your professor and the head TA as soon as possible, while there is still time to fix it.
 - **Everything is due before presentations start.** The whole project is due before the first presentation in your section, even if your team presents later.

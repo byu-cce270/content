@@ -1,4 +1,4 @@
-#  Final Project
+# Part 2: Final Project
 
 **Purpose:** As a team, design, build, validate, and present an app that solves a real problem, using an AI coding agent.
 
@@ -8,7 +8,7 @@ Do [Part 1: Design](final_pro_design.md) first. This page picks up where it leav
 
 - **A working app,** built as the web app or desktop app your spec describes.
 - **Substance:** The app must do real work for its users, such as calculating, simulating, mapping, scheduling, tracking, or managing something. A page that only shows fixed information is not enough.
-- **A final spec** (`spec.md`) updated to match what you actually built, including the Design review and Validation plan sections from Part 1.
+- **A final spec** (`spec.md`) updated to match what you actually built, including the Validation plan section from Part 1.
 - **Documentation:** A `README.md` at the top of the repository with:
     - What the app does and who it is for
     - How to use it, with at least two screenshots
@@ -70,7 +70,7 @@ To build the zip archive:
 |:-----------------------------------------------------------------------:|:---------------:|
 |        App works as described in the final spec, without bugs           |       16        |
 |            Substance: the real, useful work the app does                |       10        |
-|      Final spec, with design review and validation plan                 |       10        |
+|      Final spec, with validation plan                                   |       10        |
 | Validation: prompt logs and presentation show the team ran the validation plan and fixed what failed |       13        |
 |          README: description, usage, screenshots, how to run            |        6        |
 |                             Prompt log                                  |        5        |
