@@ -30,7 +30,7 @@ Your team chooses the problem. We recommend one from your major: civil engineeri
 
 - **A real user.** You can name who would use the app and what it helps them do.
 - **Substance.** The app does real work for its users, such as calculating, simulating, mapping, scheduling, tracking, or managing something. A page that only shows fixed information isn't enough.
-- **Checkable answers.** You can get at least three cases with answers you know are correct, so you can prove the app is right. See [Plan the Validation](#step-5-plan-the-validation).
+- **Checkable results.** You can name at least three cases where you know what the app should do, so you can show that it works. See [Plan the Validation](#step-5-plan-the-validation).
 - **The right size.** Your team can build a working first version in a week and spend the rest of the time improving and validating it. If you can't describe the first version in two sentences, narrow the problem.
 
 Before you go on, describe your problem to a TA or the instructor in a few sentences and get their approval. They will help you scale it up or down.
@@ -152,30 +152,26 @@ Before any code is written, ask the agent to critique your spec:
 !!! prompt "Prompt"
     Read spec.md and review the design. Don't write any code. Point out any problems and suggest improvements.
 
-Read the review as a team and decide which suggestions to take. You don't have to take any of them, but you need a reason for each one you reject. Update the spec, and add a section at the end called **Design review** that lists each suggestion and what you decided.
+Read the review as a team and decide which suggestions to take and which to ignore/delete. Iterate until you are happy with the spec. Then commit and push it.
 
 ## Step 5: Plan the Validation
 
-**Validation** means checking what your app produces against answers you already know are correct. A **validation case** is a set of inputs together with the output the app should give for them.
+**Validation** means checking that the app does what the spec says it should. A **validation case** is a set of inputs or actions, together with what the app should do with them. What a case looks like depends on the app:
 
-You are not expected to solve these problems yourself. Take them from a source you trust:
+- **Calculations and designs:** inputs and the correct answer, from a textbook example, a design manual, a previous homework, or published data
+- **Schedules, budgets, and trackers:** a small, realistic set of data, and the schedule, totals, or warnings the app should produce from it
+- **Maps and data viewers:** a known place or record, and what the app should show for it
+- **Games and simulations:** a situation, and what the rules in your spec say should happen next
 
-- A worked example in a textbook, a design manual, or a code handbook
-- A problem from a previous homework, exam, or class handout
-- Published data, a manufacturer's table, or a record from a real project
-
-What matters is that you know the answer is right and that you write down where it came from. If an expected value is wrong, the agent will happily build an app that matches it.
-
-Before you build, decide how you will prove the app's results are right, so you aren't tempted to accept whatever the app produces. The agent can do most of this. Ask it to draft the plan:
+The agent is good at finding cases worth testing. Ask it to draft the plan:
 
 !!! prompt "Prompt"
-    Read spec.md. Don't write any code. Add a Validation plan section with at least three test cases (exact inputs and expected outputs), property checks, and edge cases.
+    Read spec.md. Don't write any code. Add a Validation plan section with at least three validation cases, plus property checks and edge cases. For each case, say where the expected result comes from.
 
-- **Test cases** give exact inputs and the outputs the app must produce.
-- **Property checks** are things that must be true even without an exact answer, such as totals adding up, or an output that should increase when an input increases.
-- **Edge cases** are inputs at the limits, such as zero, very large values, or missing data, and what the app should do with each.
+- **Property checks** are things that must always be true, such as totals adding up, a schedule never booking the same crew twice, or a score never going below zero.
+- **Edge cases** are inputs at the limits, such as zero, very large values, missing data, or an empty list, and what the app should do with each.
 
-Your team's job is to confirm the test cases. The agent can suggest them, but it cannot tell you whether its expected values are right. For each case, find a source you trust for the expected values, and record that source in the spec. Once the app runs, validating it is simply comparing what the app gives you against those numbers.
+Read the plan as a team, check each expected result against its source, and change anything you disagree with. Once the app runs, the agent can run every case and report what the app did compared with what the plan says it should do.
 
 ## Step 6: Plan the Teamwork
 
