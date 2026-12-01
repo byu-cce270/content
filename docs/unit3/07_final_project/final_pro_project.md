@@ -9,14 +9,13 @@ Do [Part 1: Design](final_pro_design.md) first. This page picks up where it leav
 - **A working app,** built as the web app or desktop app your spec describes.
 - **Substance:** The app must do real work for its users, such as calculating, simulating, mapping, scheduling, tracking, or managing something. A page that only shows fixed information is not enough.
 - **A final spec** (`spec.md`) updated to match what you actually built, including the Design review and Validation plan sections from Part 1.
-- **Validation results:** A **Validation results** section in the spec with the outcome of each test in your validation plan.
 - **Documentation:** A `README.md` at the top of the repository with:
     - What the app does and who it is for
     - How to use it, with at least two screenshots
     - How to run it: the GitHub Pages address, or the packages to install and the command to start it
     - A report of how each team member contributed
     - Links to any outside resources and data sources you used
-- **A prompt log** (`prompts.md`) kept by the agent throughout the project, and read and corrected by the team
+- **Prompt logs** (`prompt-logs/`), one per team member, kept by the agent throughout the project
 - **Each team member's agent chats:** a `chats/` folder with every team member's exported conversations with the AI agent, in a file or subfolder named for that person (for example, `chats/jane-smith.md`). In VS Code, you can save a Copilot chat by opening the Command Palette and running **Chat: Export Chat...**.
 - **A GitHub repository** containing all of the above, with every team member added as a collaborator
 
@@ -72,7 +71,7 @@ To build the zip archive:
 |        App works as described in the final spec, without bugs           |       16        |
 |            Substance: the real, useful work the app does                |       10        |
 |      Final spec, with design review and validation plan                 |       10        |
-|                       Validation results                                |       13        |
+| Validation: prompt logs and presentation show the team ran the validation plan and fixed what failed |       13        |
 |          README: description, usage, screenshots, how to run            |        6        |
 |                             Prompt log                                  |        5        |
 |                     **Teamwork:**                                       |                 |
