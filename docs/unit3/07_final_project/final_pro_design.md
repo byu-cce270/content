@@ -4,7 +4,7 @@
 
 Work with your [team](final_pro_class.md#your-team).
 
-In the homework, you wrote a short spec, had the agent review it, and had the agent build from it. For a project several times larger, the same process needs more care at each step, and a validation plan written before any code. This part covers everything up to the code. [Part 2](final_pro_prompt.md#building-the-app) covers the build.
+In the homework, you wrote a short spec, had the agent review it, and had the agent build from it. For a project several times larger, the same process needs more care at each step, and a validation plan written before any code. This part covers everything up to the code. [Part 2](final_pro_project.md#building-the-app) covers the build.
 
 ## Step 1: Choose a Problem
 

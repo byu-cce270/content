@@ -26,6 +26,13 @@ markdown_extensions:
 
 theme: readthedocs
 
+plugins:
+  - search
+  - redirects:
+      redirect_maps:
+        unit3/07_final_project/final_pro_proposal.md: unit3/07_final_project/final_pro_design.md
+        unit3/07_final_project/final_pro_prompt.md: unit3/07_final_project/final_pro_project.md
+
 nav:
   - Home: index.md
   - Class Resources:
@@ -129,8 +136,8 @@ nav:
         - Homework: unit3/06_ai_desktop_apps/desktop_hw.md
     - Final Project:
         - In Class: unit3/07_final_project/final_pro_class.md
-        - "Part 1: Design": unit3/07_final_project/final_pro_proposal.md
-        - "Part 2: Final Project": unit3/07_final_project/final_pro_prompt.md
+        - "Part 1: Design": unit3/07_final_project/final_pro_design.md
+        - "Part 2: Final Project": unit3/07_final_project/final_pro_project.md
     - Unit 3 Study Guide: unit3/study_guide.md
   - Bonus Content:
     - Gspread: bonus/gspread/gspread_read.md

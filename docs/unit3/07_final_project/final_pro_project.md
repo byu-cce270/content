@@ -2,7 +2,7 @@
 
 **Purpose:** As a team, design, build, validate, and present an app that solves a real problem, using an AI coding agent.
 
-Do [Part 1: Design](final_pro_proposal.md) first. This page picks up where it leaves off: building the app from your spec as a team, presenting it, and turning it in. You will work with your [team](final_pro_class.md#your-team) in the repository you set up in Part 1.
+Do [Part 1: Design](final_pro_design.md) first. This page picks up where it leaves off: building the app from your spec as a team, presenting it, and turning it in. You will work with your [team](final_pro_class.md#your-team) in the repository you set up in Part 1.
 
 ## What Your Project Must Include
 
@@ -24,7 +24,7 @@ Do [Part 1: Design](final_pro_proposal.md) first. This page picks up where it le
 
 Have the agent build the app from your spec, the way you did in the homework. Build one feature at a time, run your validation cases after every change, and commit after each working step. Read the code the agent writes for the app's core logic, such as its calculations, cost totals, or scheduling rules. You are responsible for every line of it, and in your presentation you may be asked to explain any part of it.
 
-Keep working in the team repository the way you did in Part 1: pull at the start of [every work session](final_pro_proposal.md#every-work-session), push after every change that passes validation, and have the agent resolve any merge conflicts with your approval.
+Keep working in the team repository the way you did in Part 1: pull at the start of [every work session](final_pro_design.md#every-work-session), push after every change that passes validation, and have the agent resolve any merge conflicts with your approval.
 
 ## How Teamwork Is Graded
 
