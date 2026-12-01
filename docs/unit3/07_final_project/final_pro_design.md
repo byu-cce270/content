@@ -47,7 +47,7 @@ You have used `AGENTS.md` since the web apps section to have the agent keep your
 - Read spec.md before making any change.
 - Pull before starting work, and push after every change that passes validation.
 - Keep the app's layout and wording consistent with spec.md.
-- Rerun the tests in the validation plan in spec.md after every change.
+- Rerun the tests in the validation plan in spec.md after every change, and record the results in the Validation results section of spec.md.
 
 ## Prompt Logging (REQUIRED)
 

@@ -9,7 +9,7 @@ Do [Part 1: Design](final_pro_design.md) first. This page picks up where it leav
 - **A working app,** built as the web app or desktop app your spec describes.
 - **Substance:** The app must do real work for its users, such as calculating, simulating, mapping, scheduling, tracking, or managing something. A page that only shows fixed information is not enough.
 - **A final spec** (`spec.md`) updated to match what you actually built, including the Design review and Validation plan sections from Part 1.
-- **Validation results:** A `validation.md` file at the top of the repository showing each test in your validation plan, what the app did, and whether it passed.
+- **Validation results:** A **Validation results** section in the spec with the outcome of each test in your validation plan.
 - **Documentation:** A `README.md` at the top of the repository with:
     - What the app does and who it is for
     - How to use it, with at least two screenshots
