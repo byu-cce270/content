@@ -168,8 +168,8 @@ The agent is good at finding cases worth testing. Ask it to draft the plan:
 !!! prompt "Prompt"
     Read spec.md. Don't write any code. Add a Validation plan section with one or more validation cases for each main feature, plus property checks and edge cases. For each case, say where the expected result comes from.
 
-- **Property checks** are things that must always be true, such as totals adding up, a schedule never booking the same crew twice, or a score never going below zero.
-- **Edge cases** are inputs at the limits, such as zero, very large values, missing data, or an empty list, and what the app should do with each.
+- **Property checks** are rules that should hold no matter what the user does, such as totals matching the items listed, saving and reopening giving back the same data, a map and a table showing the same records, or a player never walking through a wall.
+- **Edge cases** are unusual inputs or actions, and what the app should do with each: a blank or missing value, a number that is negative or far too large, a duplicate entry, a file in the wrong format, no internet connection, or a user who clicks things in an unexpected order.
 
 Read the plan as a team, check each expected result against its source, and change anything you disagree with. Once the app runs, the agent can run every case and report what the app did compared with what the plan says it should do.
 
