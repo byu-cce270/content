@@ -9,7 +9,7 @@ Do [Part 1: Design](final_pro_design.md) first. This page picks up where it leav
 - **A working app,** built as the web app or desktop app your spec describes.
 - **Substance:** The app must do real work for its users, such as calculating, simulating, mapping, scheduling, tracking, or managing something. A page that only shows fixed information is not enough.
 - **A final spec** (`spec.md`) updated to match what you actually built, including the Design review and Validation plan sections from Part 1.
-- **Validation results:** A **Validation results** section in the spec showing each validation case, the app's output, and whether they match, plus your property checks and edge cases.
+- **Validation results:** A **Validation results** section in the spec showing each test in your validation plan, what the app did, and whether it passed.
 - **Documentation:** A `README.md` at the top of the repository with:
     - What the app does and who it is for
     - How to use it, with at least two screenshots
@@ -22,7 +22,7 @@ Do [Part 1: Design](final_pro_design.md) first. This page picks up where it leav
 
 ## Building the App
 
-Have the agent build the app from your spec, the way you did in the homework. Build one feature at a time, run your validation cases after every change, and commit after each working step. Read the code the agent writes for the app's core logic, such as its calculations, cost totals, or scheduling rules. You are responsible for every line of it, and in your presentation you may be asked to explain any part of it.
+Have the agent build the app from your spec, the way you did in the homework. Build one feature at a time, run the tests in your validation plan after every change, and commit after each working step. Read the code the agent writes for the app's core logic, such as its calculations, cost totals, or scheduling rules. You are responsible for every line of it, and in your presentation you may be asked to explain any part of it.
 
 Keep working in the team repository the way you did in Part 1: pull at the start of [every work session](final_pro_design.md#every-work-session), push after every change that passes validation, and have the agent resolve any merge conflicts with your approval.
 

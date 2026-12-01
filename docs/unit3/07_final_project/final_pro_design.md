@@ -47,7 +47,7 @@ You have used `AGENTS.md` since the web apps section to have the agent keep your
 - Read spec.md before making any change.
 - Pull before starting work, and push after every change that passes validation.
 - Units are US customary; label every number shown to the user.
-- Rerun the validation cases in spec.md after every change.
+- Rerun the tests in the validation plan in spec.md after every change.
 
 ## Prompt Logging (REQUIRED)
 
@@ -128,7 +128,7 @@ If a conflict happens anyway, don't try to untangle it by hand. Ask the agent:
 !!! prompt "Prompt"
     There is a merge conflict. Explain what my version and my teammate's version each do, and recommend how to combine them. Don't change anything until I approve.
 
-Read its explanation. If the two versions do different things that both matter, check with your teammate before you approve. Then have the agent resolve the conflict, rerun the validation cases (once you have code), commit, and push.
+Read its explanation. If the two versions do different things that both matter, check with your teammate before you approve. Then have the agent resolve the conflict, rerun the validation tests (once you have code), commit, and push.
 
 ## Step 3: Write the Spec
 
@@ -181,7 +181,7 @@ Only one team member needs to turn in the design. Upload `spec.md` to Learning S
 |:-------------------------------------------------------------------------------:|:----------:|
 |  Spec: Purpose, Users, Inputs, Calculations, Outputs, Screens, Out of scope     |     10     |
 |                 Design review: suggestions and team decisions                   |     6      |
-|      Validation plan: validation cases with sources, property checks, edge cases |  10     |
+|      Validation plan: what will be tested, what should happen, and how you will check it |  10     |
 |                  Platform, structure, and team workflow                         |     4      |
 |                 <div style="text-align: right">**Total**</div>                  |   **30**   |
 
