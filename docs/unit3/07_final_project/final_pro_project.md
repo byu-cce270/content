@@ -87,5 +87,4 @@ The following is not a part of the rubric, but specifies how you can lose points
 |:--------------------------------------------------------------------:|:----------:|
 |          Files not turned in before presentations start               |     10     |
 |                      File uploaded incorrectly                       |     10     |
-|                       No prompt log submitted                         |     50     |
 |     Not working with your group (taken off that team member's grade)  |     50     |
