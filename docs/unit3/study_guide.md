@@ -767,11 +767,11 @@ d) apply
 | **reshape()** | A NumPy method to change the shape of an array without changing its data. |
 | **Series** | The primary one-dimensional labeled array data structure in Pandas, capable of holding any data type. |
 | **Slicing** | A syntax for accessing subarrays or sub-series/dataframes. In NumPy, slices are views; in Pandas, slicing with explicit indices is inclusive of the endpoint. |
-| **Spec** | A written description of what an app should do, including its inputs, calculations, outputs, and validation cases. |
+| **Spec** | A written description of what an app should do, including its inputs, calculations or rules, outputs, and how it will be validated. |
 | **Split-Apply-Combine** | A pattern for data analysis where data is split into groups, a function is applied to each group, and the results are combined. It is the core concept of Pandas' groupby operation. |
 | **Tkinter** | Python's built-in library for building desktop apps with windows, buttons, and other widgets. |
 | **Ufunc** | Universal Function. A function that operates on NumPy arrays in an element-by-element fashion, supporting features like broadcasting and type casting. They are the key to fast, vectorized computation. |
-| **Validation** | Checking that a program's results are correct by comparing them to hand calculations, references, or known properties of the answer. |
+| **Validation** | Checking that an app does what its spec says it should, for example by comparing its results to known answers or confirming that it follows its rules. |
 | **Vectorization** | The process of replacing explicit for-loops with array expressions. In NumPy, this is achieved via ufuncs and leads to much faster execution. |
 | **View** | In NumPy, a slice of an array that does not have its own data. It is a "view" into the memory of the original array, so modifications to the view will affect the original. |
 | **xlsxwriter** | A Python library that allows you to write files in the Excel 2007+ XLSX file format, providing detailed control over formatting, charts, and other features. |
