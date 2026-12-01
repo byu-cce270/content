@@ -166,7 +166,7 @@ Read the review as a team and decide which suggestions to take and which to igno
 The agent is good at finding cases worth testing. Ask it to draft the plan:
 
 !!! prompt "Prompt"
-    Read spec.md. Don't write any code. Add a Validation plan section with validation cases that cover each main feature, plus property checks and edge cases. For each case, say where the expected result comes from.
+    Read spec.md. Don't write any code. Add a Validation plan section with one or more validation cases for each main feature, plus property checks and edge cases. For each case, say where the expected result comes from.
 
 - **Property checks** are things that must always be true, such as totals adding up, a schedule never booking the same crew twice, or a score never going below zero.
 - **Edge cases** are inputs at the limits, such as zero, very large values, missing data, or an empty list, and what the app should do with each.
