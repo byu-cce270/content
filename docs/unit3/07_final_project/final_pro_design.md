@@ -30,7 +30,7 @@ Your team chooses the problem. We recommend one from your major: civil engineeri
 
 - **A real user.** You can name who would use the app and what it helps them do.
 - **Substance.** The app does real work for its users, such as calculating, simulating, mapping, scheduling, tracking, or managing something. A page that only shows fixed information isn't enough.
-- **Checkable results.** You can name at least three cases where you know what the app should do, so you can show that it works. See [Plan the Validation](#step-5-plan-the-validation).
+- **Checkable results.** You can name cases where you know what the app should do, so you can show that it works. See [Plan the Validation](#step-5-plan-the-validation).
 - **The right size.** Your team can build a working first version in a week and spend the rest of the time improving and validating it. If you can't describe the first version in two sentences, narrow the problem.
 
 Before you go on, describe your problem to a TA or the instructor in a few sentences and get their approval. They will help you scale it up or down.
@@ -166,7 +166,7 @@ Read the review as a team and decide which suggestions to take and which to igno
 The agent is good at finding cases worth testing. Ask it to draft the plan:
 
 !!! prompt "Prompt"
-    Read spec.md. Don't write any code. Add a Validation plan section with at least three validation cases, plus property checks and edge cases. For each case, say where the expected result comes from.
+    Read spec.md. Don't write any code. Add a Validation plan section with validation cases that cover each main feature, plus property checks and edge cases. For each case, say where the expected result comes from.
 
 - **Property checks** are things that must always be true, such as totals adding up, a schedule never booking the same crew twice, or a score never going below zero.
 - **Edge cases** are inputs at the limits, such as zero, very large values, missing data, or an empty list, and what the app should do with each.
@@ -189,7 +189,7 @@ Only one team member needs to turn in the design. Upload `spec.md` to Learning S
 |:-------------------------------------------------------------------------------:|:----------:|
 |  Spec: Purpose, Users, Inputs, Calculations, Outputs, Screens, Out of scope     |     10     |
 |                 Design review: suggestions and team decisions                   |     6      |
-|      Validation plan: 3+ validation cases with sources, property checks, edge cases |  10     |
+|      Validation plan: validation cases with sources, property checks, edge cases |  10     |
 |                  Platform, structure, and team workflow                         |     4      |
 |                 <div style="text-align: right">**Total**</div>                  |   **30**   |
 
