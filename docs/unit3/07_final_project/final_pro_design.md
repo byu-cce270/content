@@ -145,11 +145,6 @@ Each section can start as a rough list. If your app schedules, tracks, or follow
 
     Commit and push often, in small pieces, rather than saving everything for the end. If two of you edit the same part of the spec at once, you will get a merge conflict. Don't untangle it by hand, and don't start over: your agent can read both versions, explain the difference, and combine them. See [When Two People Change the Same Lines](#when-two-people-change-the-same-lines).
 
-Then have the agent help you get the spec ready to build, the same way you did in the [web apps homework](../05_ai_web_apps/web_read.md#2-write-and-review-the-spec-with-the-agent):
-
-!!! prompt "Prompt"
-    Read spec.md. Don't write any code. Help us finish the spec so it's ready to build.
-
 ## Step 4: Have the Agent Review the Design
 
 Before any code is written, ask the agent to critique your spec:
