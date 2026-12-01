@@ -16,7 +16,6 @@ Do [Part 1: Design](final_pro_design.md) first. This page picks up where it leav
     - A report of how each team member contributed
     - Links to any outside resources and data sources you used
 - **Prompt logs** (`prompt-logs/`), one per team member, kept by the agent throughout the project
-- **Each team member's agent chats:** a `chats/` folder with every team member's exported conversations with the AI agent, in a file or subfolder named for that person (for example, `chats/jane-smith.md`). In VS Code, you can save a Copilot chat by opening the Command Palette and running **Chat: Export Chat...**.
 - **A GitHub repository** containing all of the above, with every team member added as a collaborator
 
 ## Building the App
@@ -30,7 +29,6 @@ Keep working in the team repository the way you did in Part 1: pull at the start
 This is a team project, and we grade it that way:
 
 - **Every team member commits and prompts.** You all work in the same repository, but each of you pushes to it from your own computer while signed in to your own GitHub account, so the history records who made each change. Graders will look at the commit history and the prompt log to see that each team member committed and prompted throughout the project. A repository where one person made all of the commits will lose points, even if the whole team met together.
-- **Every team member turns in their chats.** The chats in `chats/` show how each person worked with the agent. A team member with no chats loses points for the team.
 
 !!! warning "Work with your group"
     If you do not work with your group, **50% will be taken off your final project grade**. If you are having trouble working with a group member, tell your professor and the Head TA **as soon as possible**, not at the end of the project. We can help while there is still time to fix it.
@@ -62,7 +60,7 @@ To build the zip archive:
 4. Upload the resulting `.zip` file to the assignment in Learning Suite.
 
 !!! warning "Everything is due before presentations start"
-    The whole project is due **before the first presentation in your section starts**, even if your team presents later. That includes the `.zip` upload in Learning Suite, every team member's chats in `chats/`, and your final commits pushed to GitHub. Commits pushed after presentations start will not be graded.
+    The whole project is due **before the first presentation in your section starts**, even if your team presents later. That includes the `.zip` upload in Learning Suite and your final commits pushed to GitHub. Commits pushed after presentations start will not be graded.
 
 **Rubric:**
 
@@ -75,8 +73,7 @@ To build the zip archive:
 |          README: description, usage, screenshots, how to run            |        6        |
 |                             Prompt log                                  |        5        |
 |                     **Teamwork:**                                       |                 |
-|   Commit history and prompt log show every team member working throughout the project |    10        |
-|              Every team member's agent chats turned in                  |        5        |
+|   Commit history and prompt log show every team member working throughout the project |    15        |
 |           Report of each team member's contribution                     |        5        |
 |   Presentation and demo (5 of these points are for being present)      |       10        |
 |                             TA wow factor                               |       10        |
