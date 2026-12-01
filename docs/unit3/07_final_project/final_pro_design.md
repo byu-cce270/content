@@ -156,22 +156,14 @@ Read the review as a team and decide which suggestions to take and which to igno
 
 ## Step 5: Plan the Validation
 
-**Validation** means checking that the app does what the spec says it should. A **validation case** is a set of inputs or actions, together with what the app should do with them. What a case looks like depends on the app:
+**Validation** means showing that your app does what your spec says it should. Plan it before you build, so your team agrees on what "working" means for your app.
 
-- **Calculations and designs:** inputs and the correct answer, from a textbook example, a design manual, a previous homework, or published data
-- **Schedules, budgets, and trackers:** a small, realistic set of data, and the schedule, totals, or warnings the app should produce from it
-- **Maps and data viewers:** a known place or record, and what the app should show for it
-- **Games and simulations:** a situation, and what the rules in your spec say should happen next
-
-The agent is good at finding cases worth testing. Ask it to draft the plan:
+Ask the agent to draft the plan. It is good at finding things to test, including ways a user could break the app that you might not think of:
 
 !!! prompt "Prompt"
-    Read spec.md. Don't write any code. Add a Validation plan section with one or more validation cases for each main feature, plus property checks and edge cases. For each case, say where the expected result comes from.
+    Read spec.md. Don't write any code. Add a Validation plan section that lists how we will check that the app does what the spec says: what to test, what should happen, and how we will know it worked. Include tests that try to break it.
 
-- **Property checks** are rules that should hold no matter what the user does, such as totals matching the items listed, saving and reopening giving back the same data, a map and a table showing the same records, or a player never walking through a wall.
-- **Edge cases** are unusual inputs or actions, and what the app should do with each: a blank or missing value, a number that is negative or far too large, a duplicate entry, a file in the wrong format, no internet connection, or a user who clicks things in an unexpected order.
-
-Read the plan as a team, check each expected result against its source, and change anything you disagree with. Once the app runs, the agent can run every case and report what the app did compared with what the plan says it should do.
+Read the plan as a team. Make sure it covers everything the app is supposed to do, and change anything you disagree with. When the app runs, the agent can work through the plan and report what passed and what didn't.
 
 ## Step 6: Plan the Teamwork
 
