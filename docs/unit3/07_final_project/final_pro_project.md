@@ -71,7 +71,7 @@ To build the zip archive:
 |      Final spec, with validation plan                                   |       10        |
 | Validation: prompt logs and presentation show the team ran the validation plan and fixed what failed |       15        |
 |          README: description, usage, screenshots, how to run            |        6        |
-|                             Prompt log                                  |        5        |
+| Prompt logs: one per team member in `prompt-logs/`, complete through the project, in the required format (date and time, verbatim prompt, summary, files changed) |        5        |
 |                     **Teamwork:**                                       |                 |
 |   Commit history and prompt log show every team member working throughout the project |    10        |
 |           Report of each team member's contribution                     |        5        |
