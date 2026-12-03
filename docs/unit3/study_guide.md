@@ -1,4 +1,4 @@
-# Unit 3 Midterm Exam Study Guide
+# Unit 3 Final Exam Study Guide
 
 The final exam will be comprehensive, but will feature a significant amount of content from Unit 3. This study guide is designed to help you review and prepare for the Unit 3 content on the exam. It includes a summary of core concepts, a practice quiz with answers, and a glossary of key terms.
 
@@ -7,9 +7,20 @@ The final exam will be comprehensive, but will feature a significant amount of c
 
 ## Core Concepts Summary
 
-This section provides a detailed summary of the key concepts, procedures, and functions covered in the course materials.
-
 ### NumPy
+
+#### Chapter 4: Understanding Data Types in Python
+
+This chapter explains why NumPy arrays exist and how to create them.
+
+* **Core Idea**: A Python list can hold items of any type, so every item carries its own type information. A NumPy array holds items of one fixed type, which makes it much more compact and much faster for numerical work.
+* **Creating Arrays from Lists**: **np.array([1, 2, 3])** turns a list into an array. If the list mixes integers and floats, NumPy converts every item to the more general type (float). Use **dtype** to set the type yourself, e.g., **np.array([1, 2, 3], dtype='float32')**.
+* **Creating Arrays from Scratch**:
+    * **np.zeros(10)**, **np.ones((3, 5))**, **np.full((3, 5), 3.14)**: Arrays filled with a single value.
+    * **np.arange(0, 10, 2)**: Values from a start up to, but not including, a stop, with a given step: **[0 2 4 6 8]**.
+    * **np.linspace(0, 1, 5)**: A given number of evenly spaced values from a start to a stop, including the stop: **[0. 0.25 0.5 0.75 1.]**.
+    * **np.random.rand(5)**: Random values between 0 and 1. **np.random.randint(0, 10, 5)**: Random integers from 0 up to, but not including, 10.
+    * **np.eye(3)**: A 3x3 identity matrix.
 
 #### Chapter 5: The Basics of NumPy Arrays
 
@@ -54,17 +65,27 @@ This chapter covers vectorized operations and universal functions that make NumP
         * Unary ufuncs: Operate on a single input (e.g., **np.negative**, **np.abs**).
         * Binary ufuncs: Operate on two inputs (e.g., **np.add**, **np.multiply**).
 * **Available Ufuncs**:
-    * Array Arithmetic: Standard operators **+**, **-**, **\***, **/**, **//** , **\*\***, **%** are wrappers for ufuncs like **np.add**, **np.subtract**, etc.
+    * Array Arithmetic: Standard operators **+**, **-**, **\***, **/**, **//** , **\*\***, **%** are wrappers for ufuncs like **np.add**, **np.subtract**, etc. For example, **a + b** adds two arrays element by element, with no loop.
     * Absolute Value: **abs()** or **np.absolute()** (**np.abs**).
-    * Trigonometric Functions: **np.sin**, **np.cos**, **np.tan**, and their inverses (**np.arcsin**, etc.).
-    * Exponents and Logarithms: **np.exp** (e), **np.exp2** (2^x), **np.power** (general exponentiation), **np.log** (natural log), **np.log2**, **np.log10**. Specialized versions like **np.expm1** and **np.log1p** maintain precision for very small inputs.
-    * Specialized Ufuncs: Found in **scipy.special** (e.g., Gamma functions, error functions).
-* **Advanced Ufunc Features**:
-    * Specifying Output: The **out** argument allows you to specify an array where the result of the calculation is stored, saving memory by avoiding temporary arrays.
-    * Aggregations:
-        * **.reduce()**: Repeatedly applies an operation to the elements of an array until a single result remains (e.g., **np.add.reduce(x)** is equivalent to **np.sum(x)**).
-        * **.accumulate()**: Stores all intermediate results of the computation (e.g., **np.add.accumulate(x)** is equivalent to **np.cumsum(x)**).
-    * Outer Products: The **.outer()** method computes the output for all pairs of two different inputs, useful for creating tables like a multiplication table.
+    * Trigonometric Functions: **np.sin**, **np.cos**, **np.tan**, and their inverses (**np.arcsin**, etc.). They work in radians.
+    * Exponents and Logarithms: **np.exp** (e), **np.exp2** (2^x), **np.power** (general exponentiation), **np.log** (natural log), **np.log2**, **np.log10**.
+#### Chapter 7: Aggregations: min, max, and Everything in Between
+
+This chapter covers functions that summarize an array with a single number.
+
+* **Core Idea**: An aggregation computes one summary value, such as a sum, mean, or maximum. NumPy's aggregations are much faster than Python's built-in functions.
+* **Sum, Min, and Max**: **np.sum(x)**, **np.min(x)**, and **np.max(x)**, or the method forms **x.sum()**, **x.min()**, and **x.max()**. **np.sum** is much faster than Python's built-in **sum**.
+* **Multidimensional Aggregates**: By default, an aggregation covers the whole array. The **axis** argument names the dimension to collapse: **M.sum(axis=0)** sums each column, and **M.sum(axis=1)** sums each row.
+* **Other Aggregation Functions**: **np.mean**, **np.median**, **np.std** (standard deviation), **np.var**, **np.percentile**, **np.argmin** and **np.argmax** (the index of the smallest or largest value), and **np.any** and **np.all**.
+* **Missing Values**: NaN-safe versions such as **np.nansum** and **np.nanmean** ignore NaN values.
+#### Chapter 11: Sorting Arrays
+
+This chapter covers sorting values in an array.
+
+* **np.sort(x)**: Returns a sorted copy of **x** and leaves **x** unchanged. **x.sort()** sorts **x** in place.
+* **np.argsort(x)**: Returns the indices that would sort **x**. Use them to put a related array in the same order.
+* **Sorting Along Rows or Columns**: **np.sort(M, axis=0)** sorts each column, and **np.sort(M, axis=1)** sorts each row. Each row or column is sorted on its own, so values that were in the same row are no longer lined up.
+* **Partial Sorts**: **np.partition(x, k)** moves the k smallest values to the front, in no particular order.
 ### Matplotlib
 
 #### Chapter 15: Generating Data (and Plotting with Matplotlib)
@@ -82,7 +103,7 @@ This chapter introduces Matplotlib, Python's primary library for creating data v
     * Line Thickness: **linewidth** parameter in **ax.plot()**.
     * Titles and Labels: **ax.set_title()**, **ax.set_xlabel()**, **ax.set_ylabel()**. **fontsize** parameter controls text size.
     * Tick Marks: **ax.tick_params(labelsize=14)**.
-    * Styles: Use pre-defined styles for aesthetics: **plt.style.use('seaborn')**.
+    * Styles: Use pre-defined styles for aesthetics: **plt.style.use('seaborn-v0_8')**.
 * **Scatter Plots with scatter()**:
     * Plot a series of points: **ax.scatter(x_values, y_values, s=100)**. The **s** argument controls point size.
     * Custom Colors: Use the **color** argument with a color name (e.g., **'red'**) or an RGB tuple (e.g., **(0, 0.8, 0)**).
@@ -103,7 +124,7 @@ This chapter provides essential tips and conventions for working with Matplotlib
 * **Saving Figures**: The **fig.savefig('my_figure.png')** method saves the figure. The file format is inferred from the extension.
 * **Two Interfaces**:
     * MATLAB-style (State-based): Uses **plt** functions (**plt.plot**, **plt.subplot**) that act on the "current" active figure and axes. Convenient for simple plots.
-    * Object-oriented: Explicitly create and operate on Figure and Axes objects (**fig, ax = plt.subplots(); ax[0].plot(...)**). More powerful and flexible for complex plots.
+    * Object-oriented: Explicitly create and operate on Figure and Axes objects (**fig, ax = plt.subplots(2); ax[0].plot(...)**). More powerful and flexible for complex plots.
 #### Chapter 26: Simple Line Plots
 
 This chapter covers the fundamentals of creating and customizing line plots in Matplotlib.
@@ -170,11 +191,14 @@ This chapter covers adding text and annotations to plots for better communicatio
     * **xy**: The point to annotate (data coordinates).
     * **xytext**: The position of the text.
     * **arrowprops**: A dictionary controlling the arrow's appearance (e.g., **facecolor**, **shrink**, **arrowstyle**, **connectionstyle**). This is highly flexible but often requires manual tweaking.
+#### Bar Charts
+
+* **plt.bar(categories, values)** (or **ax.bar(...)**) draws a bar chart, which compares quantities across categories: **plt.bar(['A', 'B', 'C'], [1, 2, 3])**.
 ### Introduction to Pandas
 
 #### Chapter 13: Introducing Pandas Objects
 
-This chapter introduces the core data structures in Pandas: Series, DataFrame, and Index objects.
+This chapter introduces the two core data structures in Pandas: the Series and the DataFrame.
 
 * **Core Idea**: Pandas objects are like enhanced NumPy arrays where rows and columns are identified by labels instead of just integer indices.
 * **The Series Object**:
@@ -188,28 +212,28 @@ This chapter introduces the core data structures in Pandas: Series, DataFrame, a
     * As a NumPy Array: Can be seen as an analog of a 2D array. The **.values** attribute returns the underlying NumPy data.
     * As a Dictionary of Series: A collection of Series objects that share the same index. Indexing with a column name (**data['area']**) returns a Series.
     * Construction: Can be created from a single Series, a list of dictionaries, a dictionary of Series, a 2D NumPy array, or a NumPy structured array.
-* **The Index Object**:
-    * An object that holds the axis labels for Series and DataFrame objects.
-    * As an Immutable Array: Behaves like an array (supports indexing and slicing) but cannot be modified. This immutability makes it safe to share indices.
-    * As an Ordered Set: Supports set operations like intersection (**.intersection()**), union (**.union()**), and symmetric difference (**.symmetric_difference()**).
 #### Chapter 14: Data Indexing and Selection
 
-This chapter covers the various methods for selecting and accessing data in Pandas Series and DataFrames.
+This chapter covers selecting data from a DataFrame. (Read only the Data Selection in DataFrames section.)
 
-* **Selection in Series**:
-    * Acts like both a dictionary (using explicit index labels) and a NumPy array (using implicit integer indices).
-    * Slicing Quirk: When slicing with an explicit index (**data['a':'c']**), the final index is included. When slicing with an implicit index (**data[0:2]**), the final index is excluded.
-    * Indexers **loc** and **iloc**:
-        * **data.loc[...]**: Always refers to the explicit index.
-        * **data.iloc[...]**: Always refers to the implicit, Python-style integer index.
-* **Selection in DataFrame**:
-    * As a Dictionary: Indexing a single column name (**data['area']**) selects a Series. Attribute-style access (**data.area**) also works but can conflict with DataFrame methods.
-    * As a 2D Array:
-        * **data.iloc[...]**: Accesses data by implicit integer index for both rows and columns (**data.iloc[:3, :2]**).
-        * **data.loc[...]**: Accesses data by explicit index for rows and columns (**data.loc[:'Florida', :'pop']**).
-    * Additional Conventions:
-        * Slicing: Direct slicing (**data[1:3]**) refers to rows.
-        * Masking: Direct masking (**data[data.density > 120]**) is interpreted row-wise.
+* **As a Dictionary**: **data['area']** selects one column as a Series. Attribute-style access (**data.area**) also works, but it fails when the column name matches a DataFrame method. Assigning to a new name, as in **data['density'] = data['pop'] / data['area']**, adds a column.
+* **As a 2D Array**: **data.values** returns the underlying NumPy array, and **data.T** swaps the rows and columns.
+* **Indexers loc and iloc**:
+    * **data.iloc[...]**: Selects by integer position, Python-style, so the end of a slice is excluded: **data.iloc[:3, :2]** is the first three rows and first two columns.
+    * **data.loc[...]**: Selects by the explicit labels, and the end of a slice is included: **data.loc[:'Illinois', :'pop']**.
+    * A mask and a list of columns can be combined: **data.loc[data.density > 120, ['pop', 'density']]**.
+* **Additional Conventions**: Without an indexer, a slice selects rows (**data[1:3]**), and so does a mask (**data[data.density > 120]**).
+#### Working with DataFrames
+
+* **Reading Files**: **pd.read_csv('file.csv')** and **pd.read_excel('file.xlsx')**. For Excel files, **sheet_name** picks the sheet and **header** gives the row (zero-indexed) that holds the column names.
+* **Setting the Index**: **df.set_index('Name', inplace=True)** makes a column the row labels, so **df.loc['Bob']** selects Bob's row.
+* **New Columns**: Assign to a new column name: **df['New Income'] = df['Income'] * 1.10**. **pd.cut()** sorts values into labeled bins, and **df['Income'].apply(func)** applies a function to every value in a column.
+* **Filtering**: A condition inside the brackets selects rows: **df[df['Age'] > 30]**.
+* **Adding and Removing Rows**: **df.loc['Frank'] = [...]** adds a row. **df.drop('Alice', inplace=True)** removes one.
+* **Inspecting**: **df.head()** and **df.tail()** show the first and last 5 rows. **df.info()** lists each column's data type and number of non-null values. **df.describe()** gives the count, mean, standard deviation, min, max, and quartiles of each numeric column.
+* **Sorting**: **df.sort_values(by='Income', ascending=False)** sorts the rows by a column, largest first.
+* **Exporting**: **df.to_csv('data.csv')** and **df.to_excel('data.xlsx')**. Add **index=False** to leave the index out of the file.
+* **Plotting**: **df['Income'].plot()** draws a line plot, and **kind='bar'** or **kind='hist'** draws other types. Options such as **title**, **xlabel**, and **ylabel** label the plot. You can also pass columns to Matplotlib directly: **plt.scatter(df['Age'], df['Income'])**.
 ### Continuing with Pandas
 
 #### Chapter 18: Combining Datasets: concat and append
@@ -225,15 +249,12 @@ This chapter covers methods for combining multiple DataFrames or Series into a s
     * Concatenation with Joins: When concatenating DataFrames with different columns:
         * **join='outer'** (default): Creates a union of the columns, filling missing values with NaN.
         * **join='inner'**: Creates an intersection of the columns.
-* **The .append() Method**:
-    * A shortcut for **pd.concat(axis=0)**.
-    * It does not modify the original object but creates a new one.
-    * It is less efficient than a single concat call on a list of DataFrames.
+* **The .append() Method**: The book describes **df1.append(df2)**, but it was removed in pandas 2.0. Use **pd.concat([df1, df2])** instead.
 #### Chapter 19: Combining Datasets: merge and join
 
 This chapter covers database-style joins for combining DataFrames based on common keys.
 
-* **Core Idea**: **pd.merge** implements high-performance, in-memory, database-style joins based on relational algebra.
+* **Core Idea**: **pd.merge** combines two DataFrames by matching the values in a key column, like a database join.
 * **Categories of Joins**:
     * One-to-one: Each key appears exactly once in each DataFrame.
     * Many-to-one: A key appears multiple times in one DataFrame and once in the other.
@@ -263,73 +284,62 @@ This chapter covers aggregation operations and the powerful split-apply-combine 
     3. **Combine**: The results are merged into an output object.
 * **The GroupBy Object**:
     * **df.groupby('key')** returns a DataFrameGroupBy object, which is a special "view" of the DataFrame. No computation happens until an aggregation is applied (lazy evaluation).
-    * Supports column indexing (**.groupby('key')['column']**), iteration, and dispatching DataFrame/Series methods like **.describe()**.
-* **The "Apply" Step - Key Methods**:
-    * **.aggregate()**: Can take a string, function, list of functions, or a dictionary to compute multiple aggregations at once.
-    * **.filter()**: Drops data based on group properties. The provided function must return True or False for each group.
-    * **.transform()**: Returns a transformed version of the full data, with the same shape as the input (e.g., centering data by subtracting the group mean).
-    * **.apply()**: Applies an arbitrary function to each group. The function takes a DataFrame and can return a DataFrame, Series, or scalar.
-* **Specifying the Split Key**: Groups can be defined by a column name, a list or Series of the same length as the DataFrame, a dictionary mapping index values to group keys, or a function.
-### Python and Excel
+    * Column indexing: **df.groupby('key')['column']** selects one column from each group, e.g., **df.groupby('Type')['Cost'].sum()**.
+* **Grouping by Several Columns**: **df.groupby(['A', 'B']).sum()** groups by every combination of the two columns. The result has a two-level index.
+#### Missing Values (NaN)
 
-This section covers how to read and write Excel files using Pandas and the xlsxwriter library for advanced formatting.
+* **NaN** (Not a Number) marks a missing value. Deal with NaN values before you calculate with the data.
+* **df.isna()**: True wherever a value is missing.
+* **df.fillna(0)**: Replaces each NaN with a value.
+* **df.ffill()** and **df.bfill()**: Fill each NaN with the last valid value before it (forward fill) or the next valid value after it (backward fill).
+* **df.dropna()**: Removes every row that contains a NaN. **df.dropna(axis=1)** removes those columns instead.
+#### Dates and Times
 
-* **Reading Excel with Pandas**:
-    * **pd.read_excel('data.xlsx')**: Reads an Excel file into a DataFrame.
-    * Key Parameters:
-        * **sheet_name**: Specifies which sheet to read.
-        * **header**: Specifies the row to use as the header (zero-indexed).
-        * **usecols**: Specifies which columns to read (e.g., **'A:B'** or **[0, 1]**).
-* **Writing to Excel with Pandas**:
-    * **df.to_excel('output.xlsx', index=False)**: Writes a DataFrame to an Excel file.
-    * Key Parameters:
-        * **index=False**: Prevents writing the DataFrame index as a column.
-        * **sheet_name**: Specifies the name of the sheet to write to.
-* **The xlsxwriter Library**: A Python module for creating and formatting Excel files, offering more control than Pandas alone.
-    * Installation: **!pip install xlsxwriter**.
-    * Standalone Usage:
-        1. Create a workbook: **workbook = xlsxwriter.Workbook('output.xlsx')**.
-        2. Add a worksheet: **worksheet = workbook.add_worksheet()**.
-        3. Define formats: **header_format = workbook.add_format({'bold': True, ...})**.
-        4. Write data and formulas: **worksheet.write('A1', 'Name', header_format)**, **worksheet.write_formula(...)**.
-        5. Close the workbook: **workbook.close()**.
-    * Charts: Can create charts (**workbook.add_chart(...)**), configure them (**chart.add_series(...)**), and insert them into a worksheet (**worksheet.insert_chart(...)**).
-    * Usage with Pandas:
-        * Use xlsxwriter as the engine for Pandas' ExcelWriter to format a DataFrame written to Excel: **writer = pd.ExcelWriter('output.xlsx', engine='xlsxwriter')**.
-### Local Python, Git, and Agentic Coding
+* **pd.to_datetime(df['date'])**: Converts a column of date strings to datetime values, so Pandas can select, resample, and plot by date.
+* **df.set_index('date', inplace=True)**: Makes the dates the index, so **df.loc['2022-01-02']** selects one day and **df.loc['2022-01-02':'2022-01-05']** selects a range of days.
+* **pd.date_range(start='2022-01-01', end='2022-01-10')**: Creates a sequence of dates.
+* **df.resample('M').sum()**: Changes time-indexed data to a new frequency, such as daily to monthly, combining the values in each period. Other codes include **'D'** (daily), **'W'** (weekly), and **'H'** (hourly).
+### Using Python Locally
 
-This section covers running Python on your own computer, tracking code with Git and GitHub, and building apps with an AI coding agent.
-
-* **Running Python Locally**:
-    * Write code in a **.py** file and run it from the terminal: **python myfile.py** (**python3** on most Macs).
-    * Install packages once per computer with **pip install numpy pandas matplotlib**.
-    * Terminal basics: **cd folder** moves into a folder, **cd ..** moves up one, **ls** (Mac) or **dir** (Windows) lists files, and **Ctrl+C** stops a running program.
+* **Running Python Locally**: Write your code in a **.py** file, which is a plain text file, and run the whole file from the terminal: **python myfile.py** (**python3** on most Macs). Turn on file name extensions so a file you name **myfile.py** isn't secretly **myfile.py.txt**.
+* **Packages**: Colab comes with numpy, pandas, and matplotlib, but your computer doesn't. Install each package once per computer with **pip install numpy pandas matplotlib** (**pip3** on most Macs).
+* **VS Code**: An IDE (Integrated Development Environment) with a file browser, a code editor, a built-in terminal, a Source Control panel for Git, and AI coding agents.
+* **The Terminal**: Commands act on the folder the terminal is in, called the **working directory**. **pwd** shows it, **ls** (Mac) or **dir** (Windows) lists its files, **cd folder** moves into a folder, **cd ..** moves up one, **mkdir folder** makes a folder, and **Ctrl+C** stops a running program. Press Tab to finish a file or folder name. **No such file or directory** usually means you are in the wrong folder.
 * **Git and GitHub**:
-    * A **repository** is a project folder tracked by Git. A **commit** is a saved snapshot of the folder with a message describing the change.
-    * **Push** sends your commits to GitHub, **pull** downloads your teammates' commits, and **clone** downloads a copy of a repository for the first time.
-    * The basic workflow is **change, test, commit, push**. When an agent's change breaks something, discard it and you are back at your last commit.
-    * A **merge conflict** happens when two people change the same lines. Resolve it by choosing which version to keep (or combining them), then commit.
-    * A **branch** is a separate line of commits that is merged back into **main** through a **pull request**.
-* **The Agentic Coding Workflow**: Work in small steps. Asking the agent to do too much at once makes it hard to understand what it did and to find what broke.
-    1. Write a first draft of the **spec** (**spec.md**) with Purpose, Inputs, Calculations, Outputs, Look and feel, Validation, and Out of scope.
-    2. **Write and review the spec with the agent**, with nothing built: check the whole spec first, then work through it one section at a time.
-    3. **Build in stages**: plan the stages with the agent, build a mockup first, then build and test one stage at a time.
-    4. Run the app and check for errors (the browser's developer console, or the terminal for Python).
-    5. **Validate** against a case whose answer you know is correct.
-    6. Commit after each stage that works, after reviewing the changes in Source Control.
-    7. Add one feature at a time: work it out with the agent, update the spec, then build, test, and commit.
-* **Web Apps**: A single **index.html** file holds the HTML (content), CSS (appearance), and JavaScript (behavior). Publish it from a public repository with **GitHub Pages**.
-* **Desktop Apps**: Python apps with a graphical interface, built with **Tkinter** (which comes with Python) or alternatives such as CustomTkinter and PySide6. The agent writes the interface code; you manage the spec and the validation. The process is the same as for a web app, with a **Platform** section added to the spec.
-* **Managing a Larger Project**:
-    * Have the agent **check its own work**: run the validation cases and report expected versus actual values, and rerun the check after every change.
-    * Ask the agent to **suggest more validation cases**, including edge cases and property checks, with the expected values worked out from the equations in the spec.
-    * When a check fails, ask the agent to find out whether the app or the expected value is wrong.
-    * When changing existing code, name the files that matter, update the spec first, and review the changes in Source Control before committing.
+    * **Git** keeps a history of the changes in a project folder, called a **repository**. A **commit** is a saved snapshot of every file in the folder, with a message describing what changed.
+    * **GitHub** stores copies of repositories online. **Push** sends your commits to GitHub, **pull** brings down commits made from another computer, and **clone** downloads a copy of a repository for the first time.
+    * In VS Code's Source Control panel, **Initialize Repository** starts tracking a folder, **Publish Branch** puts it on GitHub, and **Sync Changes** pushes new commits.
+    * The workflow is **change, test, commit, push**. If a change breaks something, discard it and you are back at your last commit.
+    * On a team, pull at the start of every work session and push after every change that works.
+    * A **merge conflict** happens when two people change the same lines. Avoid them by agreeing on who works on what. If one happens, have the agent explain both versions and recommend how to combine them, and approve its plan before it changes anything.
+
+### Agentic Coding: Web Apps
+
+* **Coding Agents**: Copilot, Codex, and Claude Code read, write, and run code across a whole project.
+* **Web Apps**: A single **index.html** file holds the HTML (content), CSS (appearance), and JavaScript (behavior). **GitHub Pages** publishes it from a public repository, with **index.html** at the top level.
+* **AGENTS.md**: A file at the top of the project that the agent reads at the start of every conversation, so its rules work like instructions you give every time. Use it to have the agent keep a **prompt log** in **prompts.md**: each request, what the agent changed, and whether it worked.
+* **The Workflow**: Work in small steps. Asking the agent to do too much at once makes it hard to understand what it did and to find what broke.
+    1. Set up the project folder, with **AGENTS.md**, **spec.md**, **prompts.md**, and **index.html** at the top level.
+    2. Write a first draft of the **spec** (**spec.md**) with Purpose, Inputs, Calculations, Outputs, Look and feel, Validation, and Out of scope.
+    3. **Work through the spec with the agent**, with nothing built: the whole spec first, then one section at a time, then the whole spec again.
+    4. **Build in stages**: plan the stages with the agent, build a mockup first, then build and test one stage at a time.
+    5. Run the app and check for errors in the browser's developer console.
+    6. **Validate** against a case whose answer you know is correct.
+    7. Review the changes in Source Control and have the agent commit after each stage that works.
+    8. Add one feature at a time: work it out with the agent, update the spec, then build, test, and commit.
+
+### Agentic Coding: Desktop Apps
+
+* **Desktop Apps**: Python apps with their own windows, buttons, and plots, built with **Tkinter** (which comes with Python) or alternatives such as CustomTkinter and PySide6. The agent writes the interface code; you manage the spec and the validation.
+* **Same Process**: Follow the web app workflow. Ask the agent to update the spec for a Python desktop app using Tkinter, which adds a **Platform** section.
+* **The Agent Runs the Validation Cases**: Ask the agent to run the validation cases in the spec and report a table of expected versus actual values, and to rerun them after every change. A change that breaks something that used to work is one of the most common problems in agent-built code.
+* **More Cases**: The agent is good at finding cases worth testing, including edge cases and property checks. Ask it to suggest more and to work out their expected values from the spec's equations.
+* **Sharing**: GitHub Pages can't run a desktop app. Push the code to a GitHub repository with a **README.md** that says what the app does, which packages to install, and the command that starts it.
 
 
-## Midterm Practice Quiz
+## Practice Quiz
 
-Sample questions to help you prepare for the midterm exam. Answers are provided at the end of the quiz.
+Sample questions to help you prepare for the final exam. Answers are provided at the end of the quiz.
 
 **True/False Questions**
 
@@ -345,15 +355,15 @@ Sample questions to help you prepare for the midterm exam. Answers are provided 
 
 6. The pd.merge() function can only perform inner joins.
 
-7. The Pandas .append() method modifies the original DataFrame in place.
+7. By default, df.dropna() removes every row that contains a NaN value.
 
 8. To have an agent turn a web app into a desktop app, you change the spec to describe a desktop app and follow the same process.
 
-9. The xlsxwriter library can be used to write Excel formulas into cells.
+9. np.arange(0, 10, 2) includes the value 10.
 
 10. A GroupBy object in Pandas performs its calculations immediately upon creation.
 
-11. When slicing a Pandas Series with an explicit string index like series['a':'d'], the element at index 'd' is included in the result.
+11. When slicing a DataFrame by label with df.loc['a':'d'], the row labeled 'd' is included in the result.
 
 12. The plt.scatter function is less efficient for large datasets than plt.plot with a marker style.
 
@@ -371,7 +381,7 @@ b) ndim<br>
 c) size<br>
 d) dtype
 
-2. What is the output of np.add.reduce(np.arange(1, 5))?<br>
+2. What is the output of np.sum(np.arange(1, 5))?<br>
 a) array([1, 3, 6, 10])<br>
 b) 10<br>
 c) array([1, 2, 3, 4])<br>
@@ -425,17 +435,17 @@ b) .concat()<br>
 c) .groupby()<br>
 d) .describe()
 
-11. What does the .transform() method of a GroupBy object do?<br>
-a) It returns a single aggregated value per group.<br>
-b) It returns a transformed version of the full data with the same shape as the input.<br>
-c) It returns a boolean indicating whether each group should be kept.<br>
-d) It applies an arbitrary function and combines the results.
+11. For a 2D NumPy array M, what does M.sum(axis=0) return?<br>
+a) The sum of every value in M<br>
+b) The sum of each column<br>
+c) The sum of each row<br>
+d) A running total of the values
 
-12. To read only columns 'A' and 'C' from an Excel file into a Pandas DataFrame, you would use:<br>
-a) pd.read_excel('file.xlsx', cols=['A', 'C'])<br>
-b) pd.read_excel('file.xlsx', columns='A,C')<br>
-c) pd.read_excel('file.xlsx', usecols=['A', 'C'])<br>
-d) pd.read_excel('file.xlsx', header=['A', 'C'])
+12. Which code reads the sheet named 'data' from an Excel file into a DataFrame?<br>
+a) pd.read_excel('file.xlsx', sheet='data')<br>
+b) pd.read_excel('file.xlsx', sheet_name='data')<br>
+c) pd.read_csv('file.xlsx', sheet_name='data')<br>
+d) pd.read_excel('file.xlsx', header='data')
 
 13. Which Git operation downloads your teammates' latest commits from GitHub into your existing copy of the repository?<br>
 a) commit<br>
@@ -473,11 +483,11 @@ b) ax.transAxes<br>
 c) fig.transFigure<br>
 d) ax.transFigure
 
-19. Which library is specifically designed to create formatted Excel files with charts from Python?<br>
-a) pandas<br>
-b) numpy<br>
-c) xlsxwriter<br>
-d) openpyxl
+19. Which method fills each NaN with the last valid value above it in the same column?<br>
+a) df.fillna(0)<br>
+b) df.dropna()<br>
+c) df.ffill()<br>
+d) df.bfill()
 
 20. The agent reruns your validation cases after a change, and one case that used to pass now fails. What should you do?<br>
 a) Ask the agent to update the expected value to match the new result<br>
@@ -503,17 +513,17 @@ b) '--'<br>
 c) '..'<br>
 d) ':'
 
-24. A Pandas Index object is:<br>
-a) Mutable, like a Python list.<br>
-b) Immutable, like a Python tuple.<br>
-c) Only able to hold integers.<br>
-d) The same as a Python dictionary key set.
+24. Which NumPy function returns the indices that would sort an array?<br>
+a) np.sort<br>
+b) np.argsort<br>
+c) np.argmax<br>
+d) np.partition
 
-25. The agg and aggregate methods of a GroupBy object are:<br>
-a) Unrelated.<br>
-b) Aliases for the same method.<br>
-c) Used for filtering and transformation, respectively.<br>
-d) The former is for single aggregations, the latter for multiple.
+25. What does df.groupby('Type')['Cost'].sum() return?<br>
+a) The total of the Cost column<br>
+b) The total Cost for each Type<br>
+c) The number of rows of each Type<br>
+d) The DataFrame sorted by Type
 
 26. Which command saves a Matplotlib plot and trims whitespace from the edges?<br>
 a) fig.save('plot.png', trim=True)<br>
@@ -539,11 +549,11 @@ b) plt.axis('reversed')<br>
 c) plt.ylabel.reverse()<br>
 d) ax.set_ylim(reverse=True)
 
-30. In the "split-apply-combine" pattern, which method is used for dropping groups that don't meet a certain criteria?<br>
-a) aggregate<br>
-b) transform<br>
-c) filter<br>
-d) apply
+30. A DataFrame has daily dates as its index. What does df.resample('M').sum() do?<br>
+a) Sorts the rows by month<br>
+b) Adds up the values in each month<br>
+c) Keeps only the first day of each month<br>
+d) Converts the date strings to datetime values
 
 **Short Answer Questions**
 
@@ -563,13 +573,13 @@ d) apply
 
 8. Explain the purpose of the transform argument in Matplotlib's ax.text() function. Name one of the available transforms besides the default.
 
-9. When would you use the xlsxwriter library instead of Pandas' built-in to_excel() method?
+9. What is the difference between np.arange() and np.linspace()?
 
 10. Describe the steps of the workflow for building an app with an AI coding agent.
 
 11. How do you convert a 1D NumPy array x into a 2D column vector? Provide two different methods.
 
-12. What does it mean for a Pandas Index object to be "immutable"?
+12. What is the difference between df.fillna(0) and df.dropna()?
 
 13. If you concatenate two DataFrames that have duplicate indices, what are two ways pd.concat allows you to handle the duplicates?
 
@@ -583,9 +593,15 @@ d) apply
 
 18. What do the fig and ax variables represent after the call fig, ax = plt.subplots()?
 
-19. How do you save a Pandas DataFrame to a specific sheet named "Report" in an Excel file?
+19. Why would you convert a date column with pd.to_datetime() and make it the index of a DataFrame?
 
 20. In an ax.annotate call, what is the difference between the xy and xytext parameters?
+
+21. You run python myscript.py in the terminal and get "No such file or directory." What is the most likely cause, and how do you fix it?
+
+22. GitHub Pages can't run a desktop app. How do you share one?
+
+23. What is AGENTS.md, and how do we use it in this class?
 
 
 ---
@@ -607,15 +623,15 @@ d) apply
 
 6. False. pd.merge() can perform inner, outer, left, and right joins using the how parameter.
 
-7. False. The .append() method creates and returns a new DataFrame; it does not modify the original.
+7. True. df.dropna(axis=1) removes the columns that contain a NaN instead.
 
 8. True. Add a **Platform** section to the spec and describe a desktop window in **Look and feel**. The rest of the process doesn't change.
 
-9. True. xlsxwriter provides methods like write_formula() to insert Excel formulas.
+9. False. np.arange stops before the stop value, so it returns [0 2 4 6 8].
 
 10. False. A GroupBy object uses "lazy evaluation." No computation occurs until an aggregation or other method is called on it.
 
-11. True. Slicing with explicit indices in Pandas is inclusive of the endpoint.
+11. True. Slicing with loc uses the explicit labels and includes the endpoint. Slicing with iloc excludes it.
 
 12. True. plt.plot is more efficient because the marker properties are set once for the entire series, whereas plt.scatter can render each point individually.
 
@@ -629,7 +645,7 @@ d) apply
 
 1. c) size
 
-2. b) 10 (reduce performs a sum: 1+2+3+4=10).
+2. b) 10 (np.arange(1, 5) is [1 2 3 4], which stops before 5, and np.sum adds them: 1+2+3+4=10).
 
 3. b) pd.Series([1, 2, 3], index=['a', 'b', 'c'])
 
@@ -647,9 +663,9 @@ d) apply
 
 10. c) .groupby()
 
-11. b) It returns a transformed version of the full data with the same shape as the input.
+11. b) The sum of each column (axis=0 collapses the rows; axis=1 gives the sum of each row).
 
-12. c) pd.read_excel('file.xlsx', usecols=['A', 'C'])
+12. b) pd.read_excel('file.xlsx', sheet_name='data')
 
 13. c) pull (clone makes the first copy of a repository; pull updates an existing copy)
 
@@ -663,7 +679,7 @@ d) apply
 
 18. b) ax.transAxes
 
-19. c) xlsxwriter
+19. c) df.ffill() (forward fill; df.bfill() uses the next valid value below)
 
 20. c) Tell the agent which case failed and ask it to fix the app. The case passed before the change, so the change broke a calculation that used to work.
 
@@ -673,9 +689,9 @@ d) apply
 
 23. c) '..' (The dotted style is ':').
 
-24. b) Immutable, like a Python tuple.
+24. b) np.argsort
 
-25. b) Aliases for the same method.
+25. b) The total Cost for each Type
 
 26. c) fig.savefig('plot.png', bbox_inches='tight')
 
@@ -685,7 +701,7 @@ d) apply
 
 29. a) plt.ylim(1.2, -1.2) (Reversing the order of the arguments reverses the axis).
 
-30. c) filter
+30. b) Adds up the values in each month
 
 **Short Answer Answers**
 
@@ -705,13 +721,13 @@ d) apply
 
 8. The transform argument specifies the coordinate system to use for placing the text. Besides the default ax.transData (data coordinates), other options include ax.transAxes (coordinates relative to the axes bounding box) and fig.transFigure (coordinates relative to the figure).
 
-9. You should use xlsxwriter when you need more control over the Excel output than pandas provides, such as applying custom cell formatting (colors, borders), writing formulas, creating charts, or inserting images.
+9. np.arange(start, stop, step) uses a step size and stops before the stop value: np.arange(0, 10, 2) gives [0 2 4 6 8]. np.linspace(start, stop, num) gives a number of evenly spaced values and includes the stop value: np.linspace(0, 1, 5) gives [0. 0.25 0.5 0.75 1.].
 
-10. (1) Write a first draft of the spec describing the purpose, inputs, calculations, outputs, look and feel, a validation case, and what is out of scope. (2) Work through the spec with the agent, with nothing built: first the whole spec, then one section at a time. (3) Have the agent build the app in stages, starting with a mockup, one stage at a time. (4) Run the app and check for errors. (5) Validate the app against the validation case. (6) Review the changes and commit after each stage that works. (7) Add features one at a time, working each out with the agent and updating the spec first, then testing and committing after each one. Working in small steps makes it possible to understand what the agent did and to find what broke.
+10. (1) Set up the project folder, with an AGENTS.md that has the agent keep a prompt log. (2) Write a first draft of the spec describing the purpose, inputs, calculations, outputs, look and feel, a validation case, and what is out of scope. (3) Work through the spec with the agent, with nothing built: the whole spec, then one section at a time, then the whole spec again. (4) Have the agent build the app in stages, starting with a mockup, one stage at a time. (5) Run the app and check for errors. (6) Validate the app against the validation case. (7) Review the changes and have the agent commit after each stage that works. (8) Add features one at a time, working each out with the agent and updating the spec first, then testing and committing after each one. Working in small steps makes it possible to understand what the agent did and to find what broke.
 
 11. Method 1: Reshaping with .reshape(): x.reshape((5, 1)). Method 2: Slicing with np.newaxis: x[:, np.newaxis].
 
-12. "Immutable" means that once an Index object is created, its values cannot be changed. This ensures stability and safety when the index is shared across multiple DataFrames or Series.
+12. df.fillna(0) replaces each NaN with 0 and keeps every row. df.dropna() removes every row that contains a NaN, so the result can have fewer rows.
 
 13. (1) ignore_index=True: This will discard the original indices and create a new, default integer index for the result. (2) keys=['df1', 'df2']: This will create a hierarchical index (MultiIndex) that preserves the original indices under a new, higher-level label.
 
@@ -721,13 +737,19 @@ d) apply
 
 16. plt.colorbar() displays a color scale bar that shows the mapping between the values passed to the c argument of plt.scatter() and the colors rendered on the plot.
 
-17. It can suggest more cases that test every calculation, including edge cases and property checks such as symmetry, and work out their expected values from the equations in the spec. When a case fails, it can find out whether the app or the expected value is wrong.
+17. It can run the validation cases itself and report a table of expected versus actual values, and rerun them after every change to catch a change that breaks something that used to work. It can also suggest more cases, including edge cases and property checks you might not think of, and work out their expected values from the spec's equations.
 
 18. fig is an instance of plt.Figure, which is the top-level container for all plot elements. ax is an instance of plt.Axes, which is the actual plot area (the box with ticks, labels, etc.) where data is plotted.
 
-19. df.to_excel('filename.xlsx', sheet_name='Report', index=False)
+19. Dates read from a CSV or Excel file come in as strings. Once they are datetime values in the index, you can select a day or a range of days with loc (df.loc['2022-01-02':'2022-01-05']), resample the data to another frequency such as monthly, and plot against the dates.
 
 20. xy is a tuple (x, y) specifying the coordinate of the point to be annotated. xytext is a tuple (x, y) specifying the coordinate where the annotation text should be placed. An arrow is drawn from xytext to xy.
+
+21. The terminal is in a different folder from the file. Run pwd (or cd by itself in Command Prompt) to see the working directory, then cd into the folder that holds the file. If you're in the right folder, turn on file name extensions and check that the file isn't really named myscript.py.txt.
+
+22. Push the code to a GitHub repository with a README.md that says what the app does, which packages to install, and the command that starts it. Anyone who wants to use it clones the repository and runs it.
+
+23. AGENTS.md is a file at the top of the project that Copilot, Codex, and Claude Code read at the start of every conversation, so anything in it works like an instruction you give every time. We use it to have the agent keep a prompt log in prompts.md (each request, what it changed, and whether it worked) and to set project rules, such as where files go or to commit after each request.
 
 
 ---
@@ -738,10 +760,12 @@ d) apply
 | Term | Definition |
 | :--- | :--- |
 | **Agentic coding** | Building software by directing an AI coding agent, which reads, writes, and runs code across a project, while the programmer writes the spec and reviews and validates the results. |
+| **AGENTS.md** | A file at the top of a project that a coding agent reads at the start of every conversation, used for standing instructions such as keeping a prompt log. |
+| **Aggregation** | A calculation that summarizes many values with one, such as a sum, mean, or maximum (**np.sum**, **df.mean()**). |
 | **ax.annotate()** | A Matplotlib function for creating annotations, which consist of some text and an arrow, with flexible specification options. |
-| **Axes** | In Matplotlib, the object representing the plot area: a bounding box with ticks, grids, and labels that contains the plot elements. |
 | **ax.text()** | A Matplotlib function to place text at a particular x/y value on the axes. |
-| **Branch** | A separate line of commits in a Git repository that can be developed without affecting other work and later merged into the main branch. |
+| **Axes** | In Matplotlib, the object representing the plot area: a bounding box with ticks, grids, and labels that contains the plot elements. |
+| **Clone** | To download a copy of a GitHub repository to your computer for the first time. |
 | **Commit** | A saved snapshot of every file in a Git repository, with a message describing what changed. |
 | **DataFrame** | The primary two-dimensional, size-mutable, and potentially heterogeneous tabular data structure in Pandas, with labeled axes (rows and columns). |
 | **DataFrameGroupBy** | The object returned by a .groupby() operation in Pandas. It is a special view of the DataFrame poised to perform operations on groups but does no actual computation until an aggregation is applied. |
@@ -752,17 +776,21 @@ d) apply
 | **groupby** | A Pandas operation that involves splitting data into groups based on some criteria, applying a function to each group independently, and combining the results into a data structure. |
 | **GUI** | Graphical User Interface. The visual elements of a program (buttons, text boxes, etc.) that a user interacts with. |
 | **iloc** | An indexer in Pandas for purely integer-location based indexing for selection by position (implicit index). |
-| **Index** | A fundamental Pandas object that can be thought of as an immutable array or an ordered set, holding the axis labels for Series and DataFrame objects. |
+| **Index** | The labels for the rows of a Series or DataFrame. Make a column the index with **df.set_index()**. |
 | **loc** | An indexer in Pandas for label-based indexing, using the explicit index labels of the Series or DataFrame. |
 | **Matplotlib** | A popular and comprehensive mathematical plotting library in Python used for creating static, animated, and interactive visualizations. |
 | **Merge conflict** | A situation where two people changed the same lines of a file, so Git cannot combine the changes automatically. |
+| **NaN** | Not a Number. The value Pandas uses for a missing or empty entry. |
 | **np.concatenate()** | A NumPy function for joining a sequence of arrays along an existing axis. |
 | **np.newaxis** | A NumPy utility used to increase the dimension of an existing array by one dimension when used in slicing. |
 | **pd.concat()** | A Pandas function for combining Series or DataFrame objects along a particular axis with optional set logic (union or intersection) of the other axes. |
 | **pd.merge()** | A Pandas function for combining DataFrame objects using a database-style join operation based on common columns or indices. |
+| **pip** | Python's package manager. **pip install numpy** installs a package on your computer. |
 | **plt.scatter()** | A Matplotlib function that creates a scatter plot, which is highly flexible as the properties (size, color, etc.) of each individual point can be controlled. |
 | **plt.show()** | A Matplotlib command that starts an event loop and opens interactive windows to display all active figure objects. |
-| **Relational Algebra** | A formal set of rules for manipulating relational data, forming the conceptual foundation for database operations like joins, which are implemented in Pandas' pd.merge. |
+| **Prompt log** | A record, kept by the agent in **prompts.md**, of each request, what the agent changed, and whether it worked. |
+| **Pull** | To download commits from GitHub into your copy of a repository, such as a teammate's changes. |
+| **Push** | To send your commits from your computer to GitHub. |
 | **Repository** | A project folder whose history is tracked by Git. |
 | **reshape()** | A NumPy method to change the shape of an array without changing its data. |
 | **Series** | The primary one-dimensional labeled array data structure in Pandas, capable of holding any data type. |
@@ -770,8 +798,8 @@ d) apply
 | **Spec** | A written description of what an app should do, including its inputs, calculations or rules, outputs, and how it will be validated. |
 | **Split-Apply-Combine** | A pattern for data analysis where data is split into groups, a function is applied to each group, and the results are combined. It is the core concept of Pandas' groupby operation. |
 | **Tkinter** | Python's built-in library for building desktop apps with windows, buttons, and other widgets. |
-| **Ufunc** | Universal Function. A function that operates on NumPy arrays in an element-by-element fashion, supporting features like broadcasting and type casting. They are the key to fast, vectorized computation. |
+| **Ufunc** | Universal Function. A function that operates on NumPy arrays element by element, such as **np.add** or **np.sin**. Ufuncs are the key to fast, vectorized computation. |
 | **Validation** | Checking that an app does what its spec says it should, for example by comparing its results to known answers or confirming that it follows its rules. |
 | **Vectorization** | The process of replacing explicit for-loops with array expressions. In NumPy, this is achieved via ufuncs and leads to much faster execution. |
 | **View** | In NumPy, a slice of an array that does not have its own data. It is a "view" into the memory of the original array, so modifications to the view will affect the original. |
-| **xlsxwriter** | A Python library that allows you to write files in the Excel 2007+ XLSX file format, providing detailed control over formatting, charts, and other features. |
+| **Working directory** | The folder the terminal is in. Commands such as **python myfile.py** look for files there. |
