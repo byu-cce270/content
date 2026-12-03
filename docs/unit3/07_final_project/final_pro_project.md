@@ -48,19 +48,10 @@ Every team member must be present for the presentation. Being present is worth 5
 
 ## Turning in/Rubric
 
-Only one team member needs to turn in the project. That team member should upload **a single `.zip` archive** of your project folder to the assignment in Learning Suite, and paste the GitHub repository address (and the GitHub Pages address, for a web app) in the submission comments.
-
-To build the zip archive:
-
-1. Pull, so your copy has everyone's latest commits.
-2. Rename the project folder something like "(Your-Team-Name)-Final-Project".
-3. Compress the folder into a single `.zip` file:
-    - **Windows:** right-click the folder and choose **Send to | Compressed (zipped) folder**
-    - **Mac:** right-click the folder and choose **Compress "(Your-Team-Name)-Final-Project"**
-4. Upload the resulting `.zip` file to the assignment in Learning Suite.
+Only one team member needs to turn in the project. That team member should submit your GitHub repository's address (and the GitHub Pages address, for a web app) to the assignment in Learning Suite. We grade the project from the repository, so make sure every team member has pushed their final commits.
 
 !!! warning "Everything is due before presentations start"
-    The whole project is due **before the first presentation in your section starts**, even if your team presents later. That includes the `.zip` upload in Learning Suite and your final commits pushed to GitHub. Commits pushed after presentations start will not be graded.
+    The whole project is due **before the first presentation in your section starts**, even if your team presents later. That includes submitting the repository address in Learning Suite and pushing your final commits to GitHub. Commits pushed after presentations start will not be graded.
 
 **Rubric:**
 
@@ -86,5 +77,5 @@ The following is not a part of the rubric, but specifies how you can lose points
 |                     **Reasons for Points Lost**                      | **Amount** |  
 |:--------------------------------------------------------------------:|:----------:|
 |          Files not turned in before presentations start               |     10     |
-|                      File uploaded incorrectly                       |     10     |
+|              Repository address missing or incorrect                 |     10     |
 |     Not working with your group (taken off that team member's grade)  |     50     |
