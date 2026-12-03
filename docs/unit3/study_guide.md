@@ -116,21 +116,39 @@ Sample questions to help you prepare for the final exam. Answers are provided at
 
 3. `np.arange(0, 10, 2)` includes the value 10.
 
-4. A bar chart is the best choice for showing how two measured variables relate to each other.
+4. `np.linspace(0, 10, 5)` includes the value 10.
 
-5. `loc` selects rows by their labels, and `iloc` selects rows by their position.
+5. A bar chart is the best choice for showing how two measured variables relate to each other.
 
-6. A Pandas `groupby` works much like an Excel pivot table.
+6. A line's `label` appears on the plot only after you call `plt.legend()`.
 
-7. Dates read from an Excel or CSV file always arrive as dates, ready to use.
+7. You should call `plt.show()` before `plt.savefig()`.
 
-8. When you work through the spec with an agent, you should let it start building as soon as it understands the app.
+8. When you read a CSV file with `np.genfromtxt(..., dtype=str)`, the numbers come in as text and need to be converted before you plot them.
 
-9. To turn a web app into a desktop app, you change the spec to describe a desktop app and follow the same process.
+9. `loc` selects rows by their labels, and `iloc` selects rows by their position.
 
-10. GitHub Pages can run a Tkinter desktop app.
+10. `df['Condition'] == 'Critical'` by itself returns only the rows in critical condition.
 
-11. If an agent's change breaks the app, you can discard the change and go back to your last commit.
+11. A Pandas `groupby` works much like an Excel pivot table.
+
+12. `df.dropna()` removes every row that contains at least one missing value.
+
+13. Dates read from an Excel or CSV file always arrive as dates, ready to use.
+
+14. `pd.concat()` matches rows from two tables using a shared column.
+
+15. A `.py` file is a plain text file.
+
+16. You need to run `pip install numpy` every time you run a script that uses NumPy.
+
+17. When you work through the spec with an agent, you should let it start building as soon as it understands the app.
+
+18. To turn a web app into a desktop app, you change the spec to describe a desktop app and follow the same process.
+
+19. GitHub Pages can run a Tkinter desktop app.
+
+20. If an agent's change breaks the app, you can discard the change and go back to your last commit.
 
 **Multiple Choice Questions**
 
@@ -146,71 +164,173 @@ b) The member forces and the reactions<br>
 c) The external loads<br>
 d) The lengths of the members
 
-3. You need 500 evenly spaced x values from 0 to 10 for a smooth plot. Which function fits best?<br>
+3. `a = np.array([1, 2, 3])`. What is `a * 2`?<br>
+a) `[1, 2, 3, 1, 2, 3]`<br>
+b) `[2, 4, 6]`<br>
+c) `12`<br>
+d) An error
+
+4. You need 500 evenly spaced x values from 0 to 10 for a smooth plot. Which function fits best?<br>
 a) `np.arange`<br>
 b) `np.linspace`<br>
 c) `np.zeros`<br>
 d) `np.random.rand`
 
-4. You want to compare the number of bridges in each condition rating. Which plot type fits best?<br>
+5. `data` is a 2D NumPy array. What does `data[:, 1]` select?<br>
+a) The second row<br>
+b) Every row of the second column<br>
+c) The value in row 1, column 1<br>
+d) The first two columns
+
+6. You want to compare the number of bridges in each condition rating. Which plot type fits best?<br>
 a) Line plot<br>
 b) Bar chart<br>
 c) Scatter plot<br>
 d) Histogram
 
-5. You plot three streamflow sites on one graph. What tells the reader which line is which?<br>
+7. You want to show how concrete strength relates to cement content. Which plot type fits best?<br>
+a) Pie chart<br>
+b) Bar chart<br>
+c) Scatter plot<br>
+d) Line plot
+
+8. Which function makes a horizontal bar chart?<br>
+a) `plt.bar`<br>
+b) `plt.barh`<br>
+c) `plt.hist`<br>
+d) `plt.pie`
+
+9. You plot three streamflow sites on one graph. What tells the reader which line is which?<br>
 a) The title<br>
 b) A legend<br>
 c) Gridlines<br>
 d) The axis labels
 
-6. When is the object-oriented interface (`fig, ax = plt.subplots()`) most useful?<br>
+10. Which function adds text with an arrow pointing to the peak of a curve?<br>
+a) `plt.text`<br>
+b) `plt.annotate`<br>
+c) `plt.legend`<br>
+d) `plt.title`
+
+11. When is the object-oriented interface (`fig, ax = plt.subplots()`) most useful?<br>
 a) For any plot with a title<br>
 b) To put several plots in one figure<br>
 c) For bar charts<br>
 d) To save a plot to a file
 
-7. Which code keeps only the rows where Condition is 'Critical'?<br>
+12. You read a CSV file with `np.genfromtxt(..., dtype=str)`. What should you do to a column of numbers before you plot it?<br>
+a) Nothing<br>
+b) Convert it with `.astype(float)`<br>
+c) Sort it<br>
+d) Convert it with `.astype('datetime64')`
+
+13. Which code reads the sheet named 'Bridges' from `highway_data.xlsx`?<br>
+a) `pd.read_excel('highway_data.xlsx', sheet='Bridges')`<br>
+b) `pd.read_excel('highway_data.xlsx', sheet_name='Bridges')`<br>
+c) `pd.read_csv('highway_data.xlsx', sheet_name='Bridges')`<br>
+d) `pd.read_excel('Bridges')`
+
+14. Which code keeps only the rows where Condition is 'Critical'?<br>
 a) `df['Condition'] == 'Critical'`<br>
 b) `df[df['Condition'] == 'Critical']`<br>
 c) `df.loc['Critical']`<br>
 d) `df.sort_values('Critical')`
 
-8. You want to know how many intersections have each congestion level. Which method gives you that?<br>
+15. Which code keeps the rows with more than 1500 vehicles and a congestion level of 'High'?<br>
+a) `df[df['Vehicles'] > 1500 and df['Congestion'] == 'High']`<br>
+b) `df[(df['Vehicles'] > 1500) & (df['Congestion'] == 'High')]`<br>
+c) `df[df['Vehicles'] > 1500, df['Congestion'] == 'High']`<br>
+d) `df.loc['Vehicles' > 1500]`
+
+16. You want to know how many intersections have each congestion level. Which method gives you that?<br>
 a) `sum()`<br>
 b) `value_counts()`<br>
 c) `sort_values()`<br>
 d) `head()`
 
-9. What does `df.groupby('Borough')['Hours'].sum()` return?<br>
+17. You wrote a function `categorize_age(days)`. Which code uses it to make a new column?<br>
+a) `df['Category'] = categorize_age(df)`<br>
+b) `df['Category'] = df['Age'].apply(categorize_age)`<br>
+c) `df['Category'] = df.groupby(categorize_age)`<br>
+d) `df['Category'] = df['Age'].value_counts(categorize_age)`
+
+18. `names = {'Q': 'Queens', 'B': 'Brooklyn'}`. Which code adds a column with the full borough names?<br>
+a) `df['Borough'] = df['Code'].map(names)`<br>
+b) `df['Borough'] = df.rename(names)`<br>
+c) `df['Borough'] = df['Code'].value_counts(names)`<br>
+d) `df['Borough'] = df.groupby(names)`
+
+19. What does `df.groupby('Borough')['Hours'].sum()` return?<br>
 a) The total of the Hours column<br>
 b) The total hours for each borough<br>
 c) The number of rows for each borough<br>
 d) The table sorted by borough
 
-10. Which Pandas operation matches rows from two tables using a shared column, like a lookup in Excel?<br>
+20. Which code converts a column of date strings to dates?<br>
+a) `df['Date'].astype(str)`<br>
+b) `pd.to_datetime(df['Date'])`<br>
+c) `df.set_index('Date')`<br>
+d) `pd.date(df['Date'])`
+
+21. A DataFrame has dates as its index. Which code selects the rows from 2014 through 2017?<br>
+a) `df.loc['2014':'2017']`<br>
+b) `df.iloc['2014':'2017']`<br>
+c) `df['2014', '2017']`<br>
+d) `df.groupby('2014')`
+
+22. Which Pandas operation matches rows from two tables using a shared column, like a lookup in Excel?<br>
 a) `concat`<br>
 b) `merge`<br>
 c) `groupby`<br>
 d) `sort_values`
 
-11. Which Git operation brings your teammates' latest commits into your copy of the repository?<br>
+23. Which terminal command shows the folder you are in?<br>
+a) `ls`<br>
+b) `cd ..`<br>
+c) `pwd`<br>
+d) `pip`
+
+24. `python myscript.py` says the file doesn't exist. You are in the right folder, and the file shows up as `myscript.py`. What is the most likely cause?<br>
+a) Python isn't installed<br>
+b) The file is really named `myscript.py.txt`, and the extension is hidden<br>
+c) The file is too long<br>
+d) You need to `pip install` the file
+
+25. Which Git operation brings your teammates' latest commits into your copy of the repository?<br>
 a) commit<br>
 b) push<br>
 c) pull<br>
 d) clone
 
-12. To publish a web app with GitHub Pages, the file should be named:<br>
-a) app.html<br>
-b) main.js<br>
-c) index.html<br>
-d) README.md
+26. Which file does the agent read at the start of every conversation?<br>
+a) `spec.md`<br>
+b) `prompts.md`<br>
+c) `AGENTS.md`<br>
+d) `README.md`
 
-13. The agent reruns your validation cases after a change, and one case that used to pass now fails. What should you do?<br>
+27. Your web app's page is blank. Where do you look for the error?<br>
+a) The Source Control panel<br>
+b) The browser's developer console<br>
+c) `prompts.md`<br>
+d) The GitHub Pages settings
+
+28. Your app's answer doesn't match your hand calculation. What should you tell the agent?<br>
+a) "The answer is wrong."<br>
+b) What you entered, what you expected, what the app showed, and how you got your answer<br>
+c) To start over and rebuild the app<br>
+d) To delete the validation case
+
+29. The agent reruns your validation cases after a change, and one case that used to pass now fails. What should you do?<br>
 a) Ask the agent to change the expected value to match<br>
 b) Delete the case from the spec<br>
 c) Tell the agent which case failed and ask it to fix the app<br>
 d) Commit the change and fix it later
+
+30. To publish a web app with GitHub Pages, the file should be named:<br>
+a) app.html<br>
+b) main.js<br>
+c) index.html<br>
+d) README.md
 
 **Short Answer Questions**
 
@@ -224,19 +344,37 @@ d) Commit the change and fix it later
 
 5. What makes a plot easy to read?
 
-6. Why would you convert a date column from text to dates?
+6. How do you get x and y values you can plot from a CSV file read with `np.genfromtxt()`?
 
-7. Describe what `groupby` does, using an example.
+7. What is the difference between `loc` and `iloc`?
 
-8. A column has some missing values. What are two ways to handle them, and how do they differ?
+8. How do you keep only the rows of a DataFrame that meet a condition? Give an example.
 
-9. Describe the steps for building an app with an AI coding agent.
+9. What does `apply()` do? Give an example.
 
-10. Besides running the validation cases you wrote, how can an agent help you validate an app?
+10. Describe what `groupby` does, using an example.
 
-11. What is the prompt log, and why do we keep one?
+11. What is the difference between `concat` and `merge`?
 
-12. You run your script and get "No such file or directory." What is the most likely cause?
+12. A column has some missing values. What are two ways to handle them, and how do they differ?
+
+13. Why would you convert a date column from text to dates?
+
+14. How is running Python on your own computer different from running it in Colab?
+
+15. Describe the change, test, commit, push cycle. Why do commits matter even more when an agent writes the code?
+
+16. Describe the steps for building an app with an AI coding agent.
+
+17. Why do you tell the agent not to build anything while you work on the spec?
+
+18. Besides running the validation cases you wrote, how can an agent help you validate an app?
+
+19. What is the prompt log, and why do we keep one?
+
+20. GitHub Pages can't run a desktop app. How do you share one?
+
+21. How can a team avoid merge conflicts, and what should you do if one happens?
 
 
 ---
@@ -252,21 +390,39 @@ d) Commit the change and fix it later
 
 3. False. `arange` stops before the stop value, so it gives 0, 2, 4, 6, and 8.
 
-4. False. A scatter plot shows how two variables relate. A bar chart compares categories.
+4. True. `linspace` includes the stop value, so it gives 0, 2.5, 5, 7.5, and 10.
 
-5. True.
+5. False. A scatter plot shows how two variables relate. A bar chart compares categories.
 
-6. True. Both split the rows into groups and calculate a total, average, or count for each group.
+6. True.
 
-7. False. Dates often come in as text and need to be converted.
+7. False. Call `plt.savefig()` first. `plt.show()` clears the figure, so saving afterward gives a blank image.
 
-8. False. Tell the agent not to build anything until the spec is done. An agent that starts too early builds something you haven't finished deciding on.
+8. True. Convert them with `.astype(float)`.
 
-9. True. You add a Platform section to the spec and describe a desktop window.
+9. True.
 
-10. False. A desktop app runs on the user's own computer. You share it as a GitHub repository.
+10. False. It gives True or False for each row. Put it inside `df[...]` to keep the True rows.
 
-11. True.
+11. True. Both split the rows into groups and calculate a total, average, or count for each group.
+
+12. True.
+
+13. False. Dates often come in as text and need to be converted with `pd.to_datetime()`.
+
+14. False. `concat` stacks tables. `merge` matches rows on a shared column.
+
+15. True.
+
+16. False. You install a package once per computer.
+
+17. False. Tell the agent not to build anything until the spec is done. An agent that starts too early builds something you haven't finished deciding on.
+
+18. True. You add a Platform section to the spec and describe a desktop window.
+
+19. False. A desktop app runs on the user's own computer. You share it as a GitHub repository.
+
+20. True.
 
 **Multiple Choice Answers**
 
@@ -274,27 +430,61 @@ d) Commit the change and fix it later
 
 2. b) The member forces and the reactions
 
-3. b) `np.linspace`, because you choose the number of points.
+3. b) `[2, 4, 6]`. Multiplying a list by 2 repeats it, but multiplying an array by 2 multiplies each value.
 
-4. b) Bar chart
+4. b) `np.linspace`, because you choose the number of points.
 
-5. b) A legend
+5. b) Every row of the second column
 
-6. b) To put several plots in one figure
+6. b) Bar chart
 
-7. b) `df[df['Condition'] == 'Critical']`. Option a only gives True or False for each row.
+7. c) Scatter plot
 
-8. b) `value_counts()`
+8. b) `plt.barh`
 
-9. b) The total hours for each borough
+9. b) A legend
 
-10. b) `merge`
+10. b) `plt.annotate`
 
-11. c) pull
+11. b) To put several plots in one figure
 
-12. c) index.html
+12. b) Convert it with `.astype(float)`
 
-13. c) Tell the agent which case failed and ask it to fix the app. The case passed before, so the change broke something that used to work.
+13. b) `pd.read_excel('highway_data.xlsx', sheet_name='Bridges')`
+
+14. b) `df[df['Condition'] == 'Critical']`. Option a only gives True or False for each row.
+
+15. b) `and` doesn't work on whole columns. Use `&`, with each condition in parentheses.
+
+16. b) `value_counts()`
+
+17. b) `df['Category'] = df['Age'].apply(categorize_age)`
+
+18. a) `df['Borough'] = df['Code'].map(names)`
+
+19. b) The total hours for each borough
+
+20. b) `pd.to_datetime(df['Date'])`
+
+21. a) `df.loc['2014':'2017']`
+
+22. b) `merge`
+
+23. c) `pwd`
+
+24. b) The file is really named `myscript.py.txt`. Turn on file name extensions to see the full name.
+
+25. c) pull
+
+26. c) `AGENTS.md`
+
+27. b) The browser's developer console
+
+28. b) What you entered, what you expected, what the app showed, and how you got your answer. Often the agent finds a units problem or a wrong equation from that alone.
+
+29. c) Tell the agent which case failed and ask it to fix the app. The case passed before, so the change broke something that used to work.
+
+30. c) index.html
 
 **Short Answer Answers**
 
@@ -302,25 +492,43 @@ d) Commit the change and fix it later
 
 2. `arange` steps by a fixed amount and stops before the end value. `linspace` gives a set number of evenly spaced points and includes the end value.
 
-3. We wrote an equilibrium equation for each joint in the x and y directions. The coefficients of the unknowns went into a matrix, the loads went into a vector, and NumPy solved for the member forces and reactions.
+3. We wrote an equilibrium equation for each joint in the x and y directions. The coefficients of the unknowns went into a matrix, the loads went into a vector, and `np.linalg.solve()` solved for the member forces and reactions.
 
-4. Generate a set of x values along the beam, calculate the shear at each one (using the right equation for each part of the beam), and plot the shear against x.
+4. Generate a set of x values along the beam with `np.linspace()`, calculate the shear at each one (using the right equation for each part of the beam), and plot the shear against x.
 
 5. A title, axis labels with units, a legend when there is more than one line, readable tick labels, and annotations for important features.
 
-6. As text, dates can't be sorted by time or selected by range. Once they are dates, you can select a range of dates and group by year, month, or day of the week.
+6. Slice out each column you need, such as `data[:, 1]`, and convert it, with `.astype(float)` for numbers or `.astype('datetime64')` for dates. With `dtype=str`, everything comes in as text.
 
-7. `groupby` splits the rows into groups and calculates something for each group, like a pivot table. In the homework, we grouped paving jobs by community board and added up the work hours for each one.
+7. `loc` selects rows by their labels, such as `df.loc['Bob']`. `iloc` selects rows by their position, such as `df.iloc[0]` for the first row.
 
-8. You can fill each missing value with a number, such as 0, or drop the rows that have missing values. Filling keeps every row; dropping can leave fewer rows.
+8. Put a condition inside the brackets: `df[df['Condition'] == 'Critical']` keeps only the rows in critical condition. Combine conditions with `&` or `|`.
 
-9. Write a spec and work through it with the agent before anything is built. Build the app in stages, starting with a mockup. Check each stage, validate it against cases with known answers, and commit when it works. Then add features one at a time.
+9. `apply()` runs a function on every value in a column. In the homework, `df['Age (day)'].apply(categorize_age)` sorted each concrete sample into a strength category based on its age.
 
-10. It can run the validation cases after every change and report expected versus actual values, and it can suggest more cases you might not think of.
+10. `groupby` splits the rows into groups and calculates something for each group, like a pivot table. In the homework, we grouped paving jobs by community board and added up the work hours for each one.
 
-11. The prompt log is a file, kept by the agent, that records each request, what the agent changed, and whether it worked. It shows how the app was built.
+11. `concat` stacks tables that have the same columns, such as one year's data on top of another's. `merge` matches rows from two tables on a shared column, like a lookup in Excel.
 
-12. The terminal is in a different folder from the file.
+12. You can fill each missing value with a number, such as 0, using `fillna()`, or drop the rows that have missing values using `dropna()`. Filling keeps every row, and dropping can leave fewer rows.
+
+13. As text, dates can't be sorted by time or selected by range. Once they are dates, you can select a range of dates and group by year, month, or day of the week.
+
+14. In Colab, you run code one cell at a time, and the common packages are already installed. On your own computer, you write code in a `.py` file, run the whole file from the terminal, and install each package once with pip.
+
+15. You make a change, test that it works, commit it, and push it to GitHub. An agent can change many files in seconds. A commit after each step that works lets you see exactly what the agent changed and go back if a change breaks something.
+
+16. Write a spec and work through it with the agent before anything is built. Build the app in stages, starting with a mockup. Check each stage, validate it against cases with known answers, and commit when it works. Then add features one at a time.
+
+17. An agent that starts too early builds something you haven't finished deciding on. Finishing the spec first means the agent builds what you actually want.
+
+18. It can run the validation cases after every change and report expected versus actual values, and it can suggest more cases you might not think of.
+
+19. The prompt log is a file, kept by the agent, that records each request, what the agent changed, and whether it worked. It shows how the app was built.
+
+20. Push the code to a GitHub repository with a README that says what the app does, which packages to install, and how to start it. Anyone who wants to use it clones the repository and runs it.
+
+21. Agree on who works on what, pull at the start of every work session, and push after every change that works. If a conflict happens, have the agent explain both versions and recommend how to combine them, and approve its plan before it changes anything.
 
 
 ---
