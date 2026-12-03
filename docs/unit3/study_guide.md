@@ -5,184 +5,103 @@ The final exam is comprehensive, but a large share of it covers Unit 3. This gui
 !!! Note
     This study guide is not exhaustive. Be sure to review the course reading content, in-class exercises, homework assignments, and any additional materials provided by your instructor.
 
-## Core Concepts Summary
+## NumPy
 
-### NumPy
+NumPy is Python's library for arrays of numbers. We used it to generate data for plots and to solve for the forces in a truss.
 
-NumPy is Python's library for working with arrays of numbers. An array looks like a list, but it is built for math: you can do arithmetic on a whole array in one step, and NumPy comes with the math, statistics, and linear algebra functions that engineering calculations need. We used it to generate data for plots and to solve for the forces in a truss.
+**Arrays and vectorization.** `np.array()` turns a list into an array. Math on an array applies to every value at once: `a + 3` adds 3 to every item and `a + b` adds two arrays item by item, with no loop. This **vectorization** is much faster than a loop. NumPy functions such as `np.sin()` and `np.mean()` also work on whole arrays. The trig functions use radians.
 
-#### Arrays and Vectorization
+**Sequences.** `np.arange(0, 10, 2)` steps by 2 and stops before 10 (0, 2, 4, 6, 8). `np.linspace(0, 10, 5)` gives 5 evenly spaced values and includes 10. Use `linspace` when you need a set number of points, such as for a smooth plot.
 
-`np.array()` turns a list into an array, and you access the items and slices of an array the same way you do with a list.
+**Rows and columns.** A 2D array is like a table. `data[:, 1]` is the second column, which is how we pulled x and y values out of CSV data.
 
-Math is where arrays differ from lists. Adding 3 to every item in a list takes a loop, but with an array, `a + 3` does it in one step, and `a + b` adds two arrays item by item. This is called **vectorization**. Vectorized code is shorter and much faster, because NumPy does the work in compiled code instead of running Python one item at a time. In class, adding two arrays of a million numbers took about 1.5 milliseconds with NumPy and about 600 milliseconds with a loop.
+**Solving equations.** `np.linalg.solve(A, b)` solves the linear system $Ax = b$. For the truss, each row of A held the equilibrium equation for one joint in one direction, x held the unknown member forces and reactions, and b held the loads.
 
-NumPy's functions work the same way. `np.sin(a)` takes the sine of every value in `a`, and `np.mean(a)`, `np.max(a)`, and `np.sum(a)` summarize the whole array with one number. The trig functions use radians, so convert angles in degrees by multiplying by `np.pi / 180`.
+## Matplotlib
 
-#### Creating Sequences
+Matplotlib is Python's main plotting library. We used it to plot equations, such as shear and moment diagrams, and real data from CSV files, such as streamflow and temperatures.
 
-You often need a sequence of numbers, such as the x values for a plot. `np.arange(start, stop, step)` steps by a fixed amount and stops before the stop value, so `np.arange(0, 10, 2)` gives 0, 2, 4, 6, and 8. `np.linspace(start, stop, num)` gives a set number of evenly spaced values and includes the stop value, so `np.linspace(0, 10, 5)` gives 0, 2.5, 5, 7.5, and 10. Use `linspace` when you care how many points you get, such as 500 points for a smooth curve. NumPy can also make arrays of zeros, ones, or random numbers, which are handy as starting points or test data.
-
-#### Rows and Columns
-
-An array can have rows and columns, like a table. `data[2, 1]` is the value in row 2, column 1 (counting from 0), and `data[:, 1]` is the whole second column. We used this to pull the x and y values out of CSV data before plotting them.
-
-#### Solving Systems of Equations
-
-Many engineering problems come down to a set of linear equations that must be solved together. In matrix form, the equations are $Ax = b$, where A holds the coefficients, x holds the unknowns, and b holds the known values. `np.linalg.solve(A, b)` returns x.
-
-We used this to analyze a truss. Summing the forces in the x and y directions at each joint (the method of joints) gives one equation for each joint in each direction. Each row of A holds the coefficients of one equation, with a column for each unknown member force and reaction, and b holds the loads. Putting the setup in a function let us solve the truss again for different angles and loads.
-
-### Matplotlib
-
-Matplotlib is Python's main plotting library. It plots arrays and DataFrame columns as line plots, scatter plots, bar charts, pie charts, and histograms. We used it to plot equations, such as shear and moment diagrams, and real data from CSV files, such as streamflow, temperature, and traffic counts.
-
-#### Making a Plot
-
-Most of our plots used the simple `plt` interface, where each command adds to the current plot:
+**Making a plot.** Most of our plots used the simple `plt` interface, where each command adds to the current plot:
 
 ```python
 plt.plot(dates, highs, label='High')
 plt.plot(dates, lows, label='Low')
-plt.title('Pasadena Temperatures, 2013-2014')
+plt.title('Pasadena Temperatures')
 plt.xlabel('Date')
 plt.ylabel('Temperature (°F)')
 plt.legend()
-plt.grid(True)
 plt.show()
 ```
 
-Each `plt.plot()` call adds a line, and each line's `label` shows up in the legend. `plt.show()` displays the finished plot.
+**Choosing a plot type.** A line plot (`plt.plot`) shows change over time or distance, a scatter plot (`plt.scatter`) shows how two variables relate, a bar chart (`plt.bar` or `plt.barh`) compares categories, a pie chart (`plt.pie`) shows parts of a whole, and a histogram (`plt.hist`) shows how values are spread out.
 
-#### Choosing a Plot Type
+**Making a plot readable.** Add a title, axis labels with units, and a legend when there is more than one line. Gridlines and rotated date labels (`plt.xticks(rotation=45)`) also help, and `plt.annotate()` adds text and an arrow to point out a feature such as a peak.
 
-Pick the plot that fits the question. A line plot (`plt.plot`) shows how a value changes over time or distance, such as streamflow over a month. A scatter plot (`plt.scatter`) shows how two variables relate, such as concrete strength and cement content. A bar chart (`plt.bar`, or `plt.barh` for horizontal bars) compares categories, such as construction spending by type. A pie chart (`plt.pie`) shows the parts of a whole, and a histogram (`plt.hist`) shows how values are spread out.
+**Two interfaces.** The `plt` interface works on the current plot and is simplest for a single plot. The object-oriented interface names each plot, as in `fig, ax = plt.subplots(2)`, which makes it easier to put several plots in one figure.
 
-#### Making a Plot Readable
+**Plotting data from a file.** `np.genfromtxt()` reads a CSV file as an array of text. Slice out the columns you need and convert them with `.astype(float)` for numbers or `.astype('datetime64')` for dates before you plot them.
 
-Give every plot a title, label both axes with units, and add a legend when there is more than one line, so the plot makes sense to someone who didn't make it. Gridlines make values easier to read, and rotating crowded date labels with `plt.xticks(rotation=45)` keeps them from overlapping. An annotation (`plt.annotate()`) puts text and an arrow on a point of interest, such as the peak dissolved oxygen in Utah Lake, and `plt.fill_between()` shades the area under a curve.
+**Plotting an equation.** Make x values with `np.linspace()`, calculate y at each one, and plot y against x. For the piecewise shear and moment diagrams, a loop with `if` and `elif` picked the right equation for each part of the beam.
 
-#### Two Interfaces
+**Saving a plot.** `plt.savefig('plot.png')` saves the figure to a file. Call it before `plt.show()`, which clears the figure.
 
-The `plt` interface above acts on whatever plot is current, which keeps simple plots simple. The object-oriented interface gives each plot a name instead: `fig, ax = plt.subplots(2)` makes a figure with two plots, and `ax[0].plot(...)` and `ax[1].plot(...)` draw on each one. That makes it the better choice when one figure holds several plots.
+## Pandas
 
-#### Plotting Data from a File
+Pandas is Python's library for tables of data, much like Excel. We used it to read engineering data from Excel files, clean it up, summarize it, and plot it.
 
-In class and in the homework, we read CSV files with `np.genfromtxt()`, which loads the whole file as an array of text. From there, slice out the columns you need and convert them, with `.astype(float)` for numbers and `.astype('datetime64')` for dates. Without the conversion, Matplotlib treats the values as text labels and can't place them on a numeric or time scale.
+**DataFrames and Series.** A **DataFrame** is a table with labeled rows and columns, and each column is a **Series**. The row labels are the **index**. `set_index()` makes a column the index, so you can look up rows by name or date.
 
-#### Plotting an Equation
+**Reading and exploring data.** `pd.read_excel()` reads one sheet of a workbook, and `pd.read_csv()` reads a CSV file. Before you analyze the data, look at it with `head()`, `shape` (the number of rows and columns), and `describe()` (summary statistics).
 
-To plot an equation, make an array of x values, calculate y at each one, and plot y against x. For the shear and moment diagrams, `np.linspace(0, L, 500)` made 500 points along the beam. Shear is a piecewise function, with a different equation for each part of the beam, so we looped over the x values and used `if` and `elif` to pick the right equation at each point.
-
-#### Saving a Plot
-
-`plt.savefig('plot.png')` saves the figure as an image file. Call it before `plt.show()`, because the figure is cleared once it's shown.
-
-### Pandas
-
-Pandas is Python's library for working with tables of data, much as you would in Excel. We used it to read engineering data from Excel files, clean it up, answer questions about it, and plot the results: which bridges are in critical condition, how many hours of paving each community board got, and how pavement ratings vary by borough. Most Pandas work follows the same steps: read the data, look at it, clean it up, select or summarize what you need, and plot it.
-
-#### DataFrames and Series
-
-A **DataFrame** is a table with labeled rows and columns, and each column is a **Series**. The row labels are called the **index**. By default the index is just 0, 1, 2, and so on, but `set_index()` can make any column the index, which is useful when you want to look up rows by name or by date.
-
-#### Reading and Exploring Data
-
-Most of our data came from Excel workbooks. `pd.read_excel()` reads one sheet into a DataFrame, so a workbook with three sheets becomes three DataFrames, and `pd.read_csv()` does the same for a CSV file. Before you analyze anything, look at what you loaded: `head()` shows the first few rows, `shape` tells you how many rows and columns there are, and `describe()` gives summary statistics for each numeric column.
-
-#### Selecting and Filtering Rows
-
-`loc` and `iloc` pick out rows by where they are. `loc` uses the row labels and `iloc` uses the position, so `df.loc['Bob']` finds Bob's row and `df.iloc[0]` gets the first row.
-
-More often, you want the rows that meet a condition. A condition inside the brackets keeps the matching rows:
+**Selecting and filtering rows.** `loc` selects rows by label and `iloc` by position. A condition inside the brackets keeps the matching rows, and `&` (and) or `|` (or) combines conditions:
 
 ```python
 critical_df = bridge_df[bridge_df['Condition'] == 'Critical']
 ```
 
-You can combine conditions with `&` (and) or `|` (or), as we did to find intersections with more than 1500 vehicles and high congestion.
+**Adding columns.** Calculate a new column from other columns, such as a bridge's age from the year it was built. `apply()` runs your own function on every value in a column, which we used to sort concrete samples into strength categories. `map()` uses a dictionary to replace codes with names, such as borough letters with borough names.
 
-#### Adding Columns
-
-You can calculate a new column from other columns, the way we computed each bridge's age from the year it was built. When the new value depends on a decision, write a function and use `apply()` to run it on every value in a column. That's how we sorted concrete samples into strength categories by age. To replace codes with names, such as borough letters with borough names, put the pairs in a dictionary and use `map()`.
-
-#### Counting and Grouping
-
-`value_counts()` counts how many rows have each value, such as the number of bridges in each condition rating, and the result is ready to plot as a bar or pie chart.
-
-`groupby()` works like an Excel pivot table. It splits the rows into groups, calculates something for each group, and combines the results into a new table. Grouping the paving jobs by community board and adding up the hours gives the total work hours for each board:
+**Counting and grouping.** `value_counts()` counts the rows for each value, such as the bridges in each condition rating. `groupby()` works like an Excel pivot table: it splits the rows into groups and calculates a total, average, or count for each one. For example, this gives the total work hours for each community board:
 
 ```python
 resurface_df.groupby('Community Board')['duration'].sum()
 ```
 
-#### Missing Values and Dates
+**Missing values.** Pandas shows a missing value as NaN. `fillna()` replaces missing values with a value you choose, and `dropna()` drops the rows that have them.
 
-Pandas shows a missing value as NaN, and you need to deal with missing values before you calculate. `fillna()` fills them with a value you choose, and `dropna()` drops the rows that have them.
+**Dates.** Dates often arrive as text. `pd.to_datetime()` converts them to dates, and with the dates as the index, you can select a date range or group by year, month, or day of the week.
 
-Dates usually arrive as text, which Pandas can't sort by time or group by month. `pd.to_datetime()` converts them to real dates. With the dates as the index, you can select a range of dates and pull out the year, month, or day of the week to group by, as we did to find which day of the week had the most accidents.
+**Combining tables.** `concat()` stacks tables that have the same columns. `merge()` matches rows from two tables on a shared column, like a lookup in Excel.
 
-#### Combining Tables
+**Plotting.** `value_counts().plot(kind='bar')` makes a bar chart straight from Pandas. For more control, pass the columns to Matplotlib.
 
-`concat()` stacks tables that have the same columns, such as one year's data on top of another's. `merge()` matches up rows from two tables that share a column, the way a lookup does in Excel.
+## Using Python Locally
 
-#### Plotting
+We moved from Colab to running Python on our own computers, which is how you build programs that other people can install and run.
 
-Pandas can plot directly: `value_counts().plot(kind='bar')` turns a count into a bar chart in one line. For more control over the plot, pass the columns to Matplotlib.
+**Running Python.** Write code in a `.py` file and run the whole file from the terminal with `python myfile.py` (`python3` on most Macs). Install each package once per computer with `pip install`. We used VS Code to write and run code, use Git, and work with the agent.
 
-### Using Python Locally
+**The terminal.** The terminal works in one folder at a time, called the **working directory**. `pwd` shows it, `cd` moves to another folder, and `ls` (Mac) or `dir` (Windows) lists the files. "No such file or directory" usually means you're in the wrong folder.
 
-In Colab, Python runs on Google's computers, one notebook cell at a time. For the rest of the unit, we ran Python on our own computers, which is how you build programs and apps that other people can install and run.
+**From notebook to script.** A script runs from top to bottom, with no cells. In the homework, you organized the code into functions, saved the plot with `plt.savefig()`, and asked the user for a value with `input()`.
 
-#### Running Python on Your Computer
+**Git and GitHub.** A **commit** is a snapshot of your project with a message describing what changed. GitHub stores the **repository** online: you **push** your commits to it, **pull** your teammates' commits from it, and **clone** it to get your first copy. Work in a cycle of change, test, commit, and push. If a change breaks something, discard it and go back to your last commit.
 
-On your own computer, you write code in a `.py` file, which is a plain text file, and run the whole file from the terminal with `python myfile.py` (`python3` on most Macs). Colab comes with NumPy, Pandas, and Matplotlib installed, but on your computer you install each package once with `pip install`. We used VS Code to write and run code, track changes with Git, and work with the coding agent.
+## Agentic Coding
 
-#### The Terminal
+An AI coding agent, such as Copilot, Codex, or Claude Code, reads, writes, and runs code across a whole project. Your job is to decide what the app should do, break the work into steps, and check the results. We built a web app and a desktop app this way, and the final project uses the same process.
 
-The terminal lets you run programs and manage files by typing commands. It always works in one folder, called the **working directory**, and commands look for files there. `pwd` shows which folder you're in, `cd` moves to another folder, and `ls` (Mac) or `dir` (Windows) lists the files. When Python says "No such file or directory," you're usually in the wrong folder.
+**The spec.** `spec.md` describes what the app should do: its purpose, inputs, calculations, outputs, look and feel, validation, and what is out of scope. It serves as the plan. Work through it with the agent, first as a whole and then one section at a time, and tell the agent not to build anything until the spec is done. When the app changes, update the spec.
 
-#### From Notebook to Script
+**Building in stages.** Start with a mockup, then build and test one stage at a time, and add features one at a time. Small steps make it possible to see what the agent did and to find what broke.
 
-A script runs from top to bottom on its own, with no cells. In the homework, you turned notebook code into a script: you put each task in a function and called the functions from a main program, saved the plot to a file with `plt.savefig()`, and asked the user for a value with `input()`.
+**Validation.** Compare the app's results to cases with known answers, such as a hand calculation. The agent can run the cases and report expected versus actual values, rerun them after every change, and suggest more cases.
 
-#### Git and GitHub
+**Commits and the prompt log.** Review the changes in Source Control and have the agent commit after each step that works. `AGENTS.md` holds instructions that the agent reads at the start of every conversation. We use it to have the agent keep a **prompt log** in `prompts.md` that records each request, what the agent changed, and whether it worked.
 
-Git keeps a history of your project. Each time you reach a good stopping point, you make a **commit**, a snapshot of every file with a short message describing what changed. GitHub stores a copy of the project, called a **repository**, online. You **push** your commits to GitHub to back them up and share them, **pull** to get the commits your teammates made, and **clone** a repository to download your first copy.
+**Web and desktop apps.** A web app is a single `index.html` file, published with GitHub Pages. A desktop app is a Python program with its own window, built with Tkinter and shared as a GitHub repository with a README that says how to install and run it. Both use the same process, and the desktop spec adds a Platform section.
 
-Work in a cycle: make a change, test it, commit, and push. Git matters even more when an agent writes the code, because an agent can change a dozen files in seconds. Git shows exactly what it changed, and if the change broke something, you can discard it and go back to your last commit.
-
-### Agentic Coding
-
-An AI coding agent, such as Copilot, Codex, or Claude Code, can read, write, and run code across a whole project. With an agent writing the code, your job is to decide what the app should do, break the work into steps, and check the results. We built a web app and a desktop app this way, and the final project uses the same process.
-
-#### The Spec
-
-Every app starts with a spec, a file named `spec.md` that describes what the app should do: its purpose, inputs, calculations, outputs, look and feel, how it will be validated, and what is out of scope. The spec serves as the plan for the whole project.
-
-Before anything is built, you work through the spec with the agent. First have it read the whole spec and point out what is missing or unclear, then go through it one section at a time, then have it check the whole spec again. Tell the agent not to build anything yet, because an agent that starts too early builds something you haven't finished deciding on. When you change the app later, update the spec too, so it always describes the app.
-
-#### Building in Stages
-
-Build the app in stages, starting with a mockup that shows the layout with made-up numbers, then one stage at a time. Check and commit each stage before starting the next, and once the basic app works, add features one at a time. Small steps make it possible to understand what the agent did and to find what broke when something goes wrong.
-
-#### Validation
-
-An app that looks polished and gives wrong answers is worse than no app at all, because people will believe it. Validate the app by comparing its results to cases whose answers you know, such as a hand calculation. The agent can help: it can run the validation cases and report a table of expected versus actual values, rerun them after every change to catch a change that breaks something that used to work, and suggest more cases, including edge cases you might not think of.
-
-#### Commits and the Prompt Log
-
-Review the agent's changes in VS Code's Source Control panel, and have the agent commit after each step that works. A file named `AGENTS.md` at the top of the project holds standing instructions that the agent reads at the start of every conversation. We use it to have the agent keep a **prompt log** in `prompts.md`, recording each request, what the agent changed, and whether it worked. Together with the commit history, the prompt log shows how the app was built.
-
-#### Web Apps and Desktop Apps
-
-A web app is a single `index.html` file that holds the page's content (HTML), its look (CSS), and its behavior (JavaScript). GitHub Pages publishes it from a public repository, so anyone can use it in a browser.
-
-A desktop app runs in its own window on the user's computer. Ours were Python programs built with Tkinter, which comes with Python. The process is the same as for a web app, with a Platform section in the spec that says the app is a Python desktop app. GitHub Pages can't run a desktop app, so you share it as a GitHub repository with a README that says how to install and run it.
-
-#### Working on a Team
-
-On the final project, the whole team works in one repository. Pull at the start of every work session so you have everyone's latest work, and push after every change that works. A merge conflict happens when two people change the same lines, so agree on who works on what. If one happens anyway, have the agent explain both versions and recommend how to combine them, and approve its plan before it changes anything.
+**Working on a team.** Pull at the start of every work session and push after every change that works. Agree on who works on what to avoid merge conflicts. If one happens, have the agent explain both versions, and approve its plan before it changes anything.
 
 
 ## Practice Quiz
