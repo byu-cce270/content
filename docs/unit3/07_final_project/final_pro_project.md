@@ -48,10 +48,10 @@ Every team member must be present for the presentation. Being present is worth 5
 
 ## Turning in/Rubric
 
-Only one team member needs to turn in the project. That team member should submit your GitHub repository's address (and the GitHub Pages address, for a web app) to the assignment in Learning Suite. We grade the project from the repository, so make sure every team member has pushed their final commits.
+Only one team member submits. Paste your GitHub repository address (and your GitHub Pages address, for a web app) into a Word file and then upload the Word file. We grade the project from the repository, so make sure every team member has pushed their final commits. The submission is due at the start of the scheduled presentations.
 
 !!! warning "Everything is due before presentations start"
-    The whole project is due **before the first presentation in your section starts**, even if your team presents later. That includes submitting the repository address in Learning Suite and pushing your final commits to GitHub. Commits pushed after presentations start will not be graded.
+    The whole project is due **before the first presentation in your section starts**, even if your team presents later. That includes uploading the Word file to Learning Suite and pushing your final commits to GitHub. Commits pushed after presentations start will not be graded.
 
 **Rubric:**
 
