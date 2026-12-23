@@ -48,3 +48,12 @@ table th {
 .rst-content .admonition.prompt .admonition-title::before {
     content: "\f075";
 }
+
+
+/* Code or formulas students should type out, not copy.
+   Usage: <div class="no-copy" markdown> ...blocks... </div> */
+.no-copy pre,
+.no-copy code {
+    -webkit-user-select: none;
+    user-select: none;
+}
