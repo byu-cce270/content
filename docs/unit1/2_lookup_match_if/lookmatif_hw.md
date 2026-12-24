@@ -185,19 +185,19 @@ If written correctly, the two branches of your formula should look like the exam
 
 |                         Item                         | Points Possible |
 |:----------------------------------------------------:|:---------------:|
-|  Part 1 - All cells named like the table instructs   |        1        |
-| Part 1 - Temperature equations are written correctly |        2        |
-|    Part 1 - VLOOKUP and MATCH equation is correct    |        5        |
-| Part 1 - Hydrometer equations are written correctly |        2        |
-|   Part 2 - VLOOKUP and MATCH equations are correct   |        5        |
-|        Part 2 - Total price column is correct        |        2        |
-|     Part 2 - IF statements are written correctly     |        2        |
-|       Part 3 - Equations are written correctly       |        2        |
-|         Part 3 - VLOOKUP equation is correct         |        4        |
-|  Part 4 - All cells named like the table instructs   |        1        |
-|       Part 4 - Equations are written correctly       |        2        |
-|     Part 4 - IF statements are written correctly     |        2        |
-|    <div style="text-align: right">**Total**</div>    |       30        |
+|  Part 1 - All cells named like the table instructs   |        3        |
+| Part 1 - Temperature equations are written correctly |        7        |
+|    Part 1 - VLOOKUP and MATCH equation is correct    |        16       |
+| Part 1 - Hydrometer equations are written correctly |        7        |
+|   Part 2 - VLOOKUP and MATCH equations are correct   |        16       |
+|        Part 2 - Total price column is correct        |        7        |
+|     Part 2 - IF statements are written correctly     |        7        |
+|       Part 3 - Equations are written correctly       |        7        |
+|         Part 3 - VLOOKUP equation is correct         |        13       |
+|  Part 4 - All cells named like the table instructs   |        3        |
+|       Part 4 - Equations are written correctly       |        7        |
+|     Part 4 - IF statements are written correctly     |        7        |
+|    <div style="text-align: right">**Total**</div>    |       100       |
 
 ---
 

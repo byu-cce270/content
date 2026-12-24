@@ -186,15 +186,15 @@ For example, you could place Scenario in Rows, Pipe in Columns, and average Flow
 
 | Item | Points Possible |
 |:-----|:---------------:|
-| Part 1: Named cells, formulas, and checkpoint values are correct | 7 |
-| Part 1: Goal Seek settings are recorded and the solved $H_j$ is left in `C5` | 5 |
-| Part 1: Final continuity check is recorded and $|Q_j| \leq 0.005$ m³/s | 2 |
-| Part 1: Data Validation is applied to all diameter and length inputs | 2 |
-| Part 2: Prescribed PivotTable uses the correct source, location, fields, and summaries | 6 |
-| Part 2: Observation is complete and supported by the PivotTable | 2 |
-| Part 3: Personal PivotTable meets the field and summary requirements | 4 |
-| Part 3: Interpretation is complete and supported by the PivotTable | 2 |
-| <div style="text-align: right">**Total**</div> | **30** |
+| Part 1: Named cells, formulas, and checkpoint values are correct | 23 |
+| Part 1: Goal Seek settings are recorded and the solved $H_j$ is left in `C5` | 16 |
+| Part 1: Final continuity check is recorded and $|Q_j| \leq 0.005$ m³/s | 7 |
+| Part 1: Data Validation is applied to all diameter and length inputs | 7 |
+| Part 2: Prescribed PivotTable uses the correct source, location, fields, and summaries | 20 |
+| Part 2: Observation is complete and supported by the PivotTable | 7 |
+| Part 3: Personal PivotTable meets the field and summary requirements | 13 |
+| Part 3: Interpretation is complete and supported by the PivotTable | 7 |
+| <div style="text-align: right">**Total**</div> | **100** |
 
 ---
 

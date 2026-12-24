@@ -179,9 +179,9 @@ Upload the completed `.xlsx` file directly to Learning Suite.
 
 | Item | Points Possible |
 |:-----|:---------------:|
-| Four formulas return the requested results | 2 |
-| Formula explanations are accurate and complete | 1 |
-| **Total** | **3** |
+| Part 1 - Reading exercise, due before class: every exercise completed or attempted | 80 |
+| Part 2 - In-class quiz at the start of class | 20 |
+| **Total** | **100** |
 
 The following deductions are separate from the rubric.
 

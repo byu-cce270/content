@@ -244,22 +244,22 @@ Status: UNDER BUDGET
 
 |                          **Item**                           | **Amount** |
 |:-----------------------------------------------------------:|:----------:|
-|    Material **\_\_init\_\_** with validation is correct     |     2      |
-|           **total_cost()** method works correctly           |     2      |
-|          **add_quantity()** method works correctly          |     2      |
-|     **use_quantity()** with validation works correctly      |     2      |
-|    **project_description** method returns formatted string    |     2      |
-|       ConstructionProject **\_\_init\_\_** is correct       |     2      |
-|    **add_material()** and **log_hours()** work correctly    |     2      |
-|     **total_material_cost()** loops and sums correctly      |     2      |
-| **total_labor_cost()** and **total_project_cost()** correct |     2      |
-|        **is_under_budget()** returns correct boolean        |     1      |
-|            **summary()** prints formatted output            |     3      |
-|        RoadProject inherits from ConstructionProject        |     2      |
-|          **super().\_\_init\_\_()** used correctly          |     2      |
-|  **cost_per_mile()** and **cost_per_lane_mile()** correct   |     2      |
-|     **summary()** override includes road-specific info      |     3      |
-|       <div style="text-align: right">**Total**</div>        |   **31**   |
+|    Material **\_\_init\_\_** with validation is correct     |     7      |
+|           **total_cost()** method works correctly           |     7      |
+|          **add_quantity()** method works correctly          |     7      |
+|     **use_quantity()** with validation works correctly      |     7      |
+|    **project_description** method returns formatted string    |     7      |
+|       ConstructionProject **\_\_init\_\_** is correct       |     6      |
+|    **add_material()** and **log_hours()** work correctly    |     6      |
+|     **total_material_cost()** loops and sums correctly      |     6      |
+| **total_labor_cost()** and **total_project_cost()** correct |     6      |
+|        **is_under_budget()** returns correct boolean        |     3      |
+|            **summary()** prints formatted output            |     10     |
+|        RoadProject inherits from ConstructionProject        |     6      |
+|          **super().\_\_init\_\_()** used correctly          |     6      |
+|  **cost_per_mile()** and **cost_per_lane_mile()** correct   |     6      |
+|     **summary()** override includes road-specific info      |     10     |
+|       <div style="text-align: right">**Total**</div>        |   **100**  |
 
 ---
 

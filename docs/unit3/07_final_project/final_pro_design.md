@@ -179,11 +179,11 @@ Only one team member needs to turn in the design. Upload `spec.md` to Learning S
 
 |                                    **Item**                                     | **Amount** |
 |:-------------------------------------------------------------------------------:|:----------:|
-|  Spec: Purpose, Users, Inputs, Calculations, Outputs, Screens, Out of scope     |     10     |
-| Design review: prompt logs show the team had the agent review the spec and acted on it |     6      |
-|      Validation plan: what will be tested, what should happen, and how you will check it |  10     |
-|                  Platform, structure, and team workflow                         |     4      |
-|                 <div style="text-align: right">**Total**</div>                  |   **30**   |
+|  Spec: Purpose, Users, Inputs, Calculations, Outputs, Screens, Out of scope     |     33     |
+| Design review: prompt logs show the team had the agent review the spec and acted on it |     20     |
+|      Validation plan: what will be tested, what should happen, and how you will check it |  33     |
+|                  Platform, structure, and team workflow                         |     14     |
+|                 <div style="text-align: right">**Total**</div>                  |   **100**  |
 
 ---
 

@@ -178,18 +178,18 @@ to loop through each borough and create a pie chart for each borough showing the
 
 |                          **Item**                          | **Amount** |
 |:----------------------------------------------------------:|:----------:|
-| Correct import statements used and file uploaded correctly |     3      |
-| Tabs in the Excel file are loaded in separate data frames  |     2      |
-|        Date columns converted to datetime and index        |     2      |
-|             Day of week column added correctly             |     2      |
-|               Borough names mapped correctly               |     3      |
-|           Borough work counts counted correctly            |     3      |
-|         Most common street names sorted correctly          |     3      |
-|   Work duration column added and hours grouped correctly   |     3      |
-|               Bar graph displayed correctly                |     3      |
-|             Pavement rating grouped correctly              |     3      |
-|                Pie charts created correctly                |     3      |
-|       <div style="text-align: right">**Total**</div>       |   **30**   |
+| Correct import statements used and file uploaded correctly |     10     |
+| Tabs in the Excel file are loaded in separate data frames  |     7      |
+|        Date columns converted to datetime and index        |     7      |
+|             Day of week column added correctly             |     6      |
+|               Borough names mapped correctly               |     10     |
+|           Borough work counts counted correctly            |     10     |
+|         Most common street names sorted correctly          |     10     |
+|   Work duration column added and hours grouped correctly   |     10     |
+|               Bar graph displayed correctly                |     10     |
+|             Pavement rating grouped correctly              |     10     |
+|                Pie charts created correctly                |     10     |
+|       <div style="text-align: right">**Total**</div>       |   **100**  |
 
 ---
 

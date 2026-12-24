@@ -51,7 +51,9 @@ The Nile runs through Egypt.
 
 |                      Item                      | Points Possible |
 |:----------------------------------------------:|:---------------:|
-| <div style="text-align: right">**Total**</div> |        3        |
+| Part 1 - Reading exercise, due before class: every exercise completed or attempted | 80 |
+| Part 2 - In-class quiz at the start of class | 20 |
+| <div style="text-align: right">**Total**</div> |        100      |
 
 ---
 

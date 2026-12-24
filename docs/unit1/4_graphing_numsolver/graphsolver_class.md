@@ -86,7 +86,7 @@ Use Solver to **maximize** `F13` by changing `F12`, with $-1\leq x\leq1$ and a s
 
 |                      Item                      | Points Possible |
 |:----------------------------------------------:|:---------------:|
-| <div style="text-align: right">**Total**</div> |        5        |
+| <div style="text-align: right">**Total**</div> |        100      |
 
 ---
 

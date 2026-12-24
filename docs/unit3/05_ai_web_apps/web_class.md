@@ -141,7 +141,7 @@ Upload `index.html` to Learning Suite, and paste your GitHub Pages address (for 
 
 |                      Item                      | Points Possible |
 |:----------------------------------------------:|:---------------:|
-| <div style="text-align: right">**Total**</div> |        5        |
+| <div style="text-align: right">**Total**</div> |        100      |
 
 The following is not a part of the rubric, but specifies how you can lose points. For example: if you fail to upload your file correctly.
 

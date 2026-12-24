@@ -106,7 +106,7 @@ Use IF or IFS formulas and user selections to create an illustrative estimate of
 
 |                      Item                      | Points Possible |
 |:----------------------------------------------:|:---------------:|
-| <div style="text-align: right">**Total**</div> |        5        |
+| <div style="text-align: right">**Total**</div> |        100      |
 
 ---
 

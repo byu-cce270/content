@@ -56,13 +56,13 @@ The TA will grade your app by unzipping it, installing the packages in your READ
 
 |                                         **Items**                                          | **Amount** |  
 |:------------------------------------------------------------------------------------------:|:----------:|
-|           Spec has all required sections, including Platform (and added features)          |     2      |
-|      App works: the port plus 2 new features (Option A), or the must-haves plus 2 of your own features (Option B) |     8      |
-|    3+ validation cases pass, with results in the spec and sources for expected values      |     8      |
-|        App is easy to use: clear labels, units on every number, looks finished            |     3      |
-|   Prompt log shows step-by-step planning, building, and checking with the agent            |     7      |
-|        README works, and at least 5 commits match the workflow steps                       |     2      |
-|                         <div style="text-align: right">**Total**</div>                    |   **30**   |
+|           Spec has all required sections, including Platform (and added features)          |     7      |
+|      App works: the port plus 2 new features (Option A), or the must-haves plus 2 of your own features (Option B) |     26     |
+|    3+ validation cases pass, with results in the spec and sources for expected values      |     26     |
+|        App is easy to use: clear labels, units on every number, looks finished            |     10     |
+|   Prompt log shows step-by-step planning, building, and checking with the agent            |     24     |
+|        README works, and at least 5 commits match the workflow steps                       |     7      |
+|                         <div style="text-align: right">**Total**</div>                    |   **100**  |
 
 ---
 

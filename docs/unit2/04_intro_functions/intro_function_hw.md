@@ -120,21 +120,21 @@ Note that the first part of the output shows the waste and efficiency for each s
 
 |                           **Item**                           | **Amount** |  
 |:------------------------------------------------------------:|:----------:|
-|              text_to_morse() converts to upper               |     2      |
-|           text_to_morse() splits the words & char            |     2      |
-|             text_to_morse() error if not in dict             |     1      |
-| text_to_morse() character is separated by 1 space, word by 3 |     2      |
-|           morse_to_text() splits the words & char            |     2      |
-|          morse_to_text() error if not in dictionary          |     1      |
-|          morse_to_text() character 1 space, word 3           |     2      |
-|           def sort_cuts(cut_lengths, stock_length)           |     2      |
-|                cut_plan is returned correctly                |     4      |
-|              sum of cuts is < or = stock_length              |     2      |
-|          efficiency is calculated correctly (in %)           |     2      |
-|                waste is calculated correctly                 |     2      |
-|  optimize_rebar prints stock length, waste, and efficiency   |     3      |
-|   optimize_rebar returns optimal cut plan and stock_length   |     3      |
-|        <div style="text-align: right">**Total**</div>        |   **30**   |
+|              text_to_morse() converts to upper               |     7      |
+|           text_to_morse() splits the words & char            |     7      |
+|             text_to_morse() error if not in dict             |     3      |
+| text_to_morse() character is separated by 1 space, word by 3 |     7      |
+|           morse_to_text() splits the words & char            |     7      |
+|          morse_to_text() error if not in dictionary          |     3      |
+|          morse_to_text() character 1 space, word 3           |     7      |
+|           def sort_cuts(cut_lengths, stock_length)           |     7      |
+|                cut_plan is returned correctly                |     13     |
+|              sum of cuts is < or = stock_length              |     7      |
+|          efficiency is calculated correctly (in %)           |     6      |
+|                waste is calculated correctly                 |     6      |
+|  optimize_rebar prints stock length, waste, and efficiency   |     10     |
+|   optimize_rebar returns optimal cut plan and stock_length   |     10     |
+|        <div style="text-align: right">**Total**</div>        |   **100**  |
 
 ---
 

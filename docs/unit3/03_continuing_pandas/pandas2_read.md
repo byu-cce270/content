@@ -436,10 +436,9 @@ Complete the four steps in the notebook. The instructions are in the text block 
 
 |                             Item                             | Points Possible |
 |:------------------------------------------------------------:|:---------------:|
-|        Part 1 - Question 1 (Did you do the reading?)        |        2        |
-| Part 1 - Questions 2-8 (10 points split evenly, correct answers) |       10        |
-|        Part 2 - Code Block (concat, merge, group, display)       |        3        |
-|        <div style="text-align: right">**Total**</div>         |       15        |
+| Part 1 - Reading exercise, due before class: every exercise completed or attempted | 80 |
+| Part 2 - In-class quiz at the start of class | 20 |
+|        <div style="text-align: right">**Total**</div>         |       100       |
 
 ---
 

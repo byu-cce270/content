@@ -17,7 +17,7 @@ You will work with the team you formed earlier. If you need to change teams for 
 
 | Stage | What your team does | What you turn in | Points |
 |:--|:--|:--|:--:|
-| [Design](final_pro_design.md) | Choose a problem, set up the team repository, write the spec, have the agent review it, and plan the validation | `spec.md` and the repository's GitHub address | 30 |
+| [Design](final_pro_design.md) | Choose a problem, set up the team repository, write the spec, have the agent review it, and plan the validation | `spec.md` and the repository's GitHub address | 100 |
 | [Build](final_pro_project.md#building-the-app) | Build the app one feature at a time, validate it, and document it | A Word file with the repository's GitHub address | 90 |
 | [Presentation](final_pro_project.md#presentation) | Demonstrate the app live and walk through how you validated it | Nothing extra, but sign up for a time | 10 |
 

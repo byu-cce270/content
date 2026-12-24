@@ -104,15 +104,15 @@ In this assignment, you will be creating a dictionary and using it to calculate 
 
 |                            **Item**                             | **Amount** |  
 |:---------------------------------------------------------------:|:----------:|
-|               The dictionary is properly created                |     2      |
-|             The first for loop is defined correctly             |     4      |
-|               The while loop is defined correctly               |     4      |
-| The input statements and related variables are created properly |     4      |
-|     The "cost" variable is pulled from dictionary correctly     |     4      |
-|                The total is calculated correctly                |     6      |
-|    The function prints every material and its related price     |     4      |
-|                      The total is returned                      |     2      |
-|         <div style="text-align: right">**Total**</div>          |   **30**   |
+|               The dictionary is properly created                |     7      |
+|             The first for loop is defined correctly             |     14     |
+|               The while loop is defined correctly               |     13     |
+| The input statements and related variables are created properly |     13     |
+|     The "cost" variable is pulled from dictionary correctly     |     13     |
+|                The total is calculated correctly                |     20     |
+|    The function prints every material and its related price     |     13     |
+|                      The total is returned                      |     7      |
+|         <div style="text-align: right">**Total**</div>          |   **100**  |
 
 ---
 

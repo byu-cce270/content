@@ -50,7 +50,7 @@ Next, sign up for a time to meet with a TA using the following link. Include you
 :arrow_right: **[Fall 2026 TA Sign Up](https://docs.google.com/spreadsheets/d/1r0YjIhePwttoM_2fr7Az6UOZMdqgoSx489q7yu6wYVA/edit?usp=sharing){:target="_blank"}** :arrow_left:
 
 Once you meet with a TA, they will give you the appropriate amount of points in Learning Suite. 
-Meetings will be from September 8th, 2026 to September 11th, 2026. After the 11th, you will lose 3 points for not meeting with a TA until you complete this assignment.
+Meetings will be from September 8th, 2026 to September 11th, 2026. After the 11th, you will lose 10 points for not meeting with a TA until you complete this assignment.
 
 ---
 
@@ -75,13 +75,13 @@ the assignment, the same way you would attach a file to an email.
 
 |                      Item                      | Points Possible |
 |:----------------------------------------------:|:---------------:|
-|             Question 1 is correct              |        2        |
-|  At least 4 times are included in question 2   |        4        |
-|      Question 3-5 are answered correctly       |        3        |
-|   All screenshots include proper information   |        8        |
-|       Signed up for a time to meet a TA        |        3        |
-|                 Met with a TA                  |       10        |
-| <div style="text-align: right">**Total**</div> |       30        |
+|             Question 1 is correct              |        7        |
+|  At least 4 times are included in question 2   |        13       |
+|      Question 3-5 are answered correctly       |        10       |
+|   All screenshots include proper information   |        27       |
+|       Signed up for a time to meet a TA        |        10       |
+|                 Met with a TA                  |       33        |
+| <div style="text-align: right">**Total**</div> |       100       |
 
 ---
 

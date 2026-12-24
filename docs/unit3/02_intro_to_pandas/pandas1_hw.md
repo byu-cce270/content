@@ -108,20 +108,20 @@ And then include the normal matplotlib commands to alter the title and labels.
 
 |                              **Item**                               | **Amount** |
 |:-------------------------------------------------------------------:|:----------:|
-|            Import statements and file uploaded correctly            |     3      |
-|      dataframes are appropriately named and created correctly       |     2      |
-|            "Bridge Age" data frame created and displayed            |     2      |
-| "Bridge Age" dataframe described and .value_counts() used correctly |     2      |                              
-|    Bridge bar graph created w/all requirements per instructions     |     3      |
-|           Traffic dataframe filtered by congestion level            |     2      |
-|      Traffic pie chart displaying correctly w/all requirements      |     3      |
-|                     Concrete dataframe filtered                     |     2      |
-|             'categorize_age' function properly written              |     3      |
-|         'Age Category' column created in concrete dataframe         |     2      |
-|   compressive strength v. cement content scatter plot is correct    |     3      |
-|         box plot for compressive strength w/age is correct          |     3      |
-|             heatmap of correlation displaying correctly             |     +5     |
-|           <div style="text-align: right">**Total**</div>            |   **30**   |
+|            Import statements and file uploaded correctly            |     10     |
+|      dataframes are appropriately named and created correctly       |     7      |
+|            "Bridge Age" data frame created and displayed            |     7      |
+| "Bridge Age" dataframe described and .value_counts() used correctly |     7      |                              
+|    Bridge bar graph created w/all requirements per instructions     |     10     |
+|           Traffic dataframe filtered by congestion level            |     7      |
+|      Traffic pie chart displaying correctly w/all requirements      |     10     |
+|                     Concrete dataframe filtered                     |     6      |
+|             'categorize_age' function properly written              |     10     |
+|         'Age Category' column created in concrete dataframe         |     6      |
+|   compressive strength v. cement content scatter plot is correct    |     10     |
+|         box plot for compressive strength w/age is correct          |     10     |
+|             heatmap of correlation displaying correctly             |     +17    |
+|           <div style="text-align: right">**Total**</div>            |   **100**  |
 
 ---
 

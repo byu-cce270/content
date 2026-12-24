@@ -118,16 +118,16 @@ Write code in the indicated code block to do the following:
 
 |                              **Item**                               | **Amount** |
 |:-------------------------------------------------------------------:|:----------:|
-|       `cantilever()` function defined correctly (all 3 loads)        |     4      |
-|     `simply_supported()` function defined correctly (all 3 loads)    |     4      |
-|              `inertia()` function defined correctly                  |     3      |
-|             `sigma_max()` function defined correctly                 |     3      |
-|     CSV opened with a context manager and header row skipped         |     4      |
-|        Values parsed and converted to correct data types            |     4      |
-|             Functions called correctly for each beam                |     4      |
-| Results written to `beam_results.txt` with correct formatting/rounding |   4    |
-|       Results appended on new lines (not overwritten)               |     2      |
-|          <div style="text-align: right">**Total**</div>             |   **32**   |
+|       `cantilever()` function defined correctly (all 3 loads)        |     13     |
+|     `simply_supported()` function defined correctly (all 3 loads)    |     13     |
+|              `inertia()` function defined correctly                  |     9      |
+|             `sigma_max()` function defined correctly                 |     9      |
+|     CSV opened with a context manager and header row skipped         |     13     |
+|        Values parsed and converted to correct data types            |     13     |
+|             Functions called correctly for each beam                |     12     |
+| Results written to `beam_results.txt` with correct formatting/rounding |   12   |
+|       Results appended on new lines (not overwritten)               |     6      |
+|          <div style="text-align: right">**Total**</div>             |   **100**  |
 
 ---
 
