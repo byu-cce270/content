@@ -130,7 +130,7 @@ For each feature:
 !!! note "Not required, not graded"
     Nothing in this section is worth points. It is here because it is a good way to practice everything above on something you actually want to build.
 
-In [Using Python Locally](../04_local_python/local_py_class.md#exercise-3-clone-and-run-a-game) you cloned Alien Invasion, the Pygame game from *Python Crash Course*, and ran it as a Python app on your own machine. You have now built a desktop app from a spec. The same workflow turns that game into a web app that runs in a browser.
+In [Using Python Locally](../00_local_python/local_py_class.md#exercise-3-clone-and-run-a-game) you cloned Alien Invasion, the Pygame game from *Python Crash Course*, and ran it as a Python app on your own machine. You have now built a desktop app from a spec. The same workflow turns that game into a web app that runs in a browser.
 
 1. Make a new folder in your CCE 270 folder, such as `alien_invasion_web`, and open it in VS Code. Don't copy the game's files into it. You are building a new version, not editing the old one.
 2. Ask the agent to initialize it as a Git repository, and to create an `AGENTS.md` with the same two lines as in Step 1.

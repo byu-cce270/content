@@ -352,7 +352,7 @@ The challenge has two parts, and both are done in the same notebook:
 - **Part 1 - Quiz Questions:** Answer the questions below in the **Quiz Answers** text block at the top of the notebook. Double-click the text block to edit it, and type your answer after each **Answer:**.
 - **Part 2 - Code Block:** Complete the four steps in the notebook: concatenate, merge, group, and display.
 
-<a href="https://colab.research.google.com/github/byu-cce270/content/blob/main/docs/unit3/03_continuing_pandas/Pre_Continuing_with_Pandas.ipynb" target="_blank"><img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open In Colab"/></a>
+<a href="https://colab.research.google.com/github/byu-cce270/content/blob/main/docs/unit3/04_continuing_pandas/Pre_Continuing_with_Pandas.ipynb" target="_blank"><img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open In Colab"/></a>
 
 Save your changes, then download the completed notebook with **File | Download | Download .ipynb** and upload it to Learning Suite.
 

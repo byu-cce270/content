@@ -4,7 +4,7 @@
 
 In this section, you will use an AI coding agent to build an interactive web application for an engineering problem, test it against a hand calculation, and publish it on the internet where anyone with the link can use it. You will not learn to write the code for a web page yourself. The agent writes it. Your job is the part that requires an engineer: deciding exactly what the app should do, describing it clearly, and proving that its answers are right.
 
-You will need everything from [Using Python Locally](../04_local_python/local_py_read.md): VS Code, Git, a GitHub account, and Copilot (or Claude Code or Codex, if you use one of them).
+You will need everything from [Using Python Locally](../00_local_python/local_py_read.md): VS Code, Git, a GitHub account, and Copilot (or Claude Code or Codex, if you use one of them).
 
 ## What a Web App Is
 

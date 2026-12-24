@@ -96,7 +96,7 @@ For EVERY user prompt, append one entry to that student's log file:
         Initialize a Git repository here, commit AGENTS.md, and publish it to GitHub as a public repository.
 
 2. The owner opens the repository on GitHub, goes to **Settings → Collaborators**, and adds each teammate by GitHub username.
-3. Each teammate accepts the invitation from their email or GitHub notifications, then clones the repository, the same way you cloned Alien Invasion in [Using Python Locally](../04_local_python/local_py_class.md#exercise-3-clone-and-run-a-game):
+3. Each teammate accepts the invitation from their email or GitHub notifications, then clones the repository, the same way you cloned Alien Invasion in [Using Python Locally](../00_local_python/local_py_class.md#exercise-3-clone-and-run-a-game):
     1. On the repository's page on GitHub, click the green **Code** button and copy the URL.
     2. In VS Code, choose **File → New Window**. On the Welcome tab, click **Clone Git Repository**.
     3. Paste the URL and press Enter.
