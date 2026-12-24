@@ -82,12 +82,12 @@ Only one team member needs to turn in the assignment for the group.
 
 |                         Item                         | Points Possible |
 |:----------------------------------------------------:|:---------------:|
-|           Chosen Project Prompt indicated            |        5        |
-|    A plan is recorded and somewhat easy to follow    |        5        |
-|   Functions are thought out (name, inputs, output, at least 3)   |       10        |
-| Class, variables, and files are planned (names, types, what they store) |        5        |
-|  Roles are assigned and responsibilities indicated   |        5        |
-|    <div style="text-align: right">**Total**</div>    |       30        |
+|           Chosen Project Prompt indicated            |        17       |
+|    A plan is recorded and somewhat easy to follow    |        17       |
+|   Functions are thought out (name, inputs, output, at least 3)   |       33        |
+| Class, variables, and files are planned (names, types, what they store) |        17       |
+|  Roles are assigned and responsibilities indicated   |        16       |
+|    <div style="text-align: right">**Total**</div>    |       100       |
 
 ---
 

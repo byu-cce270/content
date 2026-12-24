@@ -2,14 +2,14 @@
 
 ---
 
-So far in this class, you have written all of your Python in Google Colab, which runs Python in the cloud and comes with most packages already installed. For the rest of the semester, you will work on your own computer. In the next two sections, you will use AI coding agents to build a web application and a desktop application, and you will do your final project the same way. Those tools run on your own machine, so this section gets you set up:
+So far in this class, you have written all of your Python in Google Colab, which runs Python in the cloud and comes with most packages already installed. Later in Unit 3, you will use AI coding agents to build a web application and a desktop application, and you will do your final project the same way. Those tools run on your own computer. You will still use Colab for NumPy, Matplotlib, and Pandas, but you are setting up your computer now so there is time to fix any problems. This section gets you set up:
 
 - Python, VS Code, and Git installed on your laptop
 - Enough of the command line to move around and run a program
 - A GitHub account, which you will use to store your code and publish your web apps
-- GitHub Copilot, the AI coding agent you will use for the rest of the semester
+- GitHub Copilot, the AI coding agent you will use at the end of the semester
 
-You should have created your GitHub account and applied for the free Copilot student license in the Numpy homework. If you haven't, do it now using the steps in [Your GitHub Account and Copilot](#your-github-account-and-copilot) below, because approval can take up to two weeks.
+Create your GitHub account before class, because you will sign in to it at the start of class. Apply for the free Copilot student license as soon as you can, because approval can take up to two weeks. The steps are in [Your GitHub Account and Copilot](#your-github-account-and-copilot) below. If you did this at the end of Unit 2, you are already done.
 
 ## Basic Concepts
 
@@ -43,7 +43,7 @@ Colab runs Python on Google's computers, so you never had to install it. On your
 
 **Installing packages**
 
-Colab comes with numpy, pandas, matplotlib, and most other packages you have used. Locally, you install each package yourself with **pip**, Python's package manager:
+Colab comes with numpy, pandas, matplotlib, and most other packages we use in this class. Locally, you install each package yourself with **pip**, Python's package manager:
 
 ```bash
 pip install numpy pandas matplotlib
@@ -111,7 +111,7 @@ git --version
 
 #### 4. Install Packages with pip
 
-In Command Prompt, install the packages we have used this semester:
+In Command Prompt, install the packages we will use in Unit 3:
 
 ```
 pip install numpy pandas matplotlib
@@ -165,7 +165,7 @@ If it is not installed, you will be prompted to install **Xcode Command Line Too
 
 #### 4. Install Packages with pip
 
-In Terminal, install the packages we have used this semester:
+In Terminal, install the packages we will use in Unit 3:
 
 ```
 pip3 install numpy pandas matplotlib
@@ -234,9 +234,70 @@ You can also click the **▷ Run** button in the top-right corner of the editor,
 
 ### 1. Create a GitHub account and apply for Copilot
 
-You did this in [Part 5 of the Numpy homework](../00_numpy/numpy_hw.md#part-5-set-up-github-and-apply-for-copilot). If you haven't finished it, follow those steps now: create your account with your @byu.edu email, turn on two-factor authentication, add your name and billing information, apply for student benefits, and activate **Copilot Student** after you are approved.
+GitHub Copilot is free for verified students. GitHub reviews each application, which usually takes a few days and can take up to two weeks. Follow the steps in order, because an application can be rejected if Steps 1 to 3 are incomplete. Do Step 1 before class. Steps 2 to 4 are part of the homework.
 
-If you are still waiting for approval when we start using Copilot, you can use Copilot's free plan, which has a monthly usage limit.
+**Step 1: Create a GitHub account**
+
+1. Go to [github.com](https://github.com/) and click **Sign up**. Use your **@byu.edu** email address.
+2. Choose your username with care. It appears in the address of every web page you publish from GitHub, and many engineers use their GitHub profile as part of their résumé.
+3. Open the email from GitHub and verify your address.
+
+If you already have a GitHub account, keep it. Add your @byu.edu address under **Settings → Emails** and verify it.
+
+!!! warning "Four things to check before you apply"
+    GitHub's own application page does not mention these, but we have tested it: applications without them are rejected, and applications with them are accepted. Before you click **Start an application**, make sure all four are true:
+
+    1. Your **@byu.edu email** is on your account and verified (Step 1).
+    2. **Two-factor authentication** is turned on (Step 2).
+    3. Your **name** on GitHub matches the name BYU has for you (Step 3).
+    4. Your **billing information** is filled in — name and address, no credit card (Step 3).
+
+**Step 2: Turn on two-factor authentication**
+
+1. Install an authenticator app on your phone, such as Google Authenticator or Microsoft Authenticator.
+2. On GitHub, click your profile picture, then go to **Settings → Password and authentication**.
+3. Click **Enable two-factor authentication**.
+4. Scan the QR code with the app, and enter the six-digit code it shows.
+5. Click **Download** to save your recovery codes, and keep the file somewhere safe. If you lose your phone, these codes are how you get back into your account.
+6. Click **I have saved my recovery codes**.
+
+**Step 3: Add your name and billing information**
+
+Your name on GitHub has to match the name BYU has on record for you — the same name that appears on your BYU ID and on whatever document you upload in Step 4. This is the step that catches people out:
+
+- Use your full legal name, not a nickname. If BYU has you as "David," don't put "Dave."
+- Include your middle name or initial if it appears on your ID.
+- Look at your BYU ID while you type it rather than going from memory.
+
+1. Go to **Settings → Public profile**, enter your name in the **Name** box, and click **Update profile**.
+2. Go to **Settings → Billing & Licensing → Payment information**.
+3. Add your first name, last name, and address.
+
+!!! danger "Do not enter a credit card"
+    GitHub asks for billing information, but everything you are applying for is free. Enter your first name, last name, and address only. Leave the payment method empty — you do not need a credit card, and you should not add one.
+
+**Step 4: Apply for student benefits**
+
+Before you start, have your BYU ID with you and turn off any VPN. Apply from campus if you can, because GitHub checks your location.
+
+1. Go to [github.com/settings/education/benefits](https://github.com/settings/education/benefits) and click **Start an application**.
+2. Select your @byu.edu email and **Brigham Young University**.
+3. Allow your browser to share your location and use your camera when it asks.
+4. When asked for proof, upload a picture of your BYU ID. Your full name, Brigham Young University, and the expiration date must all be easy to read, because GitHub needs to see a date. A class schedule, transcript, or enrollment verification letter also works.
+5. Click **Submit application**.
+6. Take a screenshot showing that your application was submitted. You will show it to a TA for [the homework](local_py_hw.md).
+
+**Step 5: Turn on Copilot after you are approved**
+
+Approval alone doesn't turn Copilot on. GitHub will email you when you are approved, and the benefit can take several more days to finish applying to your account. Then:
+
+1. Go to [github.com/settings/education/benefits](https://github.com/settings/education/benefits).
+2. Under **Free GitHub developer resources for students and teachers**, click **Learn more**.
+3. Follow the prompts to activate **Copilot Student**.
+
+If your account still shows the free plan after a few days, try [github.com/settings/copilot](https://github.com/settings/copilot) and follow the prompts. **If you are only offered paid plans, do not buy anything.** Wait a few days and try again, and contact GitHub Support if it still doesn't work.
+
+If your application is rejected, read the reason in the email, fix it, and apply again. The most common problems are a name that doesn't match the name BYU has for you, missing billing information, two-factor authentication turned off, an unverified BYU email, location sharing turned off, a VPN, or a blurry photo. If you are still waiting when we start using Copilot, you can use Copilot's free plan, which is limited to 2,000 code completions per month.
 
 ### 2. Tell Git who you are
 
@@ -275,10 +336,10 @@ Whichever agent you use, the results depend on how well you understand the probl
 Before class, do the following:
 
 1. Install Python, VS Code, and Git using the [Setup Guide](#setup-guide)
-2. Check the status of your Student Developer Pack application at [github.com/settings/education/benefits](https://github.com/settings/education/benefits). If you never applied, follow [Part 5 of the Numpy homework](../00_numpy/numpy_hw.md#part-5-set-up-github-and-apply-for-copilot) now.
+2. Create your GitHub account and verify your @byu.edu email ([Step 1](#1-create-a-github-account-and-apply-for-copilot) above)
 3. In the VS Code terminal, run `python --version` and `git --version` (use `python3` on a Mac)
 
-Take **two screenshots**: one of the VS Code terminal showing the output of both commands, and one showing your Student Developer Pack status (approved or pending). Upload both with your Pre-Class Quiz.
+Take **two screenshots**: one of the VS Code terminal showing the output of both commands, and one showing your verified @byu.edu email on GitHub (**Settings → Emails**). Upload both with your Pre-Class Quiz.
 
 If something won't install, upload a screenshot of the error instead and come to class early. TAs will be available to help.
 
@@ -290,7 +351,9 @@ If something won't install, upload a screenshot of the error instead and come to
 
 |                      Item                      | Points Possible |
 |:----------------------------------------------:|:---------------:|
-| <div style="text-align: right">**Total**</div> |       10        |
+| Part 1 - Reading exercise, due before class: every exercise completed or attempted | 80 |
+| Part 2 - In-class quiz at the start of class | 20 |
+| <div style="text-align: right">**Total**</div> |       100       |
 
 ---
 

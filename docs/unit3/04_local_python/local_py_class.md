@@ -1,6 +1,6 @@
 # In-Class Exercise: Running Python Locally
 
-Before class, you should have installed Python, VS Code, and Git and applied for the GitHub Student Developer Pack, as described in the [reading](local_py_read.md). If any of that didn't work, get a TA's help before starting Exercise 2.
+Before class, you should have installed Python, VS Code, and Git and created a GitHub account, as described in the [reading](local_py_read.md). If any of that didn't work, get a TA's help before starting Exercise 2.
 
 You don't turn anything in for this exercise.
 
@@ -204,6 +204,9 @@ Steps 4–6 are the habit to build: **ask the agent, review what it changed, tes
     3. Click **Publish Branch** and choose **public repository**. You may want to give it a new name, such as `my-alien-invasion`. This creates a new repository in your GitHub account and makes it the new `origin`.
 
     4. Go to your GitHub profile and open the new repository. Your version of the game, including all of your commits, is there. From now on, **Sync Changes** pushes your commits to your own repository.
+
+!!! note "Before you leave today"
+    If you haven't applied for the free student Copilot license, start tonight. It is part of the homework, and approval can take up to two weeks. Follow Steps 1 to 4 in [Create a GitHub account and apply for Copilot](local_py_read.md#1-create-a-github-account-and-apply-for-copilot). A TA grades the homework with you in person, so ask a TA today if anything didn't install.
 
 ## Troubleshooting
 

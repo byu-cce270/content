@@ -5,6 +5,18 @@ The final exam is comprehensive, but a large share of it covers Unit 3. This gui
 !!! Note
     This study guide is not exhaustive. Be sure to review the course reading content, in-class exercises, homework assignments, and any additional materials provided by your instructor.
 
+## Using Python Locally
+
+We moved from Colab to running Python on our own computers, which is how you build programs that other people can install and run.
+
+**Running Python.** Write code in a `.py` file and run the whole file from the terminal with `python myfile.py` (`python3` on most Macs). Install each package once per computer with `pip install`. We used VS Code to write and run code, use Git, and work with the agent.
+
+**The terminal.** The terminal works in one folder at a time, called the **working directory**. `pwd` shows it, `cd` moves to another folder, and `ls` (Mac) or `dir` (Windows) lists the files. "No such file or directory" usually means you're in the wrong folder.
+
+**From notebook to script.** A script runs from top to bottom, with no cells. In the homework, you organized the code into functions, saved the plot with `plt.savefig()`, and asked the user for a value with `input()`.
+
+**Git and GitHub.** A **commit** is a snapshot of your project with a message describing what changed. GitHub stores the **repository** online: you **push** your commits to it, **pull** your teammates' commits from it, and **clone** it to get your first copy. Work in a cycle of change, test, commit, and push. If a change breaks something, discard it and go back to your last commit.
+
 ## NumPy
 
 NumPy is Python's library for arrays of numbers. We used it to generate data for plots and to solve for the forces in a truss.
@@ -74,18 +86,6 @@ resurface_df.groupby('Community Board')['duration'].sum()
 **Combining tables.** `concat()` stacks tables that have the same columns. `merge()` matches rows from two tables on a shared column, like a lookup in Excel.
 
 **Plotting.** `value_counts().plot(kind='bar')` makes a bar chart straight from Pandas. For more control, pass the columns to Matplotlib.
-
-## Using Python Locally
-
-We moved from Colab to running Python on our own computers, which is how you build programs that other people can install and run.
-
-**Running Python.** Write code in a `.py` file and run the whole file from the terminal with `python myfile.py` (`python3` on most Macs). Install each package once per computer with `pip install`. We used VS Code to write and run code, use Git, and work with the agent.
-
-**The terminal.** The terminal works in one folder at a time, called the **working directory**. `pwd` shows it, `cd` moves to another folder, and `ls` (Mac) or `dir` (Windows) lists the files. "No such file or directory" usually means you're in the wrong folder.
-
-**From notebook to script.** A script runs from top to bottom, with no cells. In the homework, you organized the code into functions, saved the plot with `plt.savefig()`, and asked the user for a value with `input()`.
-
-**Git and GitHub.** A **commit** is a snapshot of your project with a message describing what changed. GitHub stores the **repository** online: you **push** your commits to it, **pull** your teammates' commits from it, and **clone** it to get your first copy. Work in a cycle of change, test, commit, and push. If a change breaks something, discard it and go back to your last commit.
 
 ## Agentic Coding
 

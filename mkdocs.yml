@@ -106,6 +106,10 @@ nav:
     - Unit 2 Study Guide: unit2/study_guide.md
 
   - Unit 3 - Advanced Python:
+    - Using Python Locally:
+        - Reading: unit3/04_local_python/local_py_read.md
+        - In Class: unit3/04_local_python/local_py_class.md
+        - Homework: unit3/04_local_python/local_py_hw.md
     - Numpy:
         - Reading: unit3/00_numpy/numpy_read.md
         - In Class: unit3/00_numpy/numpy_class.md
@@ -122,10 +126,6 @@ nav:
         - Reading: unit3/03_continuing_pandas/pandas2_read.md
         - In Class: unit3/03_continuing_pandas/pandas2_class.md
         - Homework: unit3/03_continuing_pandas/pandas2_hw.md
-    - Using Python Locally:
-        - Reading: unit3/04_local_python/local_py_read.md
-        - In Class: unit3/04_local_python/local_py_class.md
-        - Homework: unit3/04_local_python/local_py_hw.md
     - Agentic Coding - Web Apps:
         - Reading: unit3/05_ai_web_apps/web_read.md
         - In Class: unit3/05_ai_web_apps/web_class.md
