@@ -132,7 +132,9 @@ These are the same steps you used for `beam.py` in [the in-class exercise](local
 The TA grades you with the rubric below while you are there. You don't upload anything.
 
 !!! note "When to meet"
-    Meet with a TA by the due date. If you have trouble with your setup, there is no late penalty as long as you finish with a TA before the first class on [building web apps](../05_ai_web_apps/web_read.md). After that, the normal late penalty applies.
+    This homework is due at 11:59 PM on the day of the first class on [building web apps](../05_ai_web_apps/web_read.md). Try to finish before that class, because you will use this setup in it.
+
+    You can meet with a TA during normal office hours. **If you need to meet after office hours are over for the day, including on the due date, you must schedule a time with a TA ahead of time.** A setup problem can take more than one visit to fix, so don't wait until the last day. After the due date, the normal late penalty applies.
 
 **Rubric:**
 
@@ -147,7 +149,7 @@ The TA grades you with the rubric below while you are there. You don't upload an
 
 ---
 
-The following is not a part of the rubric, but specifies how you can lose points. For example: if you do not explain your code when using AI to help you create it or meet with a TA after the late date.
+The following is not a part of the rubric, but specifies how you can lose points. For example: if you do not explain your code when using AI to help you create it or meet with a TA after the due date.
 
 |                       **Reasons for Points Lost**                       |    **Amount**     |  
 |:-----------------------------------------------------------------------:|:-----------------:|
