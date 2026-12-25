@@ -222,7 +222,7 @@ This code will be given to you as a preview for the next topic.
 2. Call the function that solves for the forces in each segment. Pass in the angle at joint A, the angle at joint C, and the load at joint B as parameters. Save the output as a variable such as forces.
 3. Call the function that solves for the coordinates of each joint. Pass in the angle at joint A, the angle at joint C, and the length of AC as parameters. Save the output as a variable such as coordinates.
 4. Call the function that graphs the truss. Pass in the forces and coordinate functions as parameters.
-5. Run each code block and test it with the following values:
+5. Run your code with all three tests below. **Leave the output of each test (the printed values and the graph) visible in the notebook you upload.** Running a cell again replaces its output, so copy your code from steps 1 to 4 into a separate code cell for each test. A test with no visible output doesn't earn credit for Part 4.
 
    * Test 1:
       - Angle at joint A: 60 degrees
@@ -274,8 +274,8 @@ This code will be given to you as a preview for the next topic.
 |                             Part 2: Coordinates for A, B, and C are added to the coordinates dictionary, returned, and printed                             |     10     |
 | Part 3: If statements are used to create the correct labeling and coloring based on positive (tension, blue)  and negative (compression, red) force values |     10     |
 |                            Part 3: Graph contains: title, x/y labels, legend for tension/compression, and labels for each point                            |     10     |
-|                                       Part 4: Values for forces, lengths, and coordinates match given test scenarios                                       |     13     |
-|                                                         Part 4: Graph matches given test scenarios                                                         |     14     |
+|                                       Part 4: Output for all three tests is visible, and the forces, lengths, and coordinates match                                       |     13     |
+|                                                         Part 4: Graphs for all three tests are visible and match                                                         |     14     |
 |                                                             Comments are added to explain code                                                             |     10     |
 |                                                       <div style="text-align: right">**Total**</div>                                                       |   **100**  |
 
