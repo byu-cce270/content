@@ -58,7 +58,7 @@ At the bottom of the drop down are three final options: New Rule, Clear Rules, a
 
 ![CondFormat3.png](../2_lookup_match_if/images/CondFormat3.png)
 
-In your pre-class assignment, we want to highlight all the cells that contain 'Camera'. Click the 'Highlight Cells Rules' option, than the 'Text That Contains' option. A dialog box should appear.
+In your pre-class assignment, we want to highlight all the cells that contain 'Camera'. Make sure cells B2:B30 are selected. Click the 'Highlight Cells Rules' option, than the 'Text That Contains' option. A dialog box should appear.
 
 ![CondFormat4.png](../2_lookup_match_if/images/CondFormat4.png)
 
