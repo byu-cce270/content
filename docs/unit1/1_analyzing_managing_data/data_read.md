@@ -99,8 +99,8 @@ Remember to save your work.
 Remember the general steps for conditional formatting:
 1) Select the range of cells
 2) In the ribbon, go to Home -> Styles -> Conditional Formatting
-3) Select the desired rule (in this case, highlight)
-4) Fill out whatever options pop up
+3) Select the desired rule (in this case, try **Highlight Cell Rules -> Between**)
+4) Fill out the dialog boxes
 5) click 'OK'
 
 It is okay to search for additional tutorials online. Excel is a well-known program and there are plenty tutorials explaining how to use it. You are also welcome to reach out to the TA's via Teams.
