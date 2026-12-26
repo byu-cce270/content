@@ -74,7 +74,7 @@ In your assignment, select **Custom Format**. Set the font color to automatic an
 
 ![CondFormat7.png](../2_lookup_match_if/images/CondFormat7.png)
 
-**8. Click 'OK'.** If you do not click 'OK' on all the dialog boxes, your choices may not be saved. Once you have clicked 'OK' on all the dialog boxes, the conditional formatting will be applied. Your assignment should resemble the screenshot below.
+**5. Click 'OK'.** If you do not click 'OK' on all the dialog boxes, your choices may not be saved. Once you have clicked 'OK' on all the dialog boxes, the conditional formatting will be applied. Your assignment should resemble the screenshot below.
 
 ![CondFormat8.png](images/successful_formatting.png)
 
