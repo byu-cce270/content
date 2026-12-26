@@ -34,11 +34,11 @@ There are countless applicaitons for conditional formatting in Excel. Some commo
 
 To apply conditional formatting to your data in Excel, follow the five general steps:
 
-1) Select a range of cells
-2) In the ribbon, go to **Home -> Styles -> Conditional Formatting**
-3) Select the desired rule
-4) Fill out the dialog box that pops up
-5) click 'OK'
+1. Select a range of cells
+2. In the ribbon, go to **Home -> Styles -> Conditional Formatting**
+3. Select the desired rule
+4. Fill out the dialog box that pops up
+5. click 'OK'
 
 We will now go into more detail about each of these five steps. Make sure you have the pre-class assignment open so you can follow along.
 
