@@ -4,16 +4,26 @@
 
 In Excel, there are many ways to analyze and display data. For this topic, you will focus on Conditional Formatting, Filtering Data, Excel Tables, and working with Functions. These are all important tools to know when working with data in Excel. They will help you to better understand your data and make it easier to read and analyze. In this reading, you will learn what these tools are and how to use them.
 
+First, download the pre-class assignment by clicking this link: [Pre-Analyzing-&-Managing-Data.xlsx](Pre-Analyzing-%26-Managing-Data.xlsx).  Make sure to save it in the folder you created for this class. You will practice what you read in this file. Save your changes as you go. 
+
+Open the excel file now and look over it. What kind of data does it contain? Knowing what data you're dealing with makes it much easier to work with. 
+
+<details markdown="1">
+<summary><b>Hint: What does the Excel file hold?</b></summary>
+
+The excel file looks to be a record of who checked out what equipment, when, and for how long. 
+</details>
+
 !!! note "Reading Excel instructions"
-    A reference such as `A2:F30` means every cell from A2 through F30. A ribbon path such as **Data > Filter** means select the **Data** tab, then select **Filter**. Review [Cells and Formulas](../../resources/excel_review/basic_excel_review.md) for worksheet and workbook terms, relative and absolute references, and named cells.
+    A reference such as `A2:F30` means every cell from A2 through F30. A ribbon path such as **Data -> Filter** means select the **Data** tab, then select **Filter**. Review [Cells and Formulas](../../resources/excel_review/basic_excel_review.md) for worksheet and workbook terms, relative and absolute references, and named cells.
 
 ---
 
 ## Conditional Formatting
 
-Conditional formatting is a feature in Excel that allows you to format cells based on certain conditions. This can be useful when you want to highlight certain data points or make your data easier to read.
+Conditional formatting is a feature in Excel that allows you to format cells based on the content of the cell or of other cells. This can be useful when you want to highlight certain data points or make your data easier to read.
 
-There are many different ways to use conditional formatting in Excel. Some common uses include:
+There are countless applicaitons for conditional formatting in Excel. Some common uses include:
 - Highlighting cells that contain certain values, text, dates, or numbers
 - Highlighting cells that are above or below a certain value
 - Highlighting cells that contain duplicate values
@@ -22,39 +32,53 @@ There are many different ways to use conditional formatting in Excel. Some commo
 - Data bars to show the relative size of values in a range
 - Color scales to show the relative size of values in a range
 
-To apply conditional formatting to your data in Excel, follow these steps:
+To apply conditional formatting to your data in Excel, follow the five general steps:
 
-1. Select the range of cells you want to format. This can be a single cell, a row, a column, or a range of cells. 
+1) Select a range of cells
+2) In the ribbon, go to **Home -> Styles -> Conditional Formatting**
+3) Select the desired rule
+4) Fill out the dialog box that pops up
+5) click 'OK'
 
-![CondFormat1.png](../2_lookup_match_if/images/CondFormat1.png)
+We will now go into more detail about each of these five steps. Make sure you have the pre-class assignment open so you can follow along.
 
-2. Make sure you are on the Home tab, then select Conditional Formatting from the ribbon. This will open a drop-down menu with several options for conditional formatting.
+**1. Select a range of cells.** These are the cells that will be formatted. This can be a single cell, a row, a column, or a range of cells. In your pre-class assignment, select cells B2:B30.
 
-![CondFormat2.png](../2_lookup_match_if/images/CondFormat2.png) 
+![CondFormat1.png](images/selecting_cells.png)
 
-3. Select the type of conditional formatting you want to apply. There are several options to choose from, including Highlight Cells Rules, Top/Bottom Rules, Data Bars, Color Scales, and Icon Sets. You can also create a new rule by selecting "New Rule" from the drop-down menu. 
+**2. In the ribbon, go to Home -> Styles -> Conditional Formatting.** The screenshot below shows where to find the Home tab and the Conditional Formatting button in the styles section. Please note that this screenshot was taken when excel was taking up only part of the screen. If you are working on a larger screen, or have excel shown in full-screen, the ribbon may look a little different.
+
+Clicking 'Conditional Formatting' will open a drop-down menu with various options.
+
+![conditional_formatting_button.png](images/conditional_formatting_button.png) 
+
+**3. Select the desired rule.** There are several options to choose from including Highlight Cells Rules, Top/Bottom Rules, Data Bars, Color Scales, and Icon Sets. These are the most commonly used rules which is why they each have a dedicated button. Can you guess what each rule does? If one of the rules doesn't make sense to you, click on it and try playing around with it.
+
+At the bottom of the drop down are three final options: New Rule, Clear Rules, and Manage Rules. New Rule will let you make a custom rule from scratch without having to undue default settings in the previous options. Clear Rules will remove all conditional formatting from the selected cells. Manage Rules will open a dialog box showing all the formatting rules currently applied to the selected cells. 
 
 ![CondFormat3.png](../2_lookup_match_if/images/CondFormat3.png)
 
-4. Once you select a conditional formatting rule, a dialog box will allow you to set the condition and choose the formatting. For example, to highlight text entries that contain the character "5," select **Highlight Cells Rules > Text that Contains**.
+In your pre-class assignment, we want to highlight all the cells that contain 'Camera'. Click the 'Highlight Cells Rules' option, than the 'Text That Contains' option. A dialog box should appear.
 
 ![CondFormat4.png](../2_lookup_match_if/images/CondFormat4.png)
 
-5. Enter `5` in the **Text that Contains** box to highlight text containing that character. Numeric comparisons use a different rule. To highlight numbers greater than 5, select **Highlight Cells Rules > Greater Than** and enter `5`. To include 5 as well, create a formula-based rule and enter a formula such as `=A2>=5`, where A2 is the first cell in the selected range. A comparison can also refer to another cell; for example, `=A2>=$D$1` compares each selected value with the fixed value in D1.
+**4. Fill out the dialog box that pops up.** dialog boxes are the little windows that pop up after clicking on a rule. Whenever one pops up, make sure to look over it carefully and provide the information it asks for. Sometimes, selecting an option in one dialog box will create a second dialog box asking for more information.
 
-![CondFormat5.png](../2_lookup_match_if/images/CondFormat5.png)
+The dialog box in your assignment should be titled 'Text That Contains' just like the rule we selected. The first textbox is where we enter the text we are looking for. In this example, we are looking for the text 'Camera'. The second input in the dialog box is a drop down menu with formatting options. You can use a preset format or select **Custom Format**. 
 
-6. After entering the value or formula, choose the formatting options, such as font color, fill color, and border style. You can use a preset format or select **Custom Format**. To format an entire row based on one cell's value, apply a formula-based rule to the complete row range; the Custom Format dialog controls the appearance, not which cells receive the rule.
+![CondFormat6.png](images/formatting_options.png)
 
-![CondFormat6.png](../2_lookup_match_if/images/CondFormat6.png)
+If you select the Custom Format option, a Custom Format dialog box will appear. This dialog box gives you more control of the formatting. There are tabs to control number formats as well as fonts, borders, and fill formats. 
 
-7. In the Custom Format dialog box, choose the font, border, and fill options. Once you have selected the formatting, click **OK**.
+In your assignment, select **Custom Format**. Set the font color to automatic and set the fill color to red. 
 
 ![CondFormat7.png](../2_lookup_match_if/images/CondFormat7.png)
 
-8. Once you have selected what the condition is and how you want it to look, you can click OK. This will apply the conditional formatting to the selected cells. 
+**8. Click 'OK'.** If you do not click 'OK' on all the dialog boxes, your choices may not be saved. Once you have clicked 'OK' on all the dialog boxes, the conditional formatting will be applied. Your assignment should resemble the screenshot below.
 
-![CondFormat8.png](../2_lookup_match_if/images/CondFormat8.png)
+![CondFormat8.png](images/successful_formatting.png)
+
+### Other Facts About Conditional Formatting
 
 You can add multiple conditional formatting rules to the same range. The Conditional Formatting Rules Manager lists the rules in priority order, with higher rules taking precedence when formats conflict. Lower rules may still add nonconflicting formatting unless **Stop If True** is selected for a higher rule. You can edit, delete, or reorder rules in the Rules Manager.
 
@@ -62,6 +86,26 @@ Conditional formatting rules can also be copied to other cells. Select the cells
 
 To see more examples of conditional formatting and the different options available, check out this link from 
 W3Schools: [Conditional Formatting](https://www.w3schools.com/excel/excel_conditional_formatting.php){:target="_blank"}
+
+### Practice Conditional Formatting
+
+Using conditional formatting, highlight any ID numbers between 1000 and 2500. Set the background to orange and the text to black.
+
+Remember to save your work.
+
+<details markdown="1">
+<summary><b>Hint: Conditional Formatting</b></summary>
+
+Remember the general steps for conditional formatting:
+1) Select the range of cells
+2) In the ribbon, go to Home -> Styles -> Conditional Formatting
+3) Select the desired rule (in this case, highlight)
+4) Fill out whatever options pop up
+5) click 'OK'
+
+It is okay to search for additional tutorials online. Excel is a well-known program and there are plenty tutorials explaining how to use it. You are also welcome to reach out to the TA's via Teams.
+
+</details>
 
 ---
 
