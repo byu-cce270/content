@@ -84,17 +84,17 @@ For this example, a student has given you a list of trusses he needs to solve fo
 
 |                 If Statements                  | Points Possible |
 |:----------------------------------------------:|:---------------:|
-|     Part 1 - Correct value for scenario 1      |        5        |
-|     Part 1 - Correct value for scenario 2      |        5        |
-|     Part 1 - Correct value for scenario 3      |        5        |
-|      Comments explaining code for Part 1       |        3        |
-|        Part 2 - Correct value for wood         |        3        |
-|        Part 2 - Correct value for steel        |        3        |
-|       Part 2 - Correct value for brick         |        3        |
-|        Part 2 - Correct value for glass        |        3        |
-|      Part 2 - Correct value for concrete       |        3        |
-|      Comments explaining code for Part 2       |        3        |
-| <div style="text-align: right">**Total**</div> |       36        |
+|     Part 1 - Correct value for scenario 1      |        14       |
+|     Part 1 - Correct value for scenario 2      |        14       |
+|     Part 1 - Correct value for scenario 3      |        14       |
+|      Comments explaining code for Part 1       |        9        |
+|        Part 2 - Correct value for wood         |        9        |
+|        Part 2 - Correct value for steel        |        8        |
+|       Part 2 - Correct value for brick         |        8        |
+|        Part 2 - Correct value for glass        |        8        |
+|      Part 2 - Correct value for concrete       |        8        |
+|      Comments explaining code for Part 2       |        8        |
+| <div style="text-align: right">**Total**</div> |       100       |
 
 ---
 

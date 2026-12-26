@@ -20,7 +20,7 @@ You can find the In Class Exercise here: <a href="https://colab.research.google.
 
 |                      Item                      | Points Possible |
 |:----------------------------------------------:|:---------------:|
-| <div style="text-align: right">**Total**</div> |        5        |
+| <div style="text-align: right">**Total**</div> |        100      |
 
 ---
 

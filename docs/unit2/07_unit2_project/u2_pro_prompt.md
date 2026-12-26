@@ -2,6 +2,9 @@
 
 **Purpose:** The purpose of this assignment is to showcase how much you have learned during this Python unit of the class. You will get to choose with your team between 3 different prompts listed below.
 
+!!! note "Apply for GitHub Copilot now"
+    In Unit 3 you will use GitHub Copilot, which is free for students. Approval can take up to two weeks, so create your GitHub account and apply now. Follow Steps 1 to 4 in [Create a GitHub account and apply for Copilot](../../unit3/00_local_python/local_py_read.md#1-create-a-github-account-and-apply-for-copilot), and save the screenshot from Step 4. You will show it to a TA for the first Unit 3 homework.
+
 ## Instructions
 
 !!! note "Grading is done from the rubric on this page"

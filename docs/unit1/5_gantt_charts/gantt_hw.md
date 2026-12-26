@@ -108,19 +108,19 @@ Upload the completed `.xlsx` file directly to Learning Suite.
 
 | Item | Points Possible |
 |:-----|:---------------:|
-| Project title, organization, and three role labels are clear | 2 |
-| Three phases and 9–12 specific tasks form a complete workflow | 5 |
-| Tasks are assigned across the three roles as required | 3 |
-| Important dependencies are identified and scheduled logically | 2 |
-| Task start, duration, and calculated end dates are correct | 5 |
-| Phase dates and the calculated project end are correct | 4 |
-| Project fits within the two-week limit | 1 |
-| Dynamic timeline and `display_week` control are functional | 3 |
-| Task and phase bars are correct and visually distinct | 3 |
-| Task progress, data bars, and phase averages are correct | 3 |
-| Current-day and weekend formatting are functional | 1 |
-| Headers and layout are readable | 1 |
-| **Total** | **33** |
+| Project title, organization, and three role labels are clear | 6 |
+| Three phases and 9–12 specific tasks form a complete workflow | 15 |
+| Tasks are assigned across the three roles as required | 9 |
+| Important dependencies are identified and scheduled logically | 6 |
+| Task start, duration, and calculated end dates are correct | 15 |
+| Phase dates and the calculated project end are correct | 13 |
+| Project fits within the two-week limit | 3 |
+| Dynamic timeline and `display_week` control are functional | 9 |
+| Task and phase bars are correct and visually distinct | 9 |
+| Task progress, data bars, and phase averages are correct | 9 |
+| Current-day and weekend formatting are functional | 3 |
+| Headers and layout are readable | 3 |
+| **Total** | **100** |
 
 The following deductions are separate from the rubric.
 

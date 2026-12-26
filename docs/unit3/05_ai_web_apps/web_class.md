@@ -6,49 +6,107 @@ In this exercise, you will have an agent build a professional engineering web ap
 - **[Site Runoff](#site-runoff):** outline the roofs, pavement, and lawns of a site on satellite imagery, then compute the storm runoff and size the drain pipe
 - **[Concrete Pour Planner](#concrete-pour-planner):** outline a slab on satellite imagery, then compute the concrete to order, the number of trucks, and an arrival schedule for the batch plant
 
-Each app was built by an agent from the spec on this page, with no other instructions. The screenshots show what that first build looked like. Yours will look different, because agents don't give the same answer twice, and that is fine as long as it passes validation.
+Each app was built by an agent from the polished spec on this page, with no other instructions. The screenshots show what that first build looked like. Yours will look different, because agents don't give the same answer twice and because you will refine the spec and build the app in stages. That is fine as long as it passes validation.
 
 ## Step 1 - Set Up the Project
 
-1. Make a folder named `first_app` in your class folder and open it in VS Code.
+1. Make a folder named `first_app` in your class folder and open it in VS Code. Don't use spaces in folder names. Use underscores instead, as in `first_app`.
 2. In the **Source Control** panel, click **Initialize Repository**.
-3. Create a file named `AGENTS.md` containing this line, so the agent keeps your prompt log (see the [reading](web_read.md#standing-instructions-and-the-prompt-log)):
+3. In the Explorer panel, click the **New File** icon next to the folder name and create a file named `AGENTS.md` containing this line, so the agent keeps your prompt log (see the [reading](web_read.md#standing-instructions-and-the-prompt-log)):
 
     ```markdown
     - After each request, add an entry to prompts.md: what I asked, what you changed, and whether it worked.
     ```
 
-In Using Python Locally you made commits yourself. From here on, the agent makes them. Whenever this page says to ask the agent to commit, enter "Commit these changes" in **Interactive** mode, allow the `git` command it asks to run, and read the commit message it writes.
+4. Save `AGENTS.md` (**Ctrl+S** or **Cmd+S**). Then make the numbered folders described in the [reading](web_read.md#0-set-up-the-project-folder). You might not need all of them. None of the apps on this page uses a data file, for example, so you can leave out `01_data`. Make the folders either way:
+
+    - **Yourself:** hover over the project folder's name in the Explorer panel, click the **New Folder** icon, type the name, and press Enter. Click an empty spot in the Explorer panel before you make the next one, or VS Code puts it inside the folder you just made. Then add a line for each folder to `AGENTS.md` saying what belongs in it, and save the file.
+    - **With the agent:** in the Copilot chat panel, edit the folder list in this prompt to match the folders you want, then enter it:
+
+        !!! prompt "Prompt"
+            Set up the folders for this project, a single-file web app. AGENTS.md, spec.md, prompts.md, and index.html go at the top level, because GitHub Pages needs index.html there. Create numbered folders for everything else: 00_planning for notes and sketches, 01_data for data files, 02_validation for hand calculations and test cases, and 03_output for screenshots and exported results. Put a short README.md in each folder that says what belongs there. Then describe this layout in AGENTS.md, with a rule to save new files in the right folder. Don't build anything else.
+
+5. Check the Explorer panel. You should see your numbered folders, and `AGENTS.md` should list them below your prompt log line. If the agent made the folders, each one has a `README.md`.
+
+In Using Python Locally you made commits yourself. From here on, the agent makes them. Whenever this page says to ask the agent to commit, enter "Commit these changes", allow the `git` command it asks to run, and read the commit message it writes.
+
+Ask the agent to commit.
 
 ## Step 2 - Write the Spec
 
-Create a file named `spec.md` and paste in the spec for your app from the sections below. Read it all the way through before you go on. Every sentence in it is a decision someone had to make.
+Create a file named `spec.md` at the top level of the project, the same way you made `AGENTS.md`. If one of the numbered folders is selected in the Explorer panel, VS Code creates the new file inside it, so click an empty spot in the Explorer panel first. Paste in the **polished spec** for your app from the sections below. Read it all the way through before you go on. Every sentence in it is a decision someone had to make.
+
+!!! note "Starting specs and polished specs"
+    Each app below has two specs. The **starting spec** is the kind of first draft you would write yourself, with a short, rough list under each heading. The **polished spec** is what that draft became after several rounds of working through it with an agent. Nobody writes a polished spec on the first try. Compare the two for your app to see what the agent's questions added: ranges and defaults for every input, the exact equations and data tables, what to do with unusual inputs, and more validation cases. In the homework, you will start from a short draft of your own.
 
 Notice the **Look and feel** section. It is the reason these apps look professional on the first try. An agent will build exactly as plain an app as you ask for, so describe the app you want: who it looks like, how it is laid out, and what the user sees when it first opens.
 
 Ask the agent to commit.
 
-## Step 3 - Review the Spec
+## Step 3 - Work Through the Spec with the Agent
 
-Even a spec someone else wrote can be improved. In the Copilot chat panel, switch to **Plan** mode and enter:
+On your own projects, this is the step where a starting spec grows into a polished one. The spec you pasted in is already polished, so the agent will have less to add, but go through the same steps so you learn them, and change anything you want the app to do differently. Work through it the way the [reading](web_read.md#2-write-and-review-the-spec-with-the-agent) describes. Tell the agent not to build anything while you work on the spec.
 
-!!! prompt "Prompt"
-    Read spec.md. Don't write any code. List anything in this spec that is ambiguous, missing, or inconsistent, check the equations in the Calculations section, and point out anything that will be hard to build. Suggest improvements.
+1. **Make sure the spec has everything.** Before working on any details, check that the spec covers everything the app needs. In the Copilot chat panel, enter:
 
-Discuss the suggestions with the people around you. Take any that make the spec clearer, and skip any that add features you don't need yet. Update `spec.md` and ask the agent to commit.
+    !!! prompt "Prompt"
+        Read spec.md. Don't write any code or build anything. We are only working on the spec. First, tell me in a few sentences what you think the app will do. Then look at the spec as a whole: is anything the app needs missing, and are the sections in a sensible order? Don't go into the details of each section yet.
 
-## Step 4 - Build It
+    Check that its summary matches what you want the app to do. Add any missing pieces to the spec before going on.
 
-Switch to **Interactive** mode and enter:
+2. **Make each section complete, and the way you want it.** Go through the sections one at a time, in order: Inputs, Calculations, Outputs, Look and feel, Validation, and Out of scope. For each one, ask the agent to help you fill in what's missing, then decide what you want. For example:
 
-!!! prompt "Prompt"
-    Read spec.md and build the app it describes as a single file named index.html. Use plain HTML, CSS, and JavaScript with no build tools. You may load libraries from a CDN. Put the calculations in their own clearly named functions, separate from the drawing code.
+    !!! prompt "Prompt"
+        Let's work on just the Inputs section of spec.md. Don't build anything. Ask me about anything that is unclear, tell me if any inputs are missing, and check that each one has units, a range, a default, and a control.
 
-Watch what the agent does. It will probably write the file in pieces, and it may ask permission to run commands. When it finishes, double-click `index.html` to open it in your browser.
+    !!! prompt "Prompt"
+        Now the Calculations section. Don't build anything. Check each equation and its units, list any variable that isn't defined, and tell me if any calculation the outputs need is missing.
 
-Try every input. If something doesn't work, describe exactly what you did and what happened, and ask the agent to fix it. Check the browser's developer console for red error messages (**Ctrl+Shift+J** on Windows, or **Cmd+Option+J** in Chrome on a Mac) and paste any you find into the chat.
+    The answers are your decisions, not the agent's. Discuss them with the people around you. If you'd rather have a slider than a number box, or want a result shown in a table instead of a sentence, change it. Skip suggestions that add features you don't need yet.
 
-When the app works, ask the agent to commit.
+3. **Update the spec after each section** before moving on to the next. You can edit `spec.md` yourself, but you don't have to write the new details: ask the agent to add what you agreed on and to "only edit spec.md." On a long spec, it's often easier to respond in the file itself. Add your comments, questions, and suggestions as `[NOTE` lines next to the text they're about, save the file, and ask the agent to work through them. Once a note has been addressed, it doesn't belong in the body of the spec anymore. Have the agent move it to a `## Resolved notes` section at the bottom of `spec.md`, or to a notes file in `00_planning`. When every section is done, have the agent read the whole spec once more and list anything that is still missing or inconsistent between sections. Then ask the agent to commit.
+
+The spec isn't frozen after this step. As you build the app stage by stage in Step 4, you will find things you missed and change your mind about others. When that happens, update the spec first, then have the agent build from it, so the spec always describes the app.
+
+## Step 4 - Build It in Stages
+
+Don't ask for the whole app at once. Build it in stages, and look at what the agent changed after each one. If you understand each small change, you'll know where to look when something breaks.
+
+Some parts of an app, such as the layout, a diagram, or how a plot looks, are hard to get right on paper. For those, go back and forth between the spec and a prototype: build a rough version, look at it, update the spec, and rebuild until it looks the way you want. Only then move on to the next stage. You still need an overview spec of the whole app before you start, though. The agent can only plan sensible stages if it knows what the finished app is supposed to do.
+
+1. **Plan the stages.** Enter:
+
+    !!! prompt "Prompt"
+        Read spec.md. Don't write any code. Suggest how to build this app in 4 to 6 stages, starting with a mockup of the page layout with no real calculations. Each stage should be small enough that I can test it before moving on. For each stage, tell me what I should check when it's done.
+
+    Adjust the stages until they make sense to you. Then ask the agent to add them to the end of `spec.md` under `## Build stages`.
+
+2. **Build the mockup.** Enter:
+
+    !!! prompt "Prompt"
+        Build stage 1 from the Build stages section of spec.md: a mockup of the app as a single file named index.html. Use plain HTML, CSS, and JavaScript with no build tools. You may load libraries from a CDN. Show every input, output, and plot from the spec, filled with realistic placeholder values. Don't write any calculations yet.
+
+    Watch what the agent does. It may ask permission to run commands. When it finishes, double-click `index.html` to open it in your browser and compare it to the **Look and feel** section of the spec. Ask for changes until the layout is right, then ask the agent to commit.
+
+3. **Build the rest one stage at a time.** For each remaining stage, enter:
+
+    !!! prompt "Prompt"
+        Build stage 2 from the Build stages section of spec.md. Only build this stage. Put the calculations in their own clearly named functions, separate from the drawing code.
+
+    After each stage:
+
+    - Look at the changes in the **Source Control** panel so you know what the agent did.
+    - Refresh the page and check the stage the way your plan says to. Try every input the stage added.
+    - If something doesn't work, describe exactly what you did and what happened, and ask the agent to fix it. Check the browser's developer console for red error messages (**Ctrl+Shift+J** on Windows, or **Cmd+Option+J** in Chrome on a Mac) and paste any you find into the chat.
+    - If the stage shows you something missing or something you want done differently, update `spec.md` first, then ask the agent to change the app to match.
+    - When the stage works, ask the agent to commit, then move on to the next stage.
+
+    Every change you make while building is also a change to the spec. If you ask for a new slider or a different layout and only the app changes, the spec no longer describes your app, and the agent will work from an outdated plan in the next stage. The easiest way to keep them together is to ask the agent to update both, explicitly. For example, in the Concrete Pour Planner:
+
+    !!! prompt "Prompt"
+        Change the waste factor from a number box to a slider from 0 to 15%. Update spec.md first, then change the app to match.
+
+    Check the spec changes in the Source Control panel along with the app changes before you commit.
 
 ## Step 5 - Validate
 
@@ -62,10 +120,11 @@ When every case matches, ask the agent to commit.
 
 Add **two features**, one at a time. Your app's section lists a few ideas, but your own ideas are better. For each feature:
 
-1. Add it to the spec (Inputs, Calculations, and Outputs, as needed), and add a validation case if it computes something new.
-2. Ask the agent to build it.
-3. Try it, and rerun your validation cases to make sure nothing that used to work is broken.
-4. Ask the agent to commit.
+1. Talk it through with the agent before anything is built. Ask it how the feature will look and work and what it will change, and tell it not to build anything yet.
+2. Add it to the spec (Inputs, Calculations, and Outputs, as needed), and add a validation case if it computes something new.
+3. Ask the agent to build only this feature.
+4. Look at the changes in the Source Control panel, try the feature, and rerun your validation cases to make sure nothing that used to work is broken.
+5. Ask the agent to commit.
 
 ## Step 7 - Publish
 
@@ -74,11 +133,68 @@ Add **two features**, one at a time. Your app's section lists a few ideas, but y
 3. After a few minutes, refresh the page to see your site's address. Open it on your phone.
 4. Send the link to someone sitting near you and try each other's features.
 
+## Turning in/Rubric
+
+Upload `index.html` to Learning Suite, and paste your GitHub Pages address (for example, `https://your-username.github.io/your-repo-name/`) in the submission comments.
+
+**Rubric:**
+
+|                      Item                      | Points Possible |
+|:----------------------------------------------:|:---------------:|
+| <div style="text-align: right">**Total**</div> |        100      |
+
+The following is not a part of the rubric, but specifies how you can lose points. For example: if you fail to upload your file correctly.
+
+| **Reasons for Points Lost** |    **Amount**     |  
+|:---------------------------:|:-----------------:|
+|  File uploaded incorrectly  |       -10%        |
+|  Turned in late (per week)  | -10% (up to -50%) |
+
 ---
+
+!!! note "About these specs"
+    Each app has a starting spec, the kind of first draft you would write yourself, and the polished spec it became after several rounds of working through it with an agent. Even the polished specs aren't perfect, and you can still refine them.
 
 ## Beam Designer
 
 ![Beam Designer](images/beam_designer.jpg){:width="700px"}
+
+### Starting spec
+
+```markdown
+# Beam Designer
+
+## Purpose
+Shear, moment, and deflection diagrams for a beam, with a check of
+whether the beam is strong and stiff enough.
+
+## Inputs
+- Simply supported or cantilever, and the span (ft)
+- Point loads and uniform loads
+- A steel W-shape or a lumber size
+
+## Calculations
+- Reactions, shear, and moment from statics
+- Deflection
+- Bending stress fb = M/S, compared to the allowable stress
+- Deflection compared to L/360
+
+## Outputs
+- The beam with its loads, and the three diagrams
+- Pass or fail for bending and deflection
+
+## Look and feel
+Clean and professional, with an example beam loaded when it opens.
+
+## Validation
+20 ft simply supported W12x26 with 1 kip/ft: M = 50.0 kip-ft,
+deflection 0.609 in.
+
+## Out of scope
+Continuous beams and buckling.
+```
+
+### Polished spec
 
 ```markdown
 # Beam Designer
@@ -202,6 +318,44 @@ sizing a floor beam or deck joist.
 
 ![Site Runoff](images/site_runoff.jpg){:width="700px"}
 
+### Starting spec
+
+```markdown
+# Site Runoff
+
+## Purpose
+Peak storm runoff from a small site with the rational method, and the
+size of the storm drain pipe that carries it.
+
+## Inputs
+- Areas outlined on a satellite map: roofs, pavement, lawn, and so on
+- A surface type for each area, with its runoff coefficient C
+- Design storm (2, 10, 25, or 100 year)
+- Pipe slope
+
+## Calculations
+- Area of each outline
+- Weighted C
+- Q = CiA, with i from a Provo rainfall table for the design storm
+- Full-pipe capacity from Manning's equation, to pick the pipe size
+
+## Outputs
+- The areas on the map, colored by surface type
+- A list of the areas, the peak flow, and the pipe size
+
+## Look and feel
+Clean and professional, with the map filling most of the screen.
+
+## Validation
+1.00 acre of asphalt (C = 0.90), 10-year storm (i = 3.0 in/hr), 1% slope:
+Q = 2.70 cfs, 12 in pipe.
+
+## Out of scope
+Detention ponds and inlet spacing.
+```
+
+### Polished spec
+
 ```markdown
 # Site Runoff
 
@@ -315,6 +469,45 @@ drainage for a parking lot, building, or small development.
 ## Concrete Pour Planner
 
 ![Concrete Pour Planner](images/pour_planner.jpg){:width="700px"}
+
+### Starting spec
+
+```markdown
+# Concrete Pour Planner
+
+## Purpose
+Plan a slab pour: how much concrete to order, how many trucks, and when
+each one should arrive.
+
+## Inputs
+- Slab outline drawn on a satellite map, or length and width typed in
+- Thickness and waste allowance
+- Truck size, travel time from the plant, and how fast the crew places
+- Time the first truck arrives
+
+## Calculations
+- Slab area and volume plus waste, rounded up for ordering
+- Number of truckloads
+- Truck spacing so the crew never waits
+- Trucks needed in rotation
+
+## Outputs
+- The slab on the map
+- Concrete to order, truckloads, trucks, and finish time
+- A schedule of truck arrivals
+
+## Look and feel
+Clean and professional, with large, readable numbers.
+
+## Validation
+40 ft x 60 ft x 6 in slab, 5% waste, 10 cy trucks: order 47.0 cy,
+5 truckloads.
+
+## Out of scope
+Pump trucks and costs.
+```
+
+### Polished spec
 
 ```markdown
 # Concrete Pour Planner

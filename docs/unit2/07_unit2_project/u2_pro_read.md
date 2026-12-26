@@ -2,6 +2,9 @@
 
 ---
 
+!!! note "Apply for GitHub Copilot now"
+    In Unit 3 you will use GitHub Copilot, which is free for students. Approval can take up to two weeks, so create your GitHub account and apply now. Follow Steps 1 to 4 in [Create a GitHub account and apply for Copilot](../../unit3/00_local_python/local_py_read.md#1-create-a-github-account-and-apply-for-copilot), and save the screenshot from Step 4. You will show it to a TA for the first Unit 3 homework.
+
 ## Pre Class Reading Assignment
 
 Read through the following article on pseudocode. [Pseudocode: What It Is and How to Write It](https://builtin.com/data-science/pseudocode){:target="_blank"}
@@ -146,7 +149,9 @@ Choose a previous homework assignment from this unit. In a Microsoft Word docume
 
 |                      Item                      | Points Possible |
 |:----------------------------------------------:|:---------------:|
-| <div style="text-align: right">**Total**</div> |        3        |
+| Part 1 - Reading exercise, due before class: every exercise completed or attempted | 80 |
+| Part 2 - In-class quiz at the start of class | 20 |
+| <div style="text-align: right">**Total**</div> |        100      |
 
 ---
 

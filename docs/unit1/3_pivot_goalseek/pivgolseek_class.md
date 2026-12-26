@@ -70,7 +70,7 @@ In-class assignment scores are based on valid effort and
 
 |                      Item                      | Points Possible |
 |:----------------------------------------------:|:---------------:|
-| <div style="text-align: right">**Total**</div> |        5        |
+| <div style="text-align: right">**Total**</div> |        100      |
 
 ---
 

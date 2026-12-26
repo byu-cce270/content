@@ -13,8 +13,9 @@ Choose **one** of these two options.
 - Saving and opening work as files
 - Reading input data from a CSV or Excel file with pandas
 - Exporting results to CSV or Excel
-- matplotlib plots that the user can zoom and save
+- An embedded matplotlib plot with the navigation toolbar, so the user can pan, zoom, and save the figure as an image
 - Running many cases at once, such as a parameter sweep that plots how an output changes with an input
+- A plot that updates in real time: animate the results, or add a slider that redraws the plot as the user drags it, such as moving a point load along the beam and watching the moment diagram change
 
 **Option B - Build a new problem.** Choose a problem from the [web app homework](../05_ai_web_apps/web_hw.md) that you did not build, and build it as a Tkinter desktop app. Any of them can be built as a desktop app. Name the problem in your spec and let the agent choose any extra packages it needs, such as a map package for the map problems. Use the problem's must-have features and its validation check, and add at least two features of your own design, at least one of them your own idea rather than one from the problem's list.
 
@@ -26,9 +27,14 @@ Whichever option you choose, your app must:
 2. **Have a spec** (`spec.md`) with all seven sections from the [web apps reading](../05_ai_web_apps/web_read.md#1-write-a-spec), plus a **Platform** section. For Option A, also list the features you added.
 3. **Pass at least three validation cases** listed in the spec: at least two with expected values you worked by hand or took from a reference (say which), and one property check, such as a symmetry or a proportionality. Add a **Validation results** section to the spec with the table of expected versus actual values from the agent's check, and confirm at least one case yourself in the app.
 4. **Have a prompt log** (`prompts.md`): a record of each request you gave the agent, what it changed, and whether it worked, kept by the agent using the `AGENTS.md` line described in the [web apps reading](../05_ai_web_apps/web_read.md#standing-instructions-and-the-prompt-log). Read and correct it before you submit. Also have a `README.md` that says how to install and run the app.
-5. **Be in a GitHub repository** with at least 5 commits that follow the workflow steps: the spec, the plan, the first working version, the validated version, and each feature. Graders will look at the commit history to see that you worked in steps, so committing everything at the end will lose points.
+5. **Be in a GitHub repository** with at least 5 commits that follow the workflow steps: the spec, the first working version, the validated version, and each feature. Graders will look at the commit history to see that you worked in steps, so committing everything at the end will lose points.
 
-Follow the workflow from class: get a plan before the agent writes code, have the agent rerun your validation cases after every change, and add one feature at a time.
+Follow the workflow from class: build from the spec, have the agent rerun your validation cases after every change, and add one feature at a time.
+
+!!! note "Check your prompt log early"
+    After your first prompt or two, once `AGENTS.md` is in place, open `prompts.md` and read it. There should be an entry for each request you made. If the file is missing, empty, or recording the wrong things, tell the agent and work with it to fix the instruction in `AGENTS.md` before you go any further. It is much easier to fix this on day one than to reconstruct a log at the end.
+
+    We read the prompt log to see **how** you built the app: that you planned it, built it in steps, checked the results, and worked with the agent along the way. A log showing one prompt that produced the whole app will lose points even if the app runs.
 
 ---
 
@@ -50,13 +56,13 @@ The TA will grade your app by unzipping it, installing the packages in your READ
 
 |                                         **Items**                                          | **Amount** |  
 |:------------------------------------------------------------------------------------------:|:----------:|
-|           Spec has all required sections, including Platform (and added features)          |     4      |
-|      App works: the port plus 2 new features (Option A), or the must-haves plus 2 of your own features (Option B) |     10     |
-|    3+ validation cases pass, with results in the spec and sources for expected values      |     8      |
-|        App is easy to use: clear labels, units on every number, looks finished            |     3      |
-|                  Prompt log is complete                                                    |     3      |
-|        README works, and at least 5 commits match the workflow steps                       |     2      |
-|                         <div style="text-align: right">**Total**</div>                    |   **30**   |
+|           Spec has all required sections, including Platform (and added features)          |     7      |
+|      App works: the port plus 2 new features (Option A), or the must-haves plus 2 of your own features (Option B) |     26     |
+|    3+ validation cases pass, with results in the spec and sources for expected values      |     26     |
+|        App is easy to use: clear labels, units on every number, looks finished            |     10     |
+|   Prompt log shows step-by-step planning, building, and checking with the agent            |     24     |
+|        README works, and at least 5 commits match the workflow steps                       |     7      |
+|                         <div style="text-align: right">**Total**</div>                    |   **100**  |
 
 ---
 

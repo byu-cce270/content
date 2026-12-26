@@ -4,22 +4,59 @@
 
 ---
 
+## Before You Start
+
+**Start with a basic spec, then fill it in with the agent.** Your first draft can be very basic: the seven headings with a line or two under each, the equations you already know, and one validation case you have worked by hand. Then work through it with the agent, one section at a time, until every section is complete. Don't just give the agent commands. Ask it questions, so it tells you what you haven't thought of yet. For example:
+
+- "What additional information should I include in the Inputs section?"
+- "Did I miss anything in the Calculations section?"
+- "What questions would you need answered before you could build this section?"
+- "What would an engineer or construction manager using this app expect to see that isn't in the spec?"
+- "What could a user enter that would break these calculations, and what should the app do then?"
+
+Answer its questions, decide which suggestions to take, and update the spec. The decisions are yours, so check any change it suggests to your equations against your textbook or notes.
+
+**Plan and build in stages, but tell the agent where you are headed.** Each of these apps is too big to build all at once. If you try, you will probably get a mess that is hard to understand and hard to fix. But the agent also does a better job when it knows what is coming. If it lays out the page without knowing that a map or a second plot comes later, it may have to tear the layout apart to fit them in. So when the spec is complete, give the agent an overview of the whole app, then have it build one stage at a time. You don't have to write the overview or the stages yourself. Ask the agent to write them from your spec:
+
+!!! prompt "Prompt"
+    Read spec.md. Don't write any code. Write a short overview of the whole app, then suggest how to build it in 4 to 6 stages, starting with a mockup of the page layout. For each stage, tell me what will be built and what I should check when it's done.
+
+Adjust the overview and the stages until they match what you have in mind. Then have the agent add the overview to the top of `spec.md` and the stages to the end, under `## Build stages`. Every build request reads the spec, so the agent sees the whole plan each time, even though it builds only one piece. Then build one stage at a time:
+
+1. Ask the agent to build only the next stage, for example: "Build stage 2 from the Build stages section of spec.md. Only build this stage."
+2. Check whether it does what you think it should. If it doesn't, update the spec, rebuild, and check again until it works.
+3. Commit, then move on to the next stage.
+
+**Keep a prompt log from the start.** Before your first request, create `AGENTS.md` with the line from the [reading](web_read.md#standing-instructions-and-the-prompt-log), so the agent records every request in `prompts.md`. You will turn in `prompts.md`, so read it as you go and correct anything the agent got wrong.
+
+**How you work counts.** Graders will use your prompt log and commit history to see whether you planned and built step by step. We are looking for evidence that you refined the agent's suggestions instead of taking the first thing it offered: asking it questions, having it help you fill out the spec, testing each stage, and changing things until they were right.
+
 ## Overview
 
 Choose one of the eight problems below and build it as a single-file web app, following the workflow from the [reading](web_read.md) and the [in-class exercise](web_class.md):
 
-1. Write the spec, including a validation case you have worked by hand
-2. Have the agent review the spec, and revise it
-3. Have the agent build the app
+1. Write a first draft of the spec, including a validation case with an expected answer you know is correct. It can be short and rough, like the starting specs in the [in-class exercise](web_class.md#beam-designer).
+2. Work through the spec with the agent, first the whole spec and then one section at a time, asking it questions as well as giving it instructions (see [Before You Start](#before-you-start))
+3. Have the agent write an overview of the app and suggest the build stages, then build one stage at a time, starting with a mockup, and test and commit each stage
 4. Validate it against your hand calculation
-5. Add your own features one at a time, committing after each one
+5. Plan your own features with the agent, then add them one at a time, committing after each one
 6. Publish it on GitHub Pages
+
+Your spec must have these seven sections, described in [Write a spec](web_read.md#1-write-a-spec) in the reading:
+
+1. **Purpose** - what the app does and who it is for
+2. **Inputs** - every value the user enters, with units, ranges, defaults, and the control used to enter it
+3. **Calculations** - the equations, rules, or logic the app uses (formulas, thresholds, lookup tables, how downloaded data is processed), with every variable and its units defined
+4. **Outputs** - what the app shows: numbers with units, tables, plots, and diagrams
+5. **Look and feel** - the layout, what the app shows when it first opens, and how it works on a phone
+6. **Validation** - at least one case with exact inputs, the expected outputs, and where those expected values came from
+7. **Out of scope** - what the app will not do
 
 Each problem lists the features the app must have and a validation check. Building the must-haves is only the start: you must also **design and add at least two features of your own**. Each problem lists a few ideas to get you thinking, but they are examples, not a menu. At least one of your features must be your own idea, not one from the list. Good features come from asking who would use the app and what else they would want it to do.
 
 Describe your features in a **Features** section of the spec before you build them, and build them only after the must-haves pass validation.
 
-Set up a new folder and repository for this assignment, with `AGENTS.md`, `spec.md`, and `index.html` at the top level. Use the `AGENTS.md` line from the [reading](web_read.md#standing-instructions-and-the-prompt-log) so the agent keeps `prompts.md` as you work. Have the agent commit at each step: the spec, the revised spec after review, the first working version, the validated version, and each feature. Graders will look at the commit history to see that you worked in steps, so committing everything at the end will lose points.
+Set up a new folder and repository for this assignment, with `AGENTS.md`, `spec.md`, `prompts.md`, and `index.html` at the top level. Have the agent commit at each step: the first draft of the spec, the revised spec, each build stage (starting with the mockup), the validated version, and each feature. Graders will look at the commit history to see that you worked in steps, so committing everything at the end will lose points.
 
 ---
 
@@ -199,7 +236,7 @@ A bridge design game. Design a truss bridge across a 60 ft gap, then drive vehic
 Upload these three files to Learning Suite:
 
 1. `index.html` - your app
-2. `spec.md` - your final spec, including your validation case, your hand calculation, and the app's results
+2. `spec.md` - your final spec, including your validation case, the source of its expected values, and the app's results
 3. `prompts.md` - the prompt log the agent kept, which you have read and corrected
 
 Paste your GitHub Pages address (for example, `https://your-username.github.io/your-repo-name/`) in the Learning Suite submission comments.
@@ -208,14 +245,14 @@ Paste your GitHub Pages address (for example, `https://your-username.github.io/y
 
 |                                         **Items**                                          | **Amount** |  
 |:------------------------------------------------------------------------------------------:|:----------:|
-|      Spec has all seven sections, with equations and a hand-worked validation case           |     4      |
-|                         All must-have features work                                        |     8      |
-|   At least two features of your own design work and are described in the spec (one must be your own idea)   |     6      |
-|              Validation check passes and is documented in the spec                         |     5      |
-|                    App is published and works at the GitHub Pages address                  |     3      |
-|        App is easy to use: clear labels, units on every number, looks finished            |     2      |
-|   Prompt log is complete, and at least 5 commits match the workflow steps (spec, review, first version, validation, features)   |     2      |
-|                         <div style="text-align: right">**Total**</div>                    |   **30**   |
+|      Spec has all seven sections, with the calculations or rules written out and a validation case           |     13     |
+|                         All must-have features work                                        |     26     |
+|   At least two features of your own design work and are described in the spec (one must be your own idea)   |     20     |
+|              Validation check passes and is documented in the spec                         |     17     |
+|                    App is published and works at the GitHub Pages address                  |     10     |
+|        App is easy to use: clear labels, units on every number, looks finished            |     7      |
+|   Prompt log is complete, and at least 5 commits match the workflow steps (spec, spec revisions, build stages, validation, features)   |     7      |
+|                         <div style="text-align: right">**Total**</div>                    |   **100**  |
 
 ---
 

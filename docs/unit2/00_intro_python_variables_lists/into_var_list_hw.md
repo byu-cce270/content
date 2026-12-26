@@ -175,21 +175,21 @@ Building and changing lists is covered in PCC Chapter 3, *Adding Elements to a L
 
 |                                                  Item                                                   | Points Possible |
 |:-------------------------------------------------------------------------------------------------------:|:---------------:|
-|                         Part 1 - All variables are made with their correct types                        |        6        |
-|            Part 1 - Equations are typed in correctly and are stored in the correct variable             |       10        |
-|                          Part 2 - 4 new lists are created and named correctly                           |        4        |
-|                     Part 2 - Required items are added to the 4 lists as instructed                      |        5        |
-|                          Part 2 - Total project duration is summed and printed                          |        2        |
-|                 Part 2 - Each list is printed with a description of what it represents                  |        3        |
-|     Part 2 - New task titled "Final Inspection" with associated duration is added to correct lists      |        2        |
-| Part 2 - A task is removed from the task_names list and its duration is removed from the durations list |        2        |
-|                   Part 2 - New updated lists with total project duration are printed                    |        2        |
-|            Part 2 - A new material and new material quantity are added to the correct lists             |        2        |
-|             Part 2 - Duration and name of the longest task are correctly found and printed              |        2        |
-|             Part 2 - Duration and name of the shortest task are correctly found and printed             |        2        |
-|                    Part 2 - Average duration of tasks is found and printed correctly                    |        2        |
-|              Part 2 - Code is organized and comments are used to explain and separate code              |        2        |
-|                             <div style="text-align: right">**Total**</div>                              |       46        |
+|                         Part 1 - All variables are made with their correct types                        |        13       |
+|            Part 1 - Equations are typed in correctly and are stored in the correct variable             |       22        |
+|                          Part 2 - 4 new lists are created and named correctly                           |        9        |
+|                     Part 2 - Required items are added to the 4 lists as instructed                      |        11       |
+|                          Part 2 - Total project duration is summed and printed                          |        5        |
+|                 Part 2 - Each list is printed with a description of what it represents                  |        7        |
+|     Part 2 - New task titled "Final Inspection" with associated duration is added to correct lists      |        5        |
+| Part 2 - A task is removed from the task_names list and its duration is removed from the durations list |        4        |
+|                   Part 2 - New updated lists with total project duration are printed                    |        4        |
+|            Part 2 - A new material and new material quantity are added to the correct lists             |        4        |
+|             Part 2 - Duration and name of the longest task are correctly found and printed              |        4        |
+|             Part 2 - Duration and name of the shortest task are correctly found and printed             |        4        |
+|                    Part 2 - Average duration of tasks is found and printed correctly                    |        4        |
+|              Part 2 - Code is organized and comments are used to explain and separate code              |        4        |
+|                             <div style="text-align: right">**Total**</div>                              |       100       |
 
 ---
 

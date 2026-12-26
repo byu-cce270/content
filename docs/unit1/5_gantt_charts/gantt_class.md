@@ -230,10 +230,10 @@ Upload the completed `.xlsx` file directly to Learning Suite.
 
 | Item | Points Possible |
 |:-----|:---------------:|
-| Task model, formulas, and named inputs are functional | 2 |
-| Timeline and conditional-formatting rules are functional | 2 |
-| Workbook is saved and retained for the homework continuation | 1 |
-| **Total** | **5** |
+| Task model, formulas, and named inputs are functional | 40 |
+| Timeline and conditional-formatting rules are functional | 40 |
+| Workbook is saved and retained for the homework continuation | 20 |
+| **Total** | **100** |
 
 The following deductions are separate from the rubric.
 

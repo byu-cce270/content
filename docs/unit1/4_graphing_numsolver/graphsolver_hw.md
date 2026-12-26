@@ -184,26 +184,26 @@ When done correctly, the chart should look similar to the image below.
 
 | Item | Points Possible |
 |:---|:---:|
-| Part 1: Correct trajectory formula | 2 |
-| Part 1: Correct Goal Seek setup | 2 |
-| Part 1: Found and recorded both roots | 3 |
-| Part 2: Correct contribution and resource formulas | 3 |
-| Part 2: Correct objective and changing cells | 2 |
-| Part 2: Correct capacity, nonnegative, and integer constraints | 3 |
-| Part 2: Used the Simplex LP solving method | 1 |
-| Part 2: Retained a valid Solver result | 1 |
-| Part 2: Verified the returned solution against both capacities | 1 |
-| Part 3: All four cells named as the table instructs | 1 |
-| Part 3: Correct VLOOKUP/MATCH property formulas in B7, B9, B10, B11, and B15 | 3 |
-| Part 3: Correct demand formulas in B19:B21 | 2 |
-| Part 3: Correct objective, changing cell, and row-number bounds | 1 |
-| Part 3: Correct demand-capacity and depth constraints | 1 |
-| Part 3: Used the Evolutionary solving method | 1 |
-| Part 3: Retained a valid Solver result with all checks OK | 1 |
-| Parts 4-5: Correct source range and chart type for all three charts | 6 |
-| Parts 4-5: Correct axes, series, and trendline where required | 3 |
-| Parts 4-5: Appropriate titles, units, legends, and chart-sheet names | 3 |
-| <div style="text-align: right">**Total**</div> | **40** |
+| Part 1: Correct trajectory formula | 5 |
+| Part 1: Correct Goal Seek setup | 5 |
+| Part 1: Found and recorded both roots | 8 |
+| Part 2: Correct contribution and resource formulas | 8 |
+| Part 2: Correct objective and changing cells | 5 |
+| Part 2: Correct capacity, nonnegative, and integer constraints | 8 |
+| Part 2: Used the Simplex LP solving method | 3 |
+| Part 2: Retained a valid Solver result | 3 |
+| Part 2: Verified the returned solution against both capacities | 3 |
+| Part 3: All four cells named as the table instructs | 3 |
+| Part 3: Correct VLOOKUP/MATCH property formulas in B7, B9, B10, B11, and B15 | 7 |
+| Part 3: Correct demand formulas in B19:B21 | 5 |
+| Part 3: Correct objective, changing cell, and row-number bounds | 2 |
+| Part 3: Correct demand-capacity and depth constraints | 2 |
+| Part 3: Used the Evolutionary solving method | 2 |
+| Part 3: Retained a valid Solver result with all checks OK | 2 |
+| Parts 4-5: Correct source range and chart type for all three charts | 15 |
+| Parts 4-5: Correct axes, series, and trendline where required | 7 |
+| Parts 4-5: Appropriate titles, units, legends, and chart-sheet names | 7 |
+| <div style="text-align: right">**Total**</div> | **100** |
 
 ---
 

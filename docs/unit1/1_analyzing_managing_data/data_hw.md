@@ -74,17 +74,17 @@ At this point, you should have six worksheets in your workbook.
 
 |                                                 Item                                                  | Points Possible |
 |:-----------------------------------------------------------------------------------------------------:|:---------------:|
-|                              HW file uploaded correctly the first time                               |        3        |
-|           Part 1 - All sheets in the workbook are named as the instructions say to be named           |        3        |
-|                            Part 1 - Approved Status is filtered correctly                             |        2        |
-|                                 Part 1 - Date  is filtered correctly                                  |        2        |
-|                               Part 1 - Flow Rate is filtered correctly                                |        2        |
-|                         Part 2 -  Streamflow Data Part 2 is nicely formatted                          |        3        |
-|                     Part 2 - Streamflow Data Part 2 columns are colored correctly                     |        3        |
-|               Part 3 - Correct equations and data are used in the CFS half of the table               |        5        |
-|                                  Part 3 - Cell name for C20 is made                                   |        2        |
-| Part 3 - Correct equations, data, and use of the conversion factor reference are used in the CMS half |        5        |
-|                            <div style="text-align: right">**Total**</div>                             |       30        |
+|                              HW file uploaded correctly the first time                               |        10       |
+|           Part 1 - All sheets in the workbook are named as the instructions say to be named           |        10       |
+|                            Part 1 - Approved Status is filtered correctly                             |        7        |
+|                                 Part 1 - Date  is filtered correctly                                  |        7        |
+|                               Part 1 - Flow Rate is filtered correctly                                |        7        |
+|                         Part 2 -  Streamflow Data Part 2 is nicely formatted                          |        10       |
+|                     Part 2 - Streamflow Data Part 2 columns are colored correctly                     |        10       |
+|               Part 3 - Correct equations and data are used in the CFS half of the table               |        16       |
+|                                  Part 3 - Cell name for C20 is made                                   |        7        |
+| Part 3 - Correct equations, data, and use of the conversion factor reference are used in the CMS half |        16       |
+|                            <div style="text-align: right">**Total**</div>                             |       100       |
 
 ---
 
