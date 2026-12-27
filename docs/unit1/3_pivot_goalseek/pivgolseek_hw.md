@@ -188,7 +188,7 @@ For example, you could place Scenario in Rows, Pipe in Columns, and average Flow
 |:-----|:---------------:|
 | Part 1: Named cells, formulas, and checkpoint values are correct | 23 |
 | Part 1: Goal Seek settings are recorded and the solved $H_j$ is left in `C5` | 16 |
-| Part 1: Final continuity check is recorded and $|Q_j| \leq 0.005$ m³/s | 7 |
+| Part 1: Final continuity check is recorded and $\lvert Q_j \rvert \leq 0.005$ m³/s | 7 |
 | Part 1: Data Validation is applied to all diameter and length inputs | 7 |
 | Part 2: Prescribed PivotTable uses the correct source, location, fields, and summaries | 20 |
 | Part 2: Observation is complete and supported by the PivotTable | 7 |
