@@ -65,15 +65,15 @@ In this homework assignment, you will practice writing pseudocode to plan out a 
 
 
 !!! note "Do not put your name or NetID in the file"
-    Learning Suite records who submitted each file, so your name is not needed
+    Canvas records who submitted each file, so your name is not needed
     inside the file itself. Leaving it out means your work can be graded
     anonymously, which keeps grading fair. This applies to scans and photos
     too — please don't write your name on the page.
 
-**_REMINDER_** - For this class, **you will upload your Word file directly to Learning Suite**. Make sure the file you upload is for the correct assignment and contains your finished work.
+**_REMINDER_** - For this class, **you will upload your Word file directly to Canvas**. Make sure the file you upload is for the correct assignment and contains your finished work.
 
 1. Make sure your work is saved, then close the document so that all of your changes are written to the file.
-2. Go to the assignment in Learning Suite and upload your `.docx` file as an attachment.
+2. Go to the assignment in Canvas and upload your `.docx` file as an attachment.
 3. Double-check that the file you uploaded is the one that contains your completed work.
 
 Only one team member needs to turn in the assignment for the group.

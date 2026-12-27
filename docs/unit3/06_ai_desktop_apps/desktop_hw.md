@@ -41,14 +41,14 @@ Follow the workflow from class: build from the spec, have the agent rerun your v
 ## Turning in/Rubric
 
 !!! note "Do not put your name or NetID in the file"
-    Learning Suite records who submitted each file, so your name is not needed
+    Canvas records who submitted each file, so your name is not needed
     inside the file itself. Leaving it out means your work can be graded
     anonymously, which keeps grading fair. Your GitHub repository address will
     show your GitHub username, which is fine for this assignment.
 
-Upload a **`.zip` of your project folder** to Learning Suite. It should contain all of your app's Python files, `spec.md`, `prompts.md`, `README.md`, and any data files your app needs. On Windows, right-click the folder and choose **Send to → Compressed (zipped) folder**. On a Mac, right-click the folder and choose **Compress**.
+Upload a **`.zip` of your project folder** to Canvas. It should contain all of your app's Python files, `spec.md`, `prompts.md`, `README.md`, and any data files your app needs. On Windows, right-click the folder and choose **Send to → Compressed (zipped) folder**. On a Mac, right-click the folder and choose **Compress**.
 
-Paste your GitHub repository address in the Learning Suite submission comments.
+Paste your GitHub repository address in the Canvas submission comments.
 
 The TA will grade your app by unzipping it, installing the packages in your README, and running `python app.py`. Before you submit, unzip your own file into a new folder and do the same thing to make sure it works.
 

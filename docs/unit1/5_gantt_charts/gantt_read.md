@@ -169,7 +169,7 @@ Download [Pre-Gantt-Chart.xlsx](Pre-Gantt-Chart.xlsx), save a copy in your CCE 2
 
 ## Turning In
 
-Upload the completed `.xlsx` file directly to Learning Suite.
+Upload the completed `.xlsx` file directly to Canvas.
 
 1. Save and close the workbook.
 2. Upload the file to the correct assignment.

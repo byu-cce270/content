@@ -10,46 +10,34 @@ This study guide is designed to help you review and prepare for the Unit 1 Midte
 * **−10% per week late, up to −50%.** Your work is scored first, then the penalty comes off.
     * The 10% is off the points possible, not the points you earned.
 * **All Unit 1 late work is due at the end of the Unit 1 exam period.** After that it isn't accepted (unless you have below a 70% in the class).
-* **Only Homework and In-Class workbooks can be turned in late.** Pre-class quizzes can't be made up or redone.
+* **Only Homework and In-Class workbooks can be turned in late.** Pre-class exercises and in-class quizzes can't be made up.
 * **After you upload late work, message the TA** who grades that assignment. If you don't, it may never get rescored.
 
 ## The Exam
 
-* Two parts in Learning Suite:
-    * **Unit 1 Exam — Part 1 (Multiple Choice): 1 hour,** and it **auto-submits** when time runs out
-    * **Unit 1 Exam — Part 2 (Free Response): 3 hours.** It does **not** close on its own, so **watch the clock**
-* Part 2: **every 15 minutes** over 3 hours costs **10%**, up to 50%
-* Once you open an exam **you can't close it and come back later**
-* **Proctorio** records your screen and limits you to **one monitor**
-* Accommodations? Contact the professor **before** the exam period opens
-
-### Part 1 — Multiple choice
-
-* **54 questions:** matching, multiple choice, true/false, multiple response, fill-in-the-blank, ordering
-* **All Unit 1 topics** are covered
-*** No resources** besides your brain: no notes, no help files, no internet, no classmates
+* **One closed-book test on Canvas.** You can't use notes, homework, the internet, AI tools, Excel, or other people
+* **It covers all Unit 1 topics**
+* **Question types:** multiple choice, true/false, matching, fill in the blank, and short written questions
+    * On written questions, you type formulas from memory, so practice writing them without Excel's help
+    * Written questions get partial credit
+* **It is timed.** Canvas turns it in when time runs out, and you can't close it and come back later
+* **It is proctored with Proctorio.** Use the Chrome browser with the Proctorio extension
 * Take it by yourself, and don't share what's on it with anyone, this semester or later
+* Accommodations? Contact the professor **before** the exam opens
 
-### Part 2 — Free response
+The exam dates are on the [syllabus](../resources/syllabus.md#exams).
 
-* You get a **starter workbook **and instructions. Everything is done in that workbook
-* **5 parts, plus extra credit.** You **may** use your homework, notes and past quizzes
-    * Online resources are OK _to understand a function_, not to get the answer
-    * AI is allowed, as on homework, **to clarify or help you do something**, not to give you the answer. **Add a comment** explaining what the AI gave you
-* **3 hours**, one sitting. It won't stop you at 3 hours. **You** have to track the time yourself
-    * −10% for every 15 minutes over, up to 50%. Note your start time before you begin
+### What to Practice
 
-### Part 2 — Topics covered
-
-* Charts and chart formatting
-* Goal Seek
-* Solver
-* PivotTables
-* IF statements
-* Conditional formatting
-* Data Validation
+* Absolute and relative references, and what a formula becomes when you copy it
 * VLOOKUP and MATCH
-* Absolute and relative references
+* IF, IFS, and AND/OR
+* Conditional formatting
+* Data validation
+* PivotTables
+* Goal Seek and Solver, including what goes in each box
+* Choosing and formatting charts
+* Dates and Gantt charts
 
 ## Core Concepts Summary
 
@@ -61,11 +49,11 @@ This module focuses on the foundational procedures for managing and submitting c
 
 * File Management: Students create a single folder on their computer (e.g., "CCE 270") and keep every class file in it. This practice is crucial for managing the numerous files that will be downloaded and worked on throughout the course.
 * Assignment Submission Process:
-    * Excel assignments are submitted by uploading the Excel (.xlsx) file itself to Learning Suite.
+    * Excel assignments are submitted by uploading the Excel (.xlsx) file itself to Canvas.
     * Uploading the wrong file, or a file that is not an Excel workbook, will cost points.
 * Uploading an Assignment Correctly:<br>
     1. Save your work and close the workbook so all changes are written to the file.<br>
-    2. Go to the assignment in Learning Suite.<br>
+    2. Go to the assignment in Canvas.<br>
     3. Upload the `.xlsx` file as an attachment.<br>
     4. Verify that the uploaded file is the one containing your completed work, not the blank starter workbook.
 * Grading and Penalties:
@@ -311,7 +299,7 @@ Sample questions to help you prepare for the midterm exam. Answers are provided 
 
 1. How are Excel assignments turned in for this class?<br>
 A. By emailing the workbook to a TA.<br>
-B. By uploading the Excel (.xlsx) file to Learning Suite.<br>
+B. By uploading the Excel (.xlsx) file to Canvas.<br>
 C. By printing the workbook and handing it in.<br>
 D. By typing your answers into the feedback box.
 2. What is the penalty for uploading your assignment incorrectly, such as uploading the blank starter workbook instead of your completed one?<br>

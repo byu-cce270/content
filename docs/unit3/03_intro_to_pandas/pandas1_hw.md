@@ -89,7 +89,7 @@ And then include the normal matplotlib commands to alter the title and labels.
 
     ![heatmap](https://github.com/user-attachments/assets/b937857d-eca3-4be5-9298-9f80d3200d65)
 
-11. Run all of your cells, then download the notebook with **File | Download | Download .ipynb** and upload the file to Learning Suite.
+11. Run all of your cells, then download the notebook with **File | Download | Download .ipynb** and upload the file to Canvas.
 
 ---
 
@@ -97,12 +97,12 @@ And then include the normal matplotlib commands to alter the title and labels.
 
 
 !!! note "Do not put your name or NetID in the file"
-    Learning Suite records who submitted each file, so your name is not needed
+    Canvas records who submitted each file, so your name is not needed
     inside the file itself. Leaving it out means your work can be graded
     anonymously, which keeps grading fair. This applies to scans and photos
     too — please don't write your name on the page.
 
-**_REMINDER_** - For this class, **you will download your completed Colab notebook and upload the `.ipynb` file to Learning Suite**. Make sure the notebook you upload is for the correct assignment and contains your finished work.
+**_REMINDER_** - For this class, **you will download your completed Colab notebook and upload the `.ipynb` file to Canvas**. Make sure the notebook you upload is for the correct assignment and contains your finished work.
 
 **Rubric:**
 

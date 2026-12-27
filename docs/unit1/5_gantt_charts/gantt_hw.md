@@ -96,9 +96,9 @@ Before submitting, make the following tests:
 ## Turning In
 
 !!! note "Do not put your name or NetID in the file"
-    Learning Suite records the student who submitted each file. Use the three role labels instead of personal names so the workbook can be graded anonymously.
+    Canvas records the student who submitted each file. Use the three role labels instead of personal names so the workbook can be graded anonymously.
 
-Upload the completed `.xlsx` file directly to Learning Suite.
+Upload the completed `.xlsx` file directly to Canvas.
 
 1. Save and close the workbook.
 2. Upload it to the correct homework assignment.

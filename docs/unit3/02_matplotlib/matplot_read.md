@@ -239,7 +239,7 @@ The challenge has two parts, and both are done in the same notebook:
 
 <a href="https://colab.research.google.com/github/byu-cce270/content/blob/main/docs/unit3/02_matplotlib/Pre_Matplotlib.ipynb" target="_blank"><img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open In Colab"/></a>
 
-Save your changes, then download the completed notebook with **File | Download | Download .ipynb** and upload it to Learning Suite.
+Save your changes, then download the completed notebook with **File | Download | Download .ipynb** and upload it to Canvas.
 
 ## Part 1 - Quiz Questions
 Each question lists where in the reading to find the answer. Chapter numbers refer to *Python Data Science Handbook, 2nd Edition*. Section names are the headings inside each chapter.
@@ -324,7 +324,7 @@ Complete Code Blocks 1-3 in the notebook. The instructions are in the text block
 
 ## Turning in/Rubric
 
-**_REMINDER_** - For this class, **you will download your completed Colab notebook and upload the `.ipynb` file to Learning Suite**. Make sure the notebook you upload is for the correct assignment and contains your finished work.
+**_REMINDER_** - For this class, **you will download your completed Colab notebook and upload the `.ipynb` file to Canvas**. Make sure the notebook you upload is for the correct assignment and contains your finished work.
 
 **Rubric:**
 

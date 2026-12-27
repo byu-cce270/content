@@ -14,8 +14,7 @@
 1. Assemble your team. Here is the google sheet where you declared this in case you forget:
 </br>(If you need to change teams for any reason, please contact the head TA or the professor)
 
-   - [Section 1 (Tue/Thur) F26 Team Sign up Sheet](https://docs.google.com/spreadsheets/d/1wuC_wtIl35VIJQPS_9wqFshkSZB9AH3bdgrOphxBbao/edit?gid=2018473579#gid=2018473579){:target="_blank"}
-   - [Section 2 (Mon/Wed) F26 Team Sign up Sheet](https://docs.google.com/spreadsheets/d/1BbOlW3br0eThzIEGwqug39G6jgy3ZJRTF82djzRp0IA/edit?gid=2018473579#gid=2018473579){:target="_blank"}
+   - The Winter 2027 team sign-up sheets for both sections will be posted here.
 
 2. You will then choose one of the three prompts listed below.
 
@@ -95,7 +94,7 @@ Your program should:
 ## Turning in/Rubric
 
 Only one team member needs to turn in the project. That team member should submit both of the following on the
-assignment in Learning Suite:
+assignment in Canvas:
 
    - **A single `.zip` archive** containing:
      - **Your code:** the completed notebook, named `(Your-Team-Name)-Unit-2-Project.ipynb`
@@ -111,7 +110,7 @@ To build the zip archive:
 4. Compress the folder into a single `.zip` file:
     - **Windows:** right-click the folder and choose **Send to | Compressed (zipped) folder**
     - **Mac:** right-click the folder and choose **Compress "(Your-Team-Name)-Unit-2-Project"**
-5. Upload the resulting `.zip` file to the assignment in Learning Suite.
+5. Upload the resulting `.zip` file to the assignment in Canvas.
 
 **Rubric:**
 

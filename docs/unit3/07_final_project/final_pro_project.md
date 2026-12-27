@@ -37,8 +37,7 @@ This is a team project, and we grade it that way:
 
 Sign up for a time to present your project to the class:
 
-- [Section 1 (Tue/Thur) F26 Final Project Presentation Time](https://docs.google.com/spreadsheets/d/1wuC_wtIl35VIJQPS_9wqFshkSZB9AH3bdgrOphxBbao/edit?gid=1979404871#gid=1979404871){:target="_blank"}
-- [Section 2 (Mon/Wed) F26 Final Project Presentation Time](https://docs.google.com/spreadsheets/d/1BbOlW3br0eThzIEGwqug39G6jgy3ZJRTF82djzRp0IA/edit?gid=1979404871#gid=1979404871){:target="_blank"}
+- The Winter 2027 presentation sign-up sheets for both sections will be posted here.
 
 Your presentation should include a live demonstration of the app and a walkthrough of how you validated it. Be prepared to explain how any part of your code works.
 
@@ -51,7 +50,7 @@ Every team member must be present for the presentation. Being present is worth 5
 Only one team member submits. Paste your GitHub repository address (and your GitHub Pages address, for a web app) into a Word file and then upload the Word file. We grade the project from the repository, so make sure every team member has pushed their final commits. The submission is due at the start of the scheduled presentations.
 
 !!! warning "Everything is due before presentations start"
-    The whole project is due **before the first presentation in your section starts**, even if your team presents later. That includes uploading the Word file to Learning Suite and pushing your final commits to GitHub. Commits pushed after presentations start will not be graded.
+    The whole project is due **before the first presentation in your section starts**, even if your team presents later. That includes uploading the Word file to Canvas and pushing your final commits to GitHub. Commits pushed after presentations start will not be graded.
 
 **Rubric:**
 

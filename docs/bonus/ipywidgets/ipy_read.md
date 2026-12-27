@@ -2,7 +2,7 @@
 
 ---
 
-A graphical user interface, or GUI (pronounced “GOOEY”), includes the buttons, text boxes, images, and other components that a user interacts with in a computer program. For example, when you start Instagram on your phone, print a document from Word, or open Learning Suite, you are interacting with a graphical user interface. Look at these images and consider the various types of interactive components in each of these GUIs:
+A graphical user interface, or GUI (pronounced “GOOEY”), includes the buttons, text boxes, images, and other components that a user interacts with in a computer program. For example, when you start Instagram on your phone, print a document from Word, or open Canvas, you are interacting with a graphical user interface. Look at these images and consider the various types of interactive components in each of these GUIs:
 
 ![Window's GUI](images/windows_gui.png){width=500}
 
@@ -337,7 +337,7 @@ The challenge has two parts, and both are done in the same notebook:
 
 <a href="https://colab.research.google.com/github/byu-cce270/content/blob/main/docs/bonus/ipywidgets/Pre_ipywidgets.ipynb" target="_blank"><img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open In Colab"/></a>
 
-Save your changes, then download the completed notebook with **File | Download | Download .ipynb** and upload it to Learning Suite.
+Save your changes, then download the completed notebook with **File | Download | Download .ipynb** and upload it to Canvas.
 
 ## Part 1 - Quiz Questions
 Each question lists where on this page to find the answer.
@@ -421,7 +421,7 @@ In the code cell of the notebook:
 
 ## Turning in/Rubric
 
-**_REMINDER_** - For this class, **you will download your completed Colab notebook and upload the `.ipynb` file to Learning Suite**. Make sure the notebook you upload is for the correct assignment and contains your finished work.
+**_REMINDER_** - For this class, **you will download your completed Colab notebook and upload the `.ipynb` file to Canvas**. Make sure the notebook you upload is for the correct assignment and contains your finished work.
 
 **Rubric:**
 

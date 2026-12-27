@@ -42,25 +42,25 @@ in the spaces provided.
 
 1. Take a screenshot of the Teaching Assistants page on our class website.
 2. Take a picture of your class folder with your Homework starter sheet in it. Make sure the screenshot shows the folder name you created in Part 1.
-3. On our class website, navigate to the "Office Hours" tab and take a screenshot of the office hours for September 14th to September 18th.
+3. On our class website, navigate to the "Office Hours" tab and take a screenshot of the office hours for the week of January 18th.
 4. Post a message in Microsoft Teams in the Homework Help channel. Take a screenshot.
 
-Next, sign up for a time to meet with a TA using the following link. Include your first and last name:
+Next, sign up for a time to meet with a TA using the sign-up sheet below. Include your first and last name:
 
-:arrow_right: **[Fall 2026 TA Sign Up](https://docs.google.com/spreadsheets/d/1r0YjIhePwttoM_2fr7Az6UOZMdqgoSx489q7yu6wYVA/edit?usp=sharing){:target="_blank"}** :arrow_left:
+**The Winter 2027 TA sign-up sheet will be posted here.**
 
-Once you meet with a TA, they will give you the appropriate amount of points in Learning Suite. 
-Meetings will be from September 8th, 2026 to September 11th, 2026. After the 11th, you will lose 10 points for not meeting with a TA until you complete this assignment.
+Once you meet with a TA, they will give you the appropriate amount of points in Canvas. 
+The meeting dates will be on the sign-up sheet. After the last meeting day, you will lose 10 points for not meeting with a TA until you complete this assignment.
 
 ---
 
 ### Part 4: Turning in your Excel Workbook
 
-For this class, **you will upload your Excel file directly to Learning Suite**. You attach the workbook itself to
+For this class, **you will upload your Excel file directly to Canvas**. You attach the workbook itself to
 the assignment, the same way you would attach a file to an email.
 
 1. Make sure your work is saved, then close the workbook so that all of your changes are written to the file.
-2. Go to the assignment in Learning Suite and upload your `.xlsx` file as an attachment.
+2. Go to the assignment in Canvas and upload your `.xlsx` file as an attachment.
 3. Double-check that the file you uploaded is the one that contains your completed work. It is easy to grab the
    blank starter workbook by mistake.
 
@@ -71,7 +71,7 @@ the assignment, the same way you would attach a file to an email.
 
 ## Rubric
 
-**_REMINDER_** - For this class, **you will upload your Excel file directly to Learning Suite**. Make sure the file you upload is for the correct assignment and contains your finished work.
+**_REMINDER_** - For this class, **you will upload your Excel file directly to Canvas**. Make sure the file you upload is for the correct assignment and contains your finished work.
 
 |                      Item                      | Points Possible |
 |:----------------------------------------------:|:---------------:|

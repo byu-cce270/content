@@ -219,7 +219,7 @@ The optional video [Working with Work Days](https://youtu.be/5or9BN3GanM?si=vqCg
 
 ## Turning In
 
-Upload the completed `.xlsx` file directly to Learning Suite.
+Upload the completed `.xlsx` file directly to Canvas.
 
 1. Save and close the workbook.
 2. Upload it to the correct in-class assignment.

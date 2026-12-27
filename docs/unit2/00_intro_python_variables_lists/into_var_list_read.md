@@ -17,12 +17,12 @@ The text book either has you create a .py file or use the Python console to writ
 ## Storing and Turning In Your Colab Notebooks
 Google Colab automatically saves your notebooks to your Google Drive. You can create a folder in your Google Drive to store all your class notebooks. 
 
-When you are ready to turn in an assignment, you will download the notebook from Colab and upload that file to Learning Suite:
+When you are ready to turn in an assignment, you will download the notebook from Colab and upload that file to Canvas:
 
 1. Run all of your cells one last time so that the output you want the TAs to see is stored in the notebook. In Colab you can do this with **Runtime | Run all**.
 2. Save the notebook with **File | Save** (or Ctrl+S / Cmd+S) so your latest changes are written to Google Drive.
 3. Go to **File | Download | Download .ipynb**. Your browser will download a file ending in `.ipynb`.
-4. Go to the assignment in Learning Suite and upload that `.ipynb` file as an attachment.
+4. Go to the assignment in Canvas and upload that `.ipynb` file as an attachment.
 
 !!! Note
     Download the **.ipynb** version, not the **.py** version. A `.py` file contains only your code — it loses your markdown text blocks and all of your cell output, which the TAs need in order to grade your work.
@@ -103,7 +103,7 @@ In the same Colab notebook, complete Exercises 3-4, 3-5, and 3-6 found in chapte
 
 ## Turning in/Rubric
 
-**_REMINDER_** - For this class, **you will download your completed Colab notebook and upload the `.ipynb` file to Learning Suite**. Make sure the notebook you upload is for the correct assignment and contains your finished work.
+**_REMINDER_** - For this class, **you will download your completed Colab notebook and upload the `.ipynb` file to Canvas**. Make sure the notebook you upload is for the correct assignment and contains your finished work.
 
 **Rubric:**
 

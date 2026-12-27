@@ -183,7 +183,7 @@ Next is easly, we call the function for the 1st client and then for the second c
          
 ---
 
-**Turn in BOTH of the following on Learning Suite:**
+**Turn in BOTH of the following on Canvas:**
 
 - Your completed notebook, downloaded from Colab with **File | Download | Download .ipynb** and uploaded as an attachment
 - The link to your Google Sheet, with sharing and editing turned on, pasted into the feedback box

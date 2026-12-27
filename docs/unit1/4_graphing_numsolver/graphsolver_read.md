@@ -232,10 +232,10 @@ Check that each returned $x$ and $y$ lies inside its boundary conditions and tha
 
 ## Turning in/Rubric
 
-**_REMINDER_** - For this class, **you will upload your Excel file directly to Learning Suite**. Make sure the file you upload is for the correct assignment and contains your finished work.
+**_REMINDER_** - For this class, **you will upload your Excel file directly to Canvas**. Make sure the file you upload is for the correct assignment and contains your finished work.
 
 1. Make sure your work is saved, then close the workbook so that all of your changes are written to the file.
-2. Go to the assignment in Learning Suite and upload your `.xlsx` file as an attachment.
+2. Go to the assignment in Canvas and upload your `.xlsx` file as an attachment.
 3. Double-check that the file you uploaded is the one that contains your completed work.
 
 **Rubric:**

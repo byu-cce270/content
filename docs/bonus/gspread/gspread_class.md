@@ -13,4 +13,4 @@ You can find the In Class Exercise here:
 ---
 
 ## Turning in/Rubric
-Download your completed notebook from Colab with **File | Download | Download .ipynb** and upload the file to Learning Suite. In-class assignment scores are based on valid effort and completion.
+Download your completed notebook from Colab with **File | Download | Download .ipynb** and upload the file to Canvas. In-class assignment scores are based on valid effort and completion.

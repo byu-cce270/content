@@ -10,8 +10,7 @@ Your team will design, build, validate, and present an app that solves a real pr
 
 You will work with the team you formed earlier. If you need to change teams for any reason, contact the head TA or the professor.
 
-- [Section 1 (Tue/Thur) F26 Team Sign up Sheet](https://docs.google.com/spreadsheets/d/1wuC_wtIl35VIJQPS_9wqFshkSZB9AH3bdgrOphxBbao/edit?gid=2018473579#gid=2018473579){:target="_blank"}
-- [Section 2 (Mon/Wed) F26 Team Sign up Sheet](https://docs.google.com/spreadsheets/d/1BbOlW3br0eThzIEGwqug39G6jgy3ZJRTF82djzRp0IA/edit?gid=2018473579#gid=2018473579){:target="_blank"}
+- The Winter 2027 team sign-up sheets for both sections will be posted here.
 
 ## The Three Stages
 

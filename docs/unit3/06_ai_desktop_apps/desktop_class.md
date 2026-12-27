@@ -145,7 +145,7 @@ When it runs, keep going if you want to. Add levels, a scoreboard, better graphi
 
 ## Turning in/Rubric
 
-Upload a **`.zip` of your `beam_desktop` folder** to Learning Suite. On Windows, right-click the folder and choose **Send to → Compressed (zipped) folder**. On a Mac, right-click the folder and choose **Compress "beam_desktop"**. Paste your GitHub repository address in the submission comments.
+Upload a **`.zip` of your `beam_desktop` folder** to Canvas. On Windows, right-click the folder and choose **Send to → Compressed (zipped) folder**. On a Mac, right-click the folder and choose **Compress "beam_desktop"**. Paste your GitHub repository address in the submission comments.
 
 **Rubric:**
 

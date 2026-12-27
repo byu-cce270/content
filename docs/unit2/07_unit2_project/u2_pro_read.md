@@ -143,7 +143,7 @@ Choose a previous homework assignment from this unit. In a Microsoft Word docume
 
 ## Turning in/Rubric
 
-**_REMINDER_** - For this class, **you will upload your Word file directly to Learning Suite**. Make sure the file you upload is for the correct assignment and contains your finished work.
+**_REMINDER_** - For this class, **you will upload your Word file directly to Canvas**. Make sure the file you upload is for the correct assignment and contains your finished work.
 
 **Rubric:**
 

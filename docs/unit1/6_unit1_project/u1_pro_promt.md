@@ -7,8 +7,7 @@
 1. Form a team of 3 members and choose a group name. Record your team name and members of your team here:
 </br>(Please note that you will be with this team for all other projects and will use this name the whole semester. So choose wisely)
 
-   - [Section 1 (Tue/Thur) F26 Team Sign up Sheet](https://docs.google.com/spreadsheets/d/1wuC_wtIl35VIJQPS_9wqFshkSZB9AH3bdgrOphxBbao/edit?gid=2018473579#gid=2018473579){:target="_blank"}
-   - [Section 2 (Mon/Wed) F26 Team Sign up Sheet](https://docs.google.com/spreadsheets/d/1BbOlW3br0eThzIEGwqug39G6jgy3ZJRTF82djzRp0IA/edit?gid=2018473579#gid=2018473579){:target="_blank"}
+   - The Winter 2027 team sign-up sheets for both sections will be posted here.
 
 2. You will then choose one of the three prompts listed below.
 
@@ -59,15 +58,15 @@ Create a professional spreadsheet that can be used to generate bills for landsca
 
 ## Turning in/Rubric
 
-**_REMINDER_** - For this class, **you will upload your Excel file directly to Learning Suite**. Make sure the file you upload is for the correct assignment and contains your finished work.
+**_REMINDER_** - For this class, **you will upload your Excel file directly to Canvas**. Make sure the file you upload is for the correct assignment and contains your finished work.
 
 1. Name your workbook something like "(Your-Team-Name)-Unit-1-Project.xlsx".
 2. Make sure your work is saved, then close the workbook so that all of your changes are written to the file.
-3. Go to the assignment in Learning Suite and upload your `.xlsx` file as an attachment.
+3. Go to the assignment in Canvas and upload your `.xlsx` file as an attachment.
 4. Double-check that the file you uploaded is the one that contains your completed work.
 
 Only one team member needs to turn in the project. That team member should submit both of the following on the
-assignment in Learning Suite:
+assignment in Canvas:
 
    - The Excel (.xlsx) file, uploaded as an attachment
    - The link to watch the video, pasted into the feedback box

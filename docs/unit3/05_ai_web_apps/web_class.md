@@ -135,7 +135,7 @@ Add **two features**, one at a time. Your app's section lists a few ideas, but y
 
 ## Turning in/Rubric
 
-Upload `index.html` to Learning Suite, and paste your GitHub Pages address (for example, `https://your-username.github.io/your-repo-name/`) in the submission comments.
+Upload `index.html` to Canvas, and paste your GitHub Pages address (for example, `https://your-username.github.io/your-repo-name/`) in the submission comments.
 
 **Rubric:**
 

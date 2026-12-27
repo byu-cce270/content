@@ -24,7 +24,7 @@ In addition to the accident data, we will be working with datetime data. We will
 			
 ## Turning in/Rubric
 
-**_REMINDER_** - For this class, **you will download your completed Colab notebook and upload the `.ipynb` file to Learning Suite**. Make sure the notebook you upload is for the correct assignment and contains your finished work.
+**_REMINDER_** - For this class, **you will download your completed Colab notebook and upload the `.ipynb` file to Canvas**. Make sure the notebook you upload is for the correct assignment and contains your finished work.
 
 **Rubric:**
 

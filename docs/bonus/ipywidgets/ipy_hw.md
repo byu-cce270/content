@@ -22,7 +22,7 @@ In this homework assignment, you will practice using random numbers, making GUIâ
       - Add at least 3 GUIs for user interaction 
       - Show the results in an HTML GUI
 4. Check the rubric to make sure you have completed all the requirements.
-5. Run all of your cells, then download the notebook with **File | Download | Download .ipynb** and upload the file to Learning Suite.
+5. Run all of your cells, then download the notebook with **File | Download | Download .ipynb** and upload the file to Canvas.
 
 ### Ideas for GUIs
 
@@ -37,7 +37,7 @@ In this homework assignment, you will practice using random numbers, making GUIâ
 
 # Turning In/Rubric
 
-Run all of your cells so your output is saved, then download the notebook with **File | Download | Download .ipynb** and upload the file to Learning Suite. ONLY turn in the notebook. **You don't need to turn in the file you created.**
+Run all of your cells so your output is saved, then download the notebook with **File | Download | Download .ipynb** and upload the file to Canvas. ONLY turn in the notebook. **You don't need to turn in the file you created.**
 
 |                                         **Item**                                          | **Amount** |
 |:-----------------------------------------------------------------------------------------:|:----------:|

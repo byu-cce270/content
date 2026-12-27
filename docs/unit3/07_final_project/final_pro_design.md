@@ -175,7 +175,7 @@ Add a **Team workflow** section to the spec that says who is responsible for whi
 
 # Turning In/Rubric
 
-Only one team member needs to turn in the design. Upload `spec.md` to Learning Suite, and paste your team repository's GitHub address in the submission comments.
+Only one team member needs to turn in the design. Upload `spec.md` to Canvas, and paste your team repository's GitHub address in the submission comments.
 
 |                                    **Item**                                     | **Amount** |
 |:-------------------------------------------------------------------------------:|:----------:|

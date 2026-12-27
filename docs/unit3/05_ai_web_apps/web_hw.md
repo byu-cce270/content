@@ -228,18 +228,18 @@ A bridge design game. Design a truss bridge across a 60 ft gap, then drive vehic
 ## Turning in/Rubric
 
 !!! note "Do not put your name or NetID in the file"
-    Learning Suite records who submitted each file, so your name is not needed
+    Canvas records who submitted each file, so your name is not needed
     inside the file itself. Leaving it out means your work can be graded
     anonymously, which keeps grading fair. Your GitHub Pages address will show
     your GitHub username, which is fine for this assignment.
 
-Upload these three files to Learning Suite:
+Upload these three files to Canvas:
 
 1. `index.html` - your app
 2. `spec.md` - your final spec, including your validation case, the source of its expected values, and the app's results
 3. `prompts.md` - the prompt log the agent kept, which you have read and corrected
 
-Paste your GitHub Pages address (for example, `https://your-username.github.io/your-repo-name/`) in the Learning Suite submission comments.
+Paste your GitHub Pages address (for example, `https://your-username.github.io/your-repo-name/`) in the Canvas submission comments.
 
 **Rubric:**
 
