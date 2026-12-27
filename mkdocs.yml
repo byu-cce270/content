@@ -51,11 +51,11 @@ plugins:
 nav:
   - Home: index.md
   - Class Resources:
+    - Syllabus: resources/syllabus.md
     - Textbooks: resources/textbooks/textbooks.md
     - Teaching Assistants (TAs):
       - TAs: resources/ta/tas.md
       - Office Hours: resources/ta/ta_hours.md
-    - Grading Policy: resources/ta/grading_policy.md
     - Excel Review:
         - Cells and Formulas Review: resources/excel_review/basic_excel_review.md
 
