@@ -52,10 +52,11 @@ nav:
   - Home: index.md
   - Class Resources:
     - Syllabus: resources/syllabus.md
-    - Textbooks: resources/textbooks/textbooks.md
+    - Optional Textbooks: resources/textbooks/textbooks.md
     - Teaching Assistants (TAs):
       - TAs: resources/ta/tas.md
       - Office Hours: resources/ta/ta_hours.md
+      - Grading Responsibilities: resources/ta/grading_responsibilities.md
     - Excel Review:
         - Cells and Formulas Review: resources/excel_review/basic_excel_review.md
 

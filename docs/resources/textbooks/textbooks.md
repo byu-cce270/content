@@ -1,6 +1,12 @@
-# How to Access the Textbooks
+# Optional Textbooks
 
-To access the textbooks we will be using for the Python section of this course, go to one of the following links:
+You don't need to buy a textbook for this class. The readings are on this website. A lot of the Python content was pulled from or inspired by the two books below, so they can be helpful to read too. Both are free through BYU.
+
+Some Unit 2 readings still use chapters and problems from Python Crash Course. Those readings will link you to the chapter.
+
+## How to Access the Textbooks
+
+To access the books, go to one of the following links:
 
 [Python Crash Course, 3rd Edition - O'Reilly](https://lib.byu.edu/remoteauth/?url=https://www.lib.byu.edu/cgi-bin/remoteauth.pl?url=https://learning.oreilly.com/library/view/~/9781098156664/?ar&orpq&email=^u){target="_blank"}
 

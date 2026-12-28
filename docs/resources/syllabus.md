@@ -14,7 +14,7 @@
 | Canvas | Turn in assignments, take quizzes and exams, and see your grades. Both sections share one Canvas course |
 | Questions | Microsoft Teams. See [the TA page](ta/tas.md) for who to contact |
 | Office hours | CB 375. See the [office hours calendar](ta/ta_hours.md) |
-| Textbooks | See [Textbooks](textbooks/textbooks.md) |
+| Textbooks | None required. See [Optional Textbooks](textbooks/textbooks.md) for extra reading |
 
 ---
 
@@ -111,7 +111,7 @@ with a TA ahead of time.
 - Late work for a unit is accepted until that unit's exam closes. After that, it is only accepted if your grade in the
   class is below 70%.
 - Pre-class exercises and in-class quizzes can't be made up.
-- If you turn something in late, message the TA who grades it. The [TA page](ta/tas.md) lists who grades each assignment.
+- If you turn something in late, message the TA who grades it. The [Grading Responsibilities](ta/grading_responsibilities.md) page lists who grades each assignment.
 - A file in the wrong format gets a 0 until the right file is turned in, and the late penalty still applies. Turn in Excel
   work as an `.xlsx` file, Python work as an `.ipynb` file, and projects with data files as one `.zip` file.
 
@@ -177,7 +177,7 @@ If you have an academic accommodation, set up a meeting with your professor so w
 
 ### Questions About a Grade
 
-Message the TA who graded the assignment. The [TA page](ta/tas.md) lists who grades each one.
+Message the TA who graded the assignment. The [Grading Responsibilities](ta/grading_responsibilities.md) page lists who grades each one.
 
 ---
 
