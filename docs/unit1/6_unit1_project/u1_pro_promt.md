@@ -7,7 +7,8 @@
 1. Form a team of 3 members and choose a group name. Record your team name and members of your team here:
 </br>(Please note that you will be with this team for all other projects and will use this name the whole semester. So choose wisely)
 
-   - The Winter 2027 team sign-up sheets for both sections will be posted here.
+   - [Section 1 (Tue/Thur) W27 Team Sign up Sheet](https://docs.google.com/spreadsheets/d/1g7-FLjrNiK2GpMkkwLYxPP900oX2LikWCMJrYTDmPno/edit?gid=2018473579#gid=2018473579){:target="_blank"}
+   - [Section 2 (Mon/Wed) W27 Team Sign up Sheet](https://docs.google.com/spreadsheets/d/1BtLeoofYkQDlOeoiL6B7GBs5QKPJ6t-TDvPqbDBJ7As/edit?gid=2018473579#gid=2018473579){:target="_blank"}
 
 2. You will then choose one of the three prompts listed below.
 

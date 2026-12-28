@@ -37,7 +37,8 @@ This is a team project, and we grade it that way:
 
 Sign up for a time to present your project to the class:
 
-- The Winter 2027 presentation sign-up sheets for both sections will be posted here.
+- [Section 1 (Tue/Thur) W27 Final Project Presentation Time](https://docs.google.com/spreadsheets/d/1g7-FLjrNiK2GpMkkwLYxPP900oX2LikWCMJrYTDmPno/edit?gid=1979404871#gid=1979404871){:target="_blank"}
+- [Section 2 (Mon/Wed) W27 Final Project Presentation Time](https://docs.google.com/spreadsheets/d/1BtLeoofYkQDlOeoiL6B7GBs5QKPJ6t-TDvPqbDBJ7As/edit?gid=1979404871#gid=1979404871){:target="_blank"}
 
 Your presentation should include a live demonstration of the app and a walkthrough of how you validated it. Be prepared to explain how any part of your code works.
 

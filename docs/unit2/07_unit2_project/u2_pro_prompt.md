@@ -14,7 +14,8 @@
 1. Assemble your team. Here is the google sheet where you declared this in case you forget:
 </br>(If you need to change teams for any reason, please contact the head TA or the professor)
 
-   - The Winter 2027 team sign-up sheets for both sections will be posted here.
+   - [Section 1 (Tue/Thur) W27 Team Sign up Sheet](https://docs.google.com/spreadsheets/d/1g7-FLjrNiK2GpMkkwLYxPP900oX2LikWCMJrYTDmPno/edit?gid=2018473579#gid=2018473579){:target="_blank"}
+   - [Section 2 (Mon/Wed) W27 Team Sign up Sheet](https://docs.google.com/spreadsheets/d/1BtLeoofYkQDlOeoiL6B7GBs5QKPJ6t-TDvPqbDBJ7As/edit?gid=2018473579#gid=2018473579){:target="_blank"}
 
 2. You will then choose one of the three prompts listed below.
 
