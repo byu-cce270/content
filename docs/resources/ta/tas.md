@@ -51,7 +51,7 @@ If you submit an assignment late, be sure to let the grading TA know so they’r
 <br>**Alexander Cannon** - Bio coming soon!
 
 ![paige_g_ta_profile.jpg](images/paige_g_ta_profile.jpg){width=100px}
-<br>**Paige Gordichuk** - Bio coming soon!
+<br>**Paige Gordichuk** - I’m a civil engineering senior from Vancouver, Canada! I love camping, national parks, and playing electric guitar. This is my first semester as a TA, and I’m excited to get to know and help you guys!
 
-![image_coming_soon.jpg](images/image_coming_soon.jpg){width=100px}
-<br>**Colin Carrick** - Bio coming soon!
+![colin_c_ta_profile.jpg](images/colin_c_ta_profile.jpg){width=100px}
+<br>**Colin Carrick** - I was born in Ridgecrest, California, and raised in Saratoga Springs, Utah, with four siblings whom I love dearly! Through my missionary service in Orlando, Florida, I became fluent in Haitian Creole and also developed skills in French. I enjoy playing video games, watching movies, long-distance running, rollerblading, blacksmithing, and hiking. My passion for working with my hands and serving others inspired me to pursue civil engineering, and I’m excited to help you learn and succeed in this class!
