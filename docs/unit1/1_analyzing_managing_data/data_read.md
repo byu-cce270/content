@@ -199,14 +199,18 @@ Notice that activating the filters does _not_ open a dialog box. Instead, activa
 
 ![filter_button.png](images/filter_button.png)
 
-**3. Click the filter button in the header row.** Once you have activated the filters, you'll see little boxes appear on the right side of every cell in the header row. Clicking on one of these little boxes will open a menu with various option for filtering and sorting the data in that specific column. **Read through** all the options and hover your mouse over each one to see their submenus.
+**3. Click the filter button in the header row.** Once you have activated the filters, you'll see little boxes appear on the right side of every cell in the header row. Clicking on one of these little boxes will open a menu with various option for filtering and sorting the data in that specific column. 
 
-!!! note "Sorting Options"
-    Excel will automatically try to recognize the type of data in a column and will change the sorting options at the top of the filter menu accordingly. Dates can be sorted by oldest or most recent. Numbers can be sorted by largest or smallest. Text can be sorted in alphabetical or reverse alphabetical order.
+
 
 ![filter_menu.png](images/filter_menu.png)
 
-In filter menu, notice the list of names with all the check boxes next to them. In your workbook, uncheck `(Select All)` at the top of the list then check the name `Jay Peralta`. 
+**4. Fill out the dialog box.** Once the filter menu appears, **Read through** all the options and hover your mouse over each one to see their submenus. You need to be vaguely aware of what filters are available. In a real-world application, just knowing that a feature exists can be enough to start searching online to remind yourself how to use it.
+
+In the filter menu, notice the list of names with all the check boxes next to them. In your workbook, uncheck `(Select All)` at the top of the list then check the name `Jay Peralta`. 
+
+!!! note "Sorting Options"
+    Excel will automatically try to recognize the type of data in a column and will change the sorting options at the top of the filter menu accordingly. Dates can be sorted by oldest or most recent. Numbers can be sorted by largest or smallest. Text can be sorted in alphabetical or reverse alphabetical order.
 
 **5. Click `OK`.** Once you click `OK` at the bottom of the filter menu, you're workbook should look similar to the screenshot below. Obviously, only items checked out by Jay Peralta are shown, but there are a couple other changes you should notice. 
 
