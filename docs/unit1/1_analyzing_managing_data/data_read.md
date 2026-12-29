@@ -57,11 +57,11 @@ Clicking `Conditional Formatting` will open a drop-down menu with various option
 
 **3. Select the desired rule.** There are several options to choose from including Highlight Cells Rules, Top/Bottom Rules, Data Bars, Color Scales, and Icon Sets. These are the most commonly used rules which is why they each have a dedicated button. Can you guess what each rule does? If one of the rules doesn't make sense to you, click on it and try playing around with it.
 
-At the bottom of the drop down are three final options: New Rule, Clear Rules, and Manage Rules. New Rule will let you make a custom rule from scratch without having to undue default settings in the previous options. Clear Rules will remove all conditional formatting from the selected cells. Manage Rules will open a dialog box showing all the formatting rules currently applied to the selected cells. 
+At the bottom of the drop down are three final options: New Rule, Clear Rules, and Manage Rules. New Rule will let you make a custom rule from scratch without having to undo default settings in the previous options. Clear Rules will remove all conditional formatting from the selected cells. Manage Rules will open a dialog box showing all the formatting rules currently applied to the selected cells. 
 
 ![CondFormat3.png](../2_lookup_match_if/images/CondFormat3.png)
 
-In your pre-class assignment, we want to highlight all the cells that contain `Camera`. Make sure cells B2:B30 are selected. Click the `Highlight Cells Rules` option, than the `Text That Contains` option. A dialog box should appear.
+In your pre-class assignment, we want to highlight all the cells that contain `Camera`. Make sure cells B2:B30 are selected. Click the `Highlight Cells Rules` option, then the `Text That Contains` option. A dialog box should appear.
 
 ![CondFormat4.png](../2_lookup_match_if/images/CondFormat4.png)
 
