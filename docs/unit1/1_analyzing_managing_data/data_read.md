@@ -42,7 +42,7 @@ To apply conditional formatting to your data in Excel, follow the five general s
 
 We will now go into more detail about each of these five steps. Make sure you have the pre-class assignment open so you can follow along.
 
-**1. Select a range of cells.** These are the cells that will be formatted. This can be a single cell, a row, a column, or a range of cells. In your pre-class assignment, select cells B2 through B30.
+**1. Select a range of cells.** These are the cells that will be formatted. This can be a single cell, a row, a column, or a range of cells. In your pre-class assignment, select cells B2 through B30. You select cells by clicking and dragging from the first cell to the last cell. The letters and numbers refer to the column names and row numbers along the sides of the spreadsheet.
 
 ![CondFormat1.png](images/selecting_cells.png)
 
