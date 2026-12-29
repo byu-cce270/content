@@ -199,7 +199,7 @@ Notice that activating the filters does _not_ open a dialog box. Instead, activa
 
 ![filter_button.png](images/filter_button.png)
 
-**3. Click the filter button in the header row.** Once you have activated the filters, you'll see little boxes appear on the right side of every cell in the header row. Clicking on one of these little boxes will open a menu with various option for filtering and sorting the data in that specific column. 
+**3. Click the filter button in the header row.** Once you have activated the filters, you'll see little boxes appear on the right side of every cell in the header row. Clicking on one of these little boxes will open a menu with various options for filtering and sorting the data in that specific column. 
 
 
 
