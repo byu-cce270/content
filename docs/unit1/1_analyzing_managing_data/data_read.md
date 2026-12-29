@@ -1,3 +1,4 @@
+
 #  Reading: Analyzing & Managing Data
 
 ---
@@ -41,9 +42,12 @@ To apply conditional formatting to your data in Excel, follow the five general s
 
 We will now go into more detail about each of these five steps. Make sure you have the pre-class assignment open so you can follow along.
 
-**1. Select a range of cells.** These are the cells that will be formatted. This can be a single cell, a row, a column, or a range of cells. In your pre-class assignment, select cells B2:B30.
+**1. Select a range of cells.** These are the cells that will be formatted. This can be a single cell, a row, a column, or a range of cells. In your pre-class assignment, select cells B2 through B30.
 
 ![CondFormat1.png](images/selecting_cells.png)
+
+!!! note "Cell Ranges"
+    In Excel, cell ranges are written with a colon, like this: `B2:B30`. We encourage students to type their own work more than copying and pasting, so this textbook may give cell ranges as `B2 through B30` or as `B2:B30` depending on circumstances.
 
 **2. In the ribbon, go to Home -> Styles -> Conditional Formatting.** The screenshot below shows where to find the Home tab and the Conditional Formatting button in the styles section. Please note that this screenshot was taken when excel was taking up only part of the screen. If you are working on a larger screen, or have excel shown in full-screen, the ribbon may look a little different.
 
