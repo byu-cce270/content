@@ -4,7 +4,7 @@
 
 In Excel, there are many ways to analyze and display data. For this topic, you will focus on Conditional Formatting, Filtering Data, Excel Tables, and working with Functions. These are all important tools to know when working with data in Excel. They will help you to better understand your data and make it easier to read and analyze. In this reading, you will learn what these tools are and how to use them.
 
-First, download the pre-class assignment by clicking this link: [Pre-Analyzing-&-Managing-Data.xlsx](Pre-Analyzing-%26-Managing-Data.xlsx).  Make sure to save it in the folder you created for this class. You will practice what you read in this file. Save your changes as you go. 
+First, download the pre-class assignment by clicking this link: [Pre-Analyzing-&-Managing-Data.xlsx](Pre-Analyzing-%26-Managing-Data.xlsx).  The workbook is a modified version of one from this website [Filtering and Sorting Data](https://edu.gcfglobal.org/en/googlespreadsheets/sorting-and-filtering-data/1/){:target="_blank"}. Make sure to save it in the folder you created for this class. You will make changes to this workbook **throughout** the reading. Do not skip sections even if you think you know what you're doing. You might miss instructions for your assignment. Make sure to save your progress.
 
 Open the excel file now and look over it. What kind of data does it contain? Knowing what data you're dealing with makes it much easier to work with. 
 
@@ -14,8 +14,7 @@ Open the excel file now and look over it. What kind of data does it contain? Kno
 The excel file looks to be a record of who checked out what equipment, when, and for how long. 
 </details>
 
-!!! note "Reading Excel instructions"
-    A reference such as `A2:F30` means every cell from A2 through F30. A ribbon path such as **Data -> Filter** means select the **Data** tab, then select **Filter**. Review [Cells and Formulas](../../resources/excel_review/basic_excel_review.md) for worksheet and workbook terms, relative and absolute references, and named cells.
+
 
 ---
 
@@ -129,7 +128,7 @@ Conditional formatting rules can also be copied to other cells. Select the cells
 To see more examples of conditional formatting and the different options available, check out this link from 
 W3Schools: [Conditional Formatting](https://www.w3schools.com/excel/excel_conditional_formatting.php){:target="_blank"}
 
-### Practice Conditional Formatting
+### Practice on Your Own
 
 * Manage the formatting rules so highlighting 'Camera' in red is the top priority.
 * Using conditional formatting, highlight any ID numbers between 1000 and 2500. Set the background to orange and the text to black.
@@ -164,56 +163,99 @@ It is okay to search for additional tutorials online. Excel is a well-known prog
 
 ---
 
-## Filtering Data
+## Filtering and Sorting Data
 
-Filtering data is a feature in Excel that allows you to show only the data that meets certain criteria. This can be useful when you have a large data set and only want to focus on a specific section of it. This differs from conditional formatting as filtering allows you to change the range of data you see, while conditional formatting changes the visual aspect of the data but does not alter the view range.
+Filtering data is a feature in Excel that allows you to show only the data that meets certain criteria. This can be useful when you have a large data set and only want to focus on a specific section of it. This differs from conditional formatting. Conditional formatting changes the visual aspect of the data, but cannot hide the cells. Filtering allows you to hide cells with out deleting or moving any data. Removing the filters will immediately show all the data again.
 
-To set up filtering in Excel, follow these steps:
+Sorting data is a feature in Excel that allows you to automatically move data around and is temporary. Once you remove any sorting, the data will go back to it's original location.
 
-1. Select the complete data range, including its header row and every related column. If you select one cell within a contiguous data range, Excel can usually detect the surrounding range, but you should confirm that every related column is included.
+To set up filtering in Excel, follow these general steps:
 
-![FilData1.png](../2_lookup_match_if/images/FilData1.png)
+1. Select a range of cells.
+2. Click **Data -> Sort & Filter -> Filter** to activate filters.
+3. Click the filter button in the header row.
+4. Fill out the dialog box.
+5. Click 'OK'.
 
-2. Go to the **Data** tab and select **Filter**. Alternatively, on the **Home** tab, select **Sort & Filter > Filter**. You can also use **Ctrl + Shift + L** in Windows. On a Mac, use **Command + Shift + F** or **Ctrl + Shift + L**.
+We will walk through an example using your pre-class workbook.
 
-![FilData2.png](../2_lookup_match_if/images/FilData2.png)
-![FilData0.png](../2_lookup_match_if/images/FilData0.png)
+**1. Select a range of cells.** Include the header row (i.e. the name of each column) and and all the related columns. If you select only one cell within a contiguous data range, Excel can usually detect the surrounding data, but it's safer to manually select the data. For particularly large datasets, you can select the entire column rather than scrolling down to the last row. To select entire columns, hover the mouse over the column letter, then click and drag to select the columns. 
 
-3. Excel will add a filter button to each cell in the header row.
+In your workbook, only select the range A1:F30. Make sure to include the headers in row one.
 
-![FilData3.png](../2_lookup_match_if/images/FilData3.png)
+**2. Click Data -> Sort&Filter -> Filter.** The filtering tool is so popular that Microsoft has provided multiple ways to activate it. In the screenshot below, we have shown one method to activate the filters via **Data -> Sort&Filter -> Filter**. You can also activate the filters by going through **Home -> Editing -> Sort&Filter -> Filter**. Keyboard shortcuts are available for Windows and Mac for the desktop version of Excel. 
 
-4. To filter the data, click on the filter icon in the header of the column you want to filter. This will open a drop-down menu with several options for filtering the data.
+Windows: **Ctrl + Shift + L**
+<br>Mac: **Command + Shift + F** _or_ **Ctrl + Shift + L**
 
-![FilData4.png](../2_lookup_match_if/images/FilData4.png)
+Notice that activating the filters does _not_ open a dialog box. Instead, activating the filters adds little boxes with arrows pointing down in each cell of the header row. We'll explain these little boxes in the next step.
 
-5. There are many ways to filter data, including:
-   - Filter by values/number: This allows you to filter the data based on specific values or numbers. For example, if you have a column of numbers and only want to see the rows with values greater than 50, you can filter the data to only show those rows.
-   - Filter by color: This allows you to filter the data based on the color of the cells. For example, if you have cells that are highlighted in red, you can filter the data to only show those rows.
+!!! note "Ribbon Size"
+    The size and layout of the excel ribbon changes depending on the how much space Excel is taking up on your screen. Throughout Unit 1, we will show various ribbon layouts, but the menu paths will stay the same.
 
-![FilData5.png](../2_lookup_match_if/images/FilData5.png)
+![filter_button.png](images/filter_button.png)
 
-6. To filter by values, select the "Number Filters" option from the drop-down menu. This will open a sub-menu with several options for filtering the data based on numbers. You can choose to filter by "Equals", "Does Not Equal", "Greater Than", "Less Than", "Between", and more. In this case we will select "Greater Than" and enter the value we want to filter by. This will then open the following dialog box:
+**3. Click the filter button in the header row.** Once you have activated the filters, you'll see little boxes appear on the right side of every cell in the header row. Clicking on one of these little boxes will open a menu with various option for filtering and sorting the data in that specific column. **Read through** all the options and hover your mouse over each one to see their submenus.
 
-![FilData6.png](../2_lookup_match_if/images/FilData6.png)
+!!! note "Sorting Options"
+    Excel will automatically try to recognize the type of data in a column and will change the sorting options at the top of the filter menu accordingly. Dates can be sorted by oldest or most recent. Numbers can be sorted by largest or smallest. Text can be sorted in alphabetical or reverse alphabetical order.
 
-7. In this dialog box, you can add two conditions to filter by, such as "greater than" and/or "less than". You can also choose to filter by "Top 10" or "Above Average" to show only the top or bottom values in the data set. Once you have selected the conditions you want to filter by, click "OK" to apply the filter.
+![filter_menu.png](images/filter_menu.png)
 
-![FilData7.png](../2_lookup_match_if/images/FilData7.png)
+In filter menu, notice the list of names with all the check boxes next to them. In your workbook, uncheck '(Select All)' at the top of the list then check the name 'Jay Peralta'. 
 
-8. After a filter is applied, the rows that do not meet the criteria will be hidden from view. You can tell that a filter is applied by looking at the filter icon in the header of the column. The icon will change to show that a filter is applied. (See the difference between the arrows in the top right of the image below) Also note that the row numbers will also reflect the hidden rows.
+**5. Click 'OK'.** Once you click 'OK' at the bottom of the filter menu, you're workbook should look similar to the screenshot below. Obviously, only items checked out by Jay Peralta are shown, but there are a couple other changes you should notice. 
 
-![FilData8.png](../2_lookup_match_if/images/FilData8.png)
+First, the filter button in the header changed from a down arrow to a funnel icon. If the filter button ever shows something other than the default downwards triangle, then you know that some kind of filter or sorting is being applied to the data. 
 
-9. To remove a filter from one column, click its filter button and select **Clear Filter From [Column Name]**. This will show all values for that column while retaining filters on other columns. To clear all active filters, go to the **Data** tab and select **Clear** from the Sort & Filter group.
+Second, the row numbers changed color and skip some numbers. This is another indicator that a filter is active. It also assures you that data has not been deleted, only hidden. 
 
-![FilData9.png](../2_lookup_match_if/images/FilData9.png)
+![filtered_data.png](images/filtered_data.png)
 
-Filters can be applied to multiple columns at the same time. These filters are **additive**: each additional filter further reduces the visible records. For example, filtering the Type column for Camera and the Days Checked Out column for values of 5 or greater displays only rows that meet both conditions. You can also use **Custom Filter** to combine multiple criteria within a column.
+!!! note "Always check for filters"
+    When you first open a workbook someone has shared with you, check if any filters are active. It's easy to see just by looking at the headers if filters are even available and if any are currently in use. You don't want to start a project thinking there's only a few items in a table when there might actually be hundreds or thousands.
+
+### Additional Facts About Filtering
+
+To remove a filter from one column, click its filter button and select **Clear Filter From [Column Name]**. This will show all values for that column while retaining filters on other columns. To clear all active filters, go to the **Data** tab and select **Clear** from the Sort & Filter group.
+
+In your workbook, clear the filter in the 'Checked Out By' column. Your workbook should go back to what it was before. 
+
+![clearing_filters.png](images/clearing_filters.png)
+
+Filters can be applied to multiple columns at the same time. These filters are **additive**: each additional filter further reduces the visible records. You can also use **Custom Filter** to combine multiple criteria within a column. 
 
 For more help on creating custom filters, check out: [Filter by using advanced criteria](https://support.microsoft.com/en-us/office/filter-by-using-advanced-criteria-4c9222fe-8529-4cd7-a898-3f16abdff32b){:target="_blank"}
 
 For more general help on filtering data in Excel, check out the following websites: [Filter data in a range or table](https://support.microsoft.com/en-us/office/filter-data-in-a-range-or-table-01832226-31b5-4568-8806-38c37dcc180e){:target="_blank"} and [Excel Filters by W3Schools](https://www.w3schools.com/excel/excel_filter.php){:target="_blank"}
+
+### Practice on Your Own
+
+- **Sort** the spreadsheet by the **Checked Out** date from most recent to the oldest.
+- **Filter** the **Days Checked Out** column to show only values of 5 or greater **without using the checkboxes**.
+
+<details markdown="1">
+<summary><b>Hint: Sorting</b></summary>
+
+The sorting options can be found in the menu that pops up when you click the filter button in the header. 
+
+Click the filter button at the top of the 'Checked Out' column in column D, read the options, and click whichever one sorts the data from recent to oldest.
+
+</details>
+
+<details markdown="1">
+<summary><b>Hint: Filtering</b></summary>
+
+In the filter menu that pops up after clicking on the filter button in the header, there is a 'Number Filters' option. Click the 'Numbers Filters' option and another menu will appear.
+
+Read through that menu and click the one best suits the assignment.
+
+</details>
+
+Once you're done, your workbook should look similar to the screenshot below.
+
+![sorted_and_filtered.png](images/sorted_and_filtered.png)
+
 
 ---
 
@@ -352,19 +394,11 @@ For more information, see [Freeze panes to lock rows and columns](https://suppor
 
 ## Pre-Class Quiz Challenge
 
-1. First download the starter workbook: [Pre-Analyzing-&-Managing-Data.xlsx](Pre-Analyzing-%26-Managing-Data.xlsx) and save it to the CCE 270 folder you created for this class.
-   <br>Before you start, make sure to make a copy of the file.
-   <br>The challenge is a modified version of one from this website [Filtering and Sorting Data](https://edu.gcfglobal.org/en/googlespreadsheets/sorting-and-filtering-data/1/){:target="_blank"}. 
-2. **Highlight** the cells in **B2:B30** that contain Camera.
-   <br> Hint: Use conditional formatting
-3. **Highlight** the cells in **A2:A30** that have an ID number between 1000 and 2500.
-4. Select cells **A1:F30** and add a **Filter**. 
-5. **Sort** the spreadsheet by the **Checked Out** date from most recent to the oldest.
-6. **Filter** the **Days Checked Out** column to show only values of 5 or greater.
+
 7. Fill in the **Days Checked Out Statistics** area in rows 34-38 using the **Days Checked Out** values in **F2:F30**. Use `STDEV` for standard deviation.
 8. When you're finished, your spreadsheet should look something like this:
 
-![Pre-Analyzing-&-Managing-Data-Challenge-Solution.png](images/Pre-Analyzing-%26-Managing-Data-Challenge-Solution.png)
+![screenshot of the key](images/final_pre-class.png)
 
 ---
 
