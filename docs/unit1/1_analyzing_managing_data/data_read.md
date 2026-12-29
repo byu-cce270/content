@@ -37,7 +37,7 @@ To apply conditional formatting to your data in Excel, follow the five general s
 2. In the ribbon, go to **Home -> Styles -> Conditional Formatting**
 3. Select the desired rule
 4. Fill out the dialog box that pops up
-5. click 'OK'
+5. click `OK`
 
 We will now go into more detail about each of these five steps. Make sure you have the pre-class assignment open so you can follow along.
 
@@ -47,7 +47,7 @@ We will now go into more detail about each of these five steps. Make sure you ha
 
 **2. In the ribbon, go to Home -> Styles -> Conditional Formatting.** The screenshot below shows where to find the Home tab and the Conditional Formatting button in the styles section. Please note that this screenshot was taken when excel was taking up only part of the screen. If you are working on a larger screen, or have excel shown in full-screen, the ribbon may look a little different.
 
-Clicking 'Conditional Formatting' will open a drop-down menu with various options.
+Clicking `Conditional Formatting` will open a drop-down menu with various options.
 
 ![conditional_formatting_button.png](images/conditional_formatting_button.png) 
 
@@ -57,13 +57,13 @@ At the bottom of the drop down are three final options: New Rule, Clear Rules, a
 
 ![CondFormat3.png](../2_lookup_match_if/images/CondFormat3.png)
 
-In your pre-class assignment, we want to highlight all the cells that contain 'Camera'. Make sure cells B2:B30 are selected. Click the 'Highlight Cells Rules' option, than the 'Text That Contains' option. A dialog box should appear.
+In your pre-class assignment, we want to highlight all the cells that contain `Camera`. Make sure cells B2:B30 are selected. Click the `Highlight Cells Rules` option, than the `Text That Contains` option. A dialog box should appear.
 
 ![CondFormat4.png](../2_lookup_match_if/images/CondFormat4.png)
 
 **4. Fill out the dialog box that pops up.** dialog boxes are the little windows that pop up after clicking on a rule. Whenever one pops up, make sure to look over it carefully and provide the information it asks for. Sometimes, selecting an option in one dialog box will create a second dialog box asking for more information.
 
-The dialog box in your assignment should be titled 'Text That Contains' just like the rule we selected. The first textbox is where we enter the text we are looking for. In this example, we are looking for the text 'Camera'. The second input in the dialog box is a drop down menu with formatting options. You can use a preset format or select **Custom Format**. 
+The dialog box in your assignment should be titled `Text That Contains` just like the rule we selected. The first textbox is where we enter the text we are looking for. In this example, we are looking for the text `Camera`. The second input in the dialog box is a drop down menu with formatting options. You can use a preset format or select **Custom Format**. 
 
 ![CondFormat6.png](images/formatting_options.png)
 
@@ -73,7 +73,7 @@ In your assignment, select **Custom Format**. Set the font color to automatic an
 
 ![CondFormat7.png](../2_lookup_match_if/images/CondFormat7.png)
 
-**5. Click 'OK'.** If you do not click 'OK' on all the dialog boxes, your choices may not be saved. Once you have clicked 'OK' on all the dialog boxes, the conditional formatting will be applied. Your assignment should resemble the screenshot below.
+**5. Click `OK`.** If you do not click `OK` on all the dialog boxes, your choices may not be saved. Once you have clicked `OK` on all the dialog boxes, the conditional formatting will be applied. Your assignment should resemble the screenshot below.
 
 ![CondFormat8.png](images/successful_formatting.png)
 
@@ -85,7 +85,7 @@ It is possible to highlight multiple cells at once using a single conditional fo
 2. In the ribbon, go to **Home -> Styles -> Conditional Formatting**
 3. Select the desired rule
 4. Fill out the dialog box that pops up
-5. click 'OK'
+5. click `OK`
 
 **1. Select a range of cells.** This time, we will select multiple columns as well as multiple rows. Select cells A2:F30, as shown in the screenshot below.
 
@@ -93,7 +93,7 @@ It is possible to highlight multiple cells at once using a single conditional fo
 
 **2. Go to Home -> Styles -> Conditional Formatting.** 
 
-**3. Select the desired rule.** This time, we will select 'New Rule' from the dropdown menu. A dialog box will appear.
+**3. Select the desired rule.** This time, we will select `New Rule` from the dropdown menu. A dialog box will appear.
 
 ![new_rule.png](images/new_rule.png)
 
@@ -105,15 +105,15 @@ Remember, in this example, we want to highlight the entire row if the Days Check
 
 Select the final rule type, "Use a formula to determine which cells to format". This rule name is poorly worded. We have already determined which cells will be formatted by selecting the cells in a previous step. We are actually setting a formula to determine _when_ those selected cells will be formatted.
 
-In the rule description, enter the formula as shown in the screenshot below. Any formula in Excel must start with an equals sign, so that is the first character in the formula. We are referencing F2 since the Days Checked Out data is in column F and the first row of our selected data is in row 2. We use the dollar sign before the 'F' to let Excel know that we do not want to switch columns. We do _not_ include the dollar sign before the '2' so Excel knows it can automatically change the row number to match whatever row the data is on. The rest of the equation checks if the value in the F column is greater than 7.
+In the rule description, enter the formula as shown in the screenshot below. Any formula in Excel must start with an equals sign, so that is the first character in the formula. We are referencing F2 since the Days Checked Out data is in column F and the first row of our selected data is in row 2. We use the dollar sign before the `F` to let Excel know that we do not want to switch columns. We do _not_ include the dollar sign before the `2` so Excel knows it can automatically change the row number to match whatever row the data is on. The rest of the equation checks if the value in the F column is greater than 7.
 
 If you ever have issues trying to write an equation, try searching online for a solution or reaching out to the TAs via Teams.
 
-Now, click the 'Format' button. Set the fill to yellow and leave everything else alone. 
+Now, click the `Format` button. Set the fill to yellow and leave everything else alone. 
 
 ![new_rule_dialog.png](images/new_rule_dialog.png)
 
-**5. Click 'OK' on all the dialog boxes.** Remember, clicking 'OK' is the only way to make sure your conditional formatting rule is saved. Once your done, your worksheet should now look similar to the screenshot below.
+**5. Click `OK` on all the dialog boxes.** Remember, clicking `OK` is the only way to make sure your conditional formatting rule is saved. Once your done, your worksheet should now look similar to the screenshot below.
 
 ![over_7_days.png](images/over_7_days.png)
 
@@ -130,7 +130,7 @@ W3Schools: [Conditional Formatting](https://www.w3schools.com/excel/excel_condit
 
 ### Practice on Your Own
 
-* Manage the formatting rules so highlighting 'Camera' in red is the top priority.
+* Manage the formatting rules so highlighting `Camera` in red is the top priority.
 * Using conditional formatting, highlight any ID numbers between 1000 and 2500. Set the background to orange and the text to black.
 
 Remember to save your work.
@@ -140,7 +140,7 @@ Remember to save your work.
 
 Remember how to find Rules Manager dialog box: **Home -> Styles -> Conditional Formatting -> Manage Rules**.
 
-Make sure you show formatting rules for 'This Worksheet' and not just the 'Current Selection'.
+Make sure you show formatting rules for `This Worksheet` and not just the `Current Selection`.
 
 Make sure you look at every button and try clicking on the different rules. 
 
@@ -155,7 +155,7 @@ Remember the general steps for conditional formatting:
 2. In the ribbon, go to Home -> Styles -> Conditional Formatting
 3. Select the desired rule (in this case, try **Highlight Cell Rules -> Between**)
 4. Fill out the dialog boxes
-5. click 'OK'
+5. click `OK`
 
 It is okay to search for additional tutorials online. Excel is a well-known program and there are plenty tutorials explaining how to use it. You are also welcome to reach out to the TA's via Teams.
 
@@ -175,7 +175,7 @@ To set up filtering in Excel, follow these general steps:
 2. Click **Data -> Sort & Filter -> Filter** to activate filters.
 3. Click the filter button in the header row.
 4. Fill out the dialog box.
-5. Click 'OK'.
+5. Click `OK`.
 
 We will walk through an example using your pre-class workbook.
 
@@ -202,9 +202,9 @@ Notice that activating the filters does _not_ open a dialog box. Instead, activa
 
 ![filter_menu.png](images/filter_menu.png)
 
-In filter menu, notice the list of names with all the check boxes next to them. In your workbook, uncheck '(Select All)' at the top of the list then check the name 'Jay Peralta'. 
+In filter menu, notice the list of names with all the check boxes next to them. In your workbook, uncheck `(Select All)` at the top of the list then check the name `Jay Peralta`. 
 
-**5. Click 'OK'.** Once you click 'OK' at the bottom of the filter menu, you're workbook should look similar to the screenshot below. Obviously, only items checked out by Jay Peralta are shown, but there are a couple other changes you should notice. 
+**5. Click `OK`.** Once you click `OK` at the bottom of the filter menu, you're workbook should look similar to the screenshot below. Obviously, only items checked out by Jay Peralta are shown, but there are a couple other changes you should notice. 
 
 First, the filter button in the header changed from a down arrow to a funnel icon. If the filter button ever shows something other than the default downwards triangle, then you know that some kind of filter or sorting is being applied to the data. 
 
@@ -219,7 +219,7 @@ Second, the row numbers changed color and skip some numbers. This is another ind
 
 To remove a filter from one column, click its filter button and select **Clear Filter From [Column Name]**. This will show all values for that column while retaining filters on other columns. To clear all active filters, go to the **Data** tab and select **Clear** from the Sort & Filter group.
 
-In your workbook, clear the filter in the 'Checked Out By' column. Your workbook should go back to what it was before. 
+In your workbook, clear the filter in the `Checked Out By` column. Your workbook should go back to what it was before. 
 
 ![clearing_filters.png](images/clearing_filters.png)
 
@@ -239,14 +239,14 @@ For more general help on filtering data in Excel, check out the following websit
 
 The sorting options can be found in the menu that pops up when you click the filter button in the header. 
 
-Click the filter button at the top of the 'Checked Out' column in column D, read the options, and click whichever one sorts the data from recent to oldest.
+Click the filter button at the top of the `Checked Out` column in column D, read the options, and click whichever one sorts the data from recent to oldest.
 
 </details>
 
 <details markdown="1">
 <summary><b>Hint: Filtering</b></summary>
 
-In the filter menu that pops up after clicking on the filter button in the header, there is a 'Number Filters' option. Click the 'Numbers Filters' option and another menu will appear.
+In the filter menu that pops up after clicking on the filter button in the header, there is a `Number Filters` option. Click the `Numbers Filters` option and another menu will appear.
 
 Read through that menu and click the one best suits the assignment.
 
@@ -282,28 +282,28 @@ To convert a range of data into an Excel Table, follow these steps:
 1. Select a range of cells.
 2. Select a table style: **Home -> Styles -> Format as Table -> [pick an option]**
 3. Fill out the dialog box.
-4. Select 'OK'.
+4. Select `OK`.
 
 !!! note "A Familiar Pattern"
-    By now, you should have noticed that the general steps for many things in excel are very similar. Select a cell, click a button, pick an option, click 'OK'. If you don't know how to do something, there's a good chance you can figure it out on your just by clicking through the menus and trying things out. And remember, there are countless online tutorials if you need help with something specific.
+    By now, you should have noticed that the general steps for many things in excel are very similar. Select a cell, click a button, pick an option, click `OK`. If you don't know how to do something, there's a good chance you can figure it out on your just by clicking through the menus and trying things out. And remember, there are countless online tutorials if you need help with something specific.
 
 In your workbook, we'll make make the data we've been working with so far into a table.
 
 **1. Select a range of cells.** Select A1:F30 or any one of the cells inside that range. Excel will automatically detect the surrounding data, and suggest a full range. We will double check that Excel is using the correct range in a later step.
 
-**2. Select a table style**. Go to **Home -> Styles -> Format as Table**. A drop down menu of several default table styles will appear. At the bottom of the menu are two additional options for 'New Table Style' and 'New PivotTable Style'. The 'New Table Style' option lets you make a custom option that you can save for later. We will learn what a PivotTable is in a later chapter.
+**2. Select a table style**. Go to **Home -> Styles -> Format as Table**. A drop down menu of several default table styles will appear. At the bottom of the menu are two additional options for `New Table Style` and `New PivotTable Style`. The `New Table Style` option lets you make a custom option that you can save for later. We will learn what a PivotTable is in a later chapter.
 
-In your workbook, we'll select 'Blue, Table Style Medium  2'. It's under the 'Medium' table styles, second column from the left, top row. If you hover your mouse over the options and wait a moment, a little tooltip will show the name of the style. The screenshot below shows where the style is located.
+In your workbook, we'll select `Blue, Table Style Medium  2`. It's under the `Medium` table styles, second column from the left, top row. If you hover your mouse over the options and wait a moment, a little tooltip will show the name of the style. The screenshot below shows where the style is located.
 
 ![table style menu](images/table_styles.png)
 
-**3. Fill out the dialog box.** Once you click on a style, a dialog box will appear. It should look similar to the screenshot below. This dialog box lets us A) double check that Excel is using the correct range of cells, B) name the table (make sure to _not_ use any spaces or you will get an error) and C) let excel know that we already have a header. If we uncheck the 'My table has headers' box, then Excel will create default headers for us with names like 'column 1' and 'column 2'. 
+**3. Fill out the dialog box.** Once you click on a style, a dialog box will appear. It should look similar to the screenshot below. This dialog box lets us A) double check that Excel is using the correct range of cells, B) name the table (make sure to _not_ use any spaces or you will get an error) and C) let excel know that we already have a header. If we uncheck the `My table has headers` box, then Excel will create default headers for us with names like `column 1` and `column 2`. 
 
 In your workbook, confirm that we are using the cells A1 through F30. Name your table as shown in the screenshot. 
 
 ![Creating Table dialog box](images/create_a_table.png)
 
-**4. Click 'OK'.** As always, make sure to click 'OK' on a dialog box to make sure your choices are saved and take effect.
+**4. Click `OK`.** As always, make sure to click `OK` on a dialog box to make sure your choices are saved and take effect.
 
 If you did everything correctly, you're table should look similar to the screenshot below.
 
@@ -329,13 +329,13 @@ Excel initially gives Tables names such as `Table1`. Giving a Table a meaningful
 
 A total row is a common need in tables, and Excel's automatic total row can do more than just addition. 
 
-To add a total row, select a cell in the Table and then select **Table Design -> Table Style Options -> Total Row**. A new row will appear at the bottom of the Table. If you click one of the cells in the new row, a little box with a downward facing triangle will appear to the right of the cell. Click the little box, and a dropdown menu will appear with several possible functions such as 'None', 'Average', 'Min, 'Max', and 'Count'. There is also an option to make your own function.
+To add a total row, select a cell in the Table and then select **Table Design -> Table Style Options -> Total Row**. A new row will appear at the bottom of the Table. If you click one of the cells in the new row, a little box with a downward facing triangle will appear to the right of the cell. Click the little box, and a dropdown menu will appear with several possible functions such as `None`, `Average`, `Min`, `Max`, and `Count`. There is also an option to make your own function.
 
-In your workbook, add a total row. Change the cell in the 'Days Checked Out' column from 'Sum' to 'Average'. once you're done, it should look similar to the screenshot below.
+In your workbook, add a total row. Change the cell in the `Days Checked Out` column from `Sum` to `Average`. once you're done, it should look similar to the screenshot below.
 
 ![demonstration of the total row](images/total_row.png)
 
-The total row only uses data shown by the filters. This allows you to quickly summarize data. Remove the filter on the 'Days Checked Out' Column and see how the average changes in the total row. Add the filter back by using the undo button, the keyboard shortcut **ctrl + z**, or manually recreating the number filter.
+The total row only uses data shown by the filters. This allows you to quickly summarize data. Remove the filter on the `Days Checked Out` Column and see how the average changes in the total row. Add the filter back by using the undo button, the keyboard shortcut **ctrl + z**, or manually recreating the number filter.
 
 Tables become even more useful when working with formulas. Instead of referring to a range such as `F2:F30`, a formula can refer to a named Table column, such as `EquipmentCheckout[Days Checked Out]`. These are called **structured references**. You will work with formulas in the next section.
 
@@ -360,64 +360,91 @@ A Table does not replace filtering. It organizes the data and adds filter contro
 
 In Excel, functions help users to analyze, manage, and compute data. A function is set up in three parts:
 
+1. The equals sign.
+2. The function name.
+3. The Argument (i.e. the inputs for the function).
+
 ![Screenshot 2025-01-08 221445](https://github.com/user-attachments/assets/76daef2b-be63-4f76-8bcc-cb70ebb098dc)
 
-Throughout this unit, you will learn new and useful functions. For this topic, you will focus on the most common functions for analyzing data:
+!!! note "Syntax"
+    [Syntax](https://www.merriam-webster.com/dictionary/syntax){:target="_blank"} refers to how words and sentences are structured. Excel functions have a very particular syntax, or structure. Excel functions have a name, and put their arguments inside parenthesis. Typos can lead to functions not working at all or giving you bad results. 
+
+### Common Functions
+
+Throughout this unit, you will learn new and useful functions. For this chapter, you will start with the most common functions for analyzing data:
 
 
 |      Function       | Syntax              | Purpose                                                                                                                                                |                                  Help Link                                     |
 |:-------------------:|---------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------|:------------------------------------------------------------------------------:|
-|         Sum         | =SUM(arguments)     | Adds all of the arguments together                                                                                                                     |     [SUM](https://www.w3schools.com/excel/excel_sum.php){:target="_blank"}     |
-|       Average       | =AVERAGE(arguments) | Averages arguments together                                                                                                                            | [AVERAGE](https://www.w3schools.com/excel/excel_average.php){:target="_blank"} |
-|         Max         | =MAX(arguments)     | Returns the highest number out of the arguments                                                                                                        |     [MAX](https://www.w3schools.com/excel/excel_max.php){:target="_blank"}     |
-|         Min         | =MIN(arguments)     | Returns the lowest number out of the arguments                                                                                                         |     [MIN](https://www.w3schools.com/excel/excel_min.php){:target="_blank"}     |
-| Standard Deviation  | =STDEV(arguments)   | Returns the sample standard deviation of the arguments. Use `STDEV` for the activities and homework in this topic.                                    | [STDEV](https://support.microsoft.com/en-us/excel/functions/stdev-function){:target="_blank"} |
-|        Mode         | =MODE(arguments)    | Returns the most frequently occurring number in the arguments                                                                                         |    [MODE](https://www.w3schools.com/excel/excel_mode.php){:target="_blank"}  |
-|       Median        | =MEDIAN(arguments)  | Returns the median of the arguments                                                                                                                    |  [MEDIAN](https://www.w3schools.com/excel/excel_median.php){:target="_blank"}  |
+|         Sum         | =SUM(CellRange)     | Adds all of the arguments together                                                                                                                     |     [SUM](https://www.w3schools.com/excel/excel_sum.php){:target="_blank"}     |
+|       Average       | =AVERAGE(CellRange) | Averages arguments together                                                                                                                            | [AVERAGE](https://www.w3schools.com/excel/excel_average.php){:target="_blank"} |
+|         Max         | =MAX(CellRange)     | Returns the highest number out of the arguments                                                                                                        |     [MAX](https://www.w3schools.com/excel/excel_max.php){:target="_blank"}     |
+|         Min         | =MIN(CellRange)     | Returns the lowest number out of the arguments                                                                                                         |     [MIN](https://www.w3schools.com/excel/excel_min.php){:target="_blank"}     |
+| Standard Deviation  | =STDEV(CellRange)   | Returns the sample standard deviation of the arguments. Use `STDEV` for the activities and homework in this topic.                                    | [STDEV](https://support.microsoft.com/en-us/excel/functions/stdev-function){:target="_blank"} |
+|        Mode         | =MODE(CellRange)    | Returns the most frequently occurring number in the arguments                                                                                         |    [MODE](https://www.w3schools.com/excel/excel_mode.php){:target="_blank"}  |
+|       Median        | =MEDIAN(CellRange)  | Returns the median of the arguments                                                                                                                    |  [MEDIAN](https://www.w3schools.com/excel/excel_median.php){:target="_blank"}  |
 
  
 For example, `=MODE(B2:B30)` returns the most common value in cells B2:B30, and `=STDEV(B2:B30)` returns the sample standard deviation of those values.
 
-!!! note "Optional: STDEV.S and STDEV.P"
+!!! note "STDEV vs. STDEV.S vs. STDEV.P"
     When you search for a standard deviation function in Excel, `STDEV.S` and `STDEV.P` may appear before `STDEV`. `STDEV.S` is the current function for a sample and produces the same type of result as `STDEV`. `STDEV.P` is used when the supplied data represent the entire population. For the activities and homework in this topic, use `STDEV`.
 
+In your workbook, select cell C34. Notice that cell B34 says `Min`, so we'll put the MIN function in cell C34. Use the cell range F2 through F30. It should look similar to the screenshot below.
 
-You can find more functions at W3Schools. You can also find a list of functions in Excel by going to the **Formulas** tab and selecting **Insert Function**, or by selecting the **Insert Function (fx)** button next to the formula bar. The dialog box lets you search for functions and review their arguments and descriptions.
+![Demo of the min function](images/min_function.png)
 
-### Naming a Cell
+Notice two things:
 
-A named cell gives a cell reference a meaningful name that can be used in formulas. Named cells make formulas easier to read and act as fixed references by default.
+1. The function itself appears in the **formula bar** at the top, but the calculated result shows up in the cells. 
+2. The function ignores any active filters on the table, unlike the the Total Row.
+
+For a complete list of functions in Excel, go to **Formulas -> function library -> insert function**, or click the **fx** button to the left of the formula bar. Both brings up the same dialog box which lets you search for functions and review their arguments and descriptions.
+
+### Practice on Your Own
+
+- Fill in the rest of the **Days Checked Out Statistics** area in rows 35-38 using the values in the `Days Checked Out` column. Use `STDEV` for standard deviation.
+
+When you`re done, your worksheet should look similar to the screenshot below.
+
+![Screenshot of the completed workbook](images/completed_stats.png)
+
+---
+## Naming a Cell
+
+A named cell gives a cell reference a meaningful name that can be used in formulas. Instead of having to refer to a cell as `$C$34`, we can name it something like `min_value`  and use that name inside of formulas. Named cells make formulas easier to read and act as fixed references by default.
 
 To name a cell:
 
 1. Select the cell you want to name.
 2. Click the **Name Box** to the left of the formula bar.
-3. Type a name without spaces, such as `con_fac`, and press **Enter**.
-4. Use the name in a formula. For example, `=C4*con_fac` multiplies the value in C4 by the value stored in the named cell.
+3. Type a name without spaces, such as `min_value`, and press **Enter**.
+4. Use the name in a formula. 
 
+In your workbook, name the cell C34 `min_value`. It should look similar to the screenshot below.
+
+![Example of a named cell](images/named_cell.png)
+
+
+---
 ## Freezing Rows/Columns
 
 When working with large data sets in Excel, it can be helpful to freeze certain rows or columns so that they remain visible while you scroll through the rest of the data. This is especially useful for keeping headers or labels in view while you work with the data.
+
 Use the option that matches what you want to keep visible:
 
-- To freeze the top row, select **View > Freeze Panes > Freeze Top Row**.
-- To freeze the first column, select **View > Freeze Panes > Freeze First Column**.
-- To freeze custom rows and columns, select the cell immediately below the rows and immediately to the right of the columns you want to keep visible. Then select **View > Freeze Panes > Freeze Panes**. For example, select C3 to freeze rows 1–2 and columns A–B.
+- To freeze only the top row, select **View > Freeze Panes > Freeze Top Row**.
+- To freeze only the first column, select **View > Freeze Panes > Freeze First Column**.
+- To freeze rows and columns, select the cell immediately below the rows and immediately to the right of the columns you want to keep visible. Select **View > Freeze Panes > Freeze Panes**. 
 
-Excel displays a thicker boundary between the frozen and scrolling areas. To remove the frozen panes, select **View > Freeze Panes > Unfreeze Panes**.
+Excel displays a boundary between the frozen and scrolling areas. 
 
-Freezing rows and columns can be a useful tool when working with large data sets in Excel. It allows you to keep important information in view while you work with the rest of the data. This can be useful for keeping headers or labels visible, making it easier to understand and remember the data you are working with.
+To remove the frozen panes, select **View > Freeze Panes > Unfreeze Panes**.
+
+In your workbook, select cell C2, and select the `Freeze Panes` option. Scroll around your workbook to see how freezing the panes works. Unfreeze the panes, select cell D9, and scroll around again.
+
 For more information, see [Freeze panes to lock rows and columns](https://support.microsoft.com/en-us/excel/get-started/freeze-panes-to-lock-rows-and-columns){:target="_blank"}.
 
----
-
-## Pre-Class Quiz Challenge
-
-
-7. Fill in the **Days Checked Out Statistics** area in rows 34-38 using the **Days Checked Out** values in **F2:F30**. Use `STDEV` for standard deviation.
-8. When you're finished, your spreadsheet should look something like this:
-
-![screenshot of the key](images/final_pre-class.png)
 
 ---
 
