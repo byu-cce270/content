@@ -261,7 +261,7 @@ Once you're done, your workbook should look similar to the screenshot below.
 
 ## Using Excel Tables
 
-An Excel **Table** is a range of related data that Excel manages as a single object. Although any organized group of cells may look like a table, an Excel Table includes additional tools for sorting, filtering, formatting, adding data, and working with formulas.
+An Excel **Table** is a range of related data that Excel manages as a single object. Although any organized group of cells may look like a table, an Excel Table includes **additional tools** for sorting, filtering, formatting, adding data, and working with formulas.
 
 Tables are especially useful when a data set will change over time. When you add new rows or columns next to a Table, Excel can automatically expand the Table to include the new data.
 
@@ -279,23 +279,38 @@ Some benefits of using an Excel Table include:
 
 To convert a range of data into an Excel Table, follow these steps:
 
-1. Select a cell within the data. You can also select the entire data range. For the pre-class workbook, select cells **A1:F30**.
+1. Select a range of cells.
+2. Select a table style: **Home -> Styles -> Format as Table -> [pick an option]**
+3. Fill out the dialog box.
+4. Select 'OK'.
 
-![Select the data for an Excel Table](images/TableData1.png)
+!!! note "A Familiar Pattern"
+    By now, you should have noticed that the general steps for many things in excel are very similar. Select a cell, click a button, pick an option, click 'OK'. If you don't know how to do something, there's a good chance you can figure it out on your just by clicking through the menus and trying things out. And remember, there are countless online tutorials if you need help with something specific.
 
-2. On the **Home** tab, select **Format as Table**, and then choose a Table style. In Excel for Windows, you can also use the shortcut **Ctrl + T**.
+In your workbook, we'll make make the data we've been working with so far into a table.
 
-![Choose a style from the Format as Table gallery](images/TableData2.png)
+**1. Select a range of cells.** Select A1:F30 or any one of the cells inside that range. Excel will automatically detect the surrounding data, and suggest a full range. We will double check that Excel is using the correct range in a later step.
 
-3. Excel will display the **Create Table** dialog box. Confirm that the correct cell range is shown and select **My table has headers**. This prevents Excel from replacing the existing headings with names such as Column1 and Column2.
+**2. Select a table style**. Go to **Home -> Styles -> Format as Table**. A drop down menu of several default table styles will appear. At the bottom of the menu are two additional options for 'New Table Style' and 'New PivotTable Style'. The 'New Table Style' option lets you make a custom option that you can save for later. We will learn what a PivotTable is in a later chapter.
 
-![Confirm the range and headers in the Create Table dialog box](images/TableData3.png)
+In your workbook, we'll select 'Blue, Table Style Medium  2'. It's under the 'Medium' table styles, second column from the left, top row. If you hover your mouse over the options and wait a moment, a little tooltip will show the name of the style. The screenshot below shows where the style is located.
 
-4. Select **OK**. Excel will format the data and add filter buttons to the header row.
+![table style menu](images/table_styles.png)
 
-![A completed Excel Table](images/TableData4.png)
+**3. Fill out the dialog box.** Once you click on a style, a dialog box will appear. It should look similar to the screenshot below. This dialog box lets us A) double check that Excel is using the correct range of cells, B) name the table (make sure to _not_ use any spaces or you will get an error) and C) let excel know that we already have a header. If we uncheck the 'My table has headers' box, then Excel will create default headers for us with names like 'column 1' and 'column 2'. 
 
-The filter buttons in a Table work the same way as the filters described in the previous section. You can filter by values, numbers, dates, colors, or multiple criteria. Filtering hides rows that do not meet the selected criteria; it does not delete those rows.
+In your workbook, confirm that we are using the cells A1 through F30. Name your table as shown in the screenshot. 
+
+![Creating Table dialog box](images/create_a_table.png)
+
+**4. Click 'OK'.** As always, make sure to click 'OK' on a dialog box to make sure your choices are saved and take effect.
+
+If you did everything correctly, you're table should look similar to the screenshot below.
+
+![Finished table](images/finished_table.png)
+
+!!! note "It Doesn't Look That Different"
+    If you think nothing changed, you're almost right. The table already had some formatting and we have already added the filters. The biggest change in this example is now every other row is white and every other row is light blue. Since we highlighted entire rows in yellow, the alternating colors aren't that helpful in this particular example. If we making this sheet from scratch rather than as a teaching aid, we'd probably turn our data into a table **much earlier** in the process.
 
 ### The Table Design Tab
 
@@ -308,15 +323,19 @@ When you select a cell inside a Table, Excel displays the **Table Design** tab. 
 - Resize the Table
 - Give the Table a descriptive name
 
-Excel initially gives Tables names such as `Table1`. Giving a Table a meaningful name, such as `EquipmentCheckout`, makes it easier to identify and use later.
+Excel initially gives Tables names such as `Table1`. Giving a Table a meaningful name, such as `Equipment_Checkout`, makes it easier to identify and use later.
 
 ### Using the Total Row
 
-To add a Total Row, select a cell in the Table and then select **Table Design > Total Row**. A new row will appear at the bottom of the Table. Select a cell in that row to choose a calculation such as **Sum**, **Average**, **Count**, **Minimum**, or **Maximum**.
+A total row is a common need in tables, and Excel's automatic total row can do more than just addition. 
 
-For example, the Total Row can display the average of the **Days Checked Out** column. The result updates when the Table is filtered, allowing you to summarize only the visible records.
+To add a total row, select a cell in the Table and then select **Table Design -> Table Style Options -> Total Row**. A new row will appear at the bottom of the Table. If you click one of the cells in the new row, a little box with a downward facing triangle will appear to the right of the cell. Click the little box, and a dropdown menu will appear with several possible functions such as 'None', 'Average', 'Min, 'Max', and 'Count'. There is also an option to make your own function.
 
-![A Table Total Row calculating the average Days Checked Out](images/TableData5.png)
+In your workbook, add a total row. Change the cell in the 'Days Checked Out' column from 'Sum' to 'Average'. once you're done, it should look similar to the screenshot below.
+
+![demonstration of the total row](images/total_row.png)
+
+The total row only uses data shown by the filters. This allows you to quickly summarize data. Remove the filter on the 'Days Checked Out' Column and see how the average changes in the total row. Add the filter back by using the undo button, the keyboard shortcut **ctrl + z**, or manually recreating the number filter.
 
 Tables become even more useful when working with formulas. Instead of referring to a range such as `F2:F30`, a formula can refer to a named Table column, such as `EquipmentCheckout[Days Checked Out]`. These are called **structured references**. You will work with formulas in the next section.
 
