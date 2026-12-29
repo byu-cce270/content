@@ -142,7 +142,7 @@ Remember to save your work.
 <details markdown="1">
 <summary><b>Hint: Managing Rules</b></summary>
 
-Remember how to find Rules Manager dialog box: **Home -> Styles -> Conditional Formatting -> Manage Rules**.
+Remember how to find the Rules Manager dialog box: **Home -> Styles -> Conditional Formatting -> Manage Rules**.
 
 Make sure you show formatting rules for `This Worksheet` and not just the `Current Selection`.
 
