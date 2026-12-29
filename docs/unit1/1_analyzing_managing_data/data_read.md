@@ -23,7 +23,7 @@ The excel file looks to be a record of who checked out what equipment, when, and
 
 Conditional formatting is a feature in Excel that allows you to format cells based on the content of the cell or of other cells. This can be useful when you want to highlight certain data points or make your data easier to read.
 
-There are countless applicaitons for conditional formatting in Excel. Some common uses include:
+There are countless applications for conditional formatting in Excel. Some common uses include:
 - Highlighting cells that contain certain values, text, dates, or numbers
 - Highlighting cells that are above or below a certain value
 - Highlighting cells that contain duplicate values
@@ -78,25 +78,80 @@ In your assignment, select **Custom Format**. Set the font color to automatic an
 
 ![CondFormat8.png](images/successful_formatting.png)
 
+### Formatting Multiple Cells At Once
+
+It is possible to highlight multiple cells at once using a single conditional formatting rule. We will walk through another example in your worksheet. In this example, we want to highlight any row where a piece of equipment was checked out for longer than a week. We will follow the same five general rules as before:
+
+1. Select a range of cells
+2. In the ribbon, go to **Home -> Styles -> Conditional Formatting**
+3. Select the desired rule
+4. Fill out the dialog box that pops up
+5. click 'OK'
+
+**1. Select a range of cells.** This time, we will select multiple columns as well as multiple rows. Select cells A2:F30, as shown in the screenshot below.
+
+![select_cols_and_rows.png](images/select_cols_and_rows.png)
+
+**2. Go to Home -> Styles -> Conditional Formatting.** 
+
+**3. Select the desired rule.** This time, we will select 'New Rule' from the dropdown menu. A dialog box will appear.
+
+![new_rule.png](images/new_rule.png)
+
+**4. Fill out the dialog box that pops up.** This dialog box is more complicated than the one's we've shown before, so we'll walk through it slowly. At the top, is a list of rule types. At the bottom is the rule description and formatting option. 
+
+Click through each rule type. Notice how the rule description changes based on the rule type. 
+
+Remember, in this example, we want to highlight the entire row if the Days Checked Out column, column F, is greater seven days. 
+
+Select the final rule type, "Use a formula to determine which cells to format". This rule name is poorly worded. We have already determined which cells will be formatted by selecting the cells in a previous step. We are actually setting a formula to determine _when_ those selected cells will be formatted.
+
+In the rule description, enter the formula as shown in the screenshot below. Any formula in Excel must start with an equals sign, so that is the first character in the formula. We are referencing F2 since the Days Checked Out data is in column F and the first row of our selected data is in row 2. We use the dollar sign before the 'F' to let Excel know that we do not want to switch columns. We do _not_ include the dollar sign before the '2' so Excel knows it can automatically change the row number to match whatever row the data is on. The rest of the equation checks if the value in the F column is greater than 7.
+
+If you ever have issues trying to write an equation, try searching online for a solution or reaching out to the TAs via Teams.
+
+Now, click the 'Format' button. Set the fill to yellow and leave everything else alone. 
+
+![new_rule_dialog.png](images/new_rule_dialog.png)
+
+**5. Click 'OK' on all the dialog boxes.** Remember, clicking 'OK' is the only way to make sure your conditional formatting rule is saved. Once your done, your worksheet should now look similar to the screenshot below.
+
+![over_7_days.png](images/over_7_days.png)
+
 ### Other Facts About Conditional Formatting
 
-You can add multiple conditional formatting rules to the same range. The Conditional Formatting Rules Manager lists the rules in priority order, with higher rules taking precedence when formats conflict. Lower rules may still add nonconflicting formatting unless **Stop If True** is selected for a higher rule. You can edit, delete, or reorder rules in the Rules Manager.
+You can add multiple conditional formatting rules to the same range. The Conditional Formatting Rules Manager lists the rules in priority order, with higher rules taking precedence when formats conflict. Lower rules may still add nonconflicting formatting unless **Stop If True** is selected for a higher rule. For example, you can see that the yellow highlight overrides the red highlight in your workbook.
 
-Conditional formatting rules can also be copied to other cells. Select the cells with the conditional formatting, copy them, and then use **Paste Special > Formats** on the destination cells.
+You can edit, delete, or reorder rules in the Rules Manager. You can open the Rules Manager dialog box by selecting **Home -> Styles -> Conditional Formatting -> Manage Rules**. 
+
+Conditional formatting rules can also be copied to other cells. Select the cells with the conditional formatting, copy them, and then use **Paste Special -> Formats** on the destination cells.
 
 To see more examples of conditional formatting and the different options available, check out this link from 
 W3Schools: [Conditional Formatting](https://www.w3schools.com/excel/excel_conditional_formatting.php){:target="_blank"}
 
 ### Practice Conditional Formatting
 
-Using conditional formatting, highlight any ID numbers between 1000 and 2500. Set the background to orange and the text to black.
+* Manage the formatting rules so highlighting 'Camera' in red is the top priority.
+* Using conditional formatting, highlight any ID numbers between 1000 and 2500. Set the background to orange and the text to black.
 
 Remember to save your work.
 
 <details markdown="1">
-<summary><b>Hint: Conditional Formatting</b></summary>
+<summary><b>Hint: Managing Rules</b></summary>
+
+Remember how to find Rules Manager dialog box: **Home -> Styles -> Conditional Formatting -> Manage Rules**.
+
+Make sure you show formatting rules for 'This Worksheet' and not just the 'Current Selection'.
+
+Make sure you look at every button and try clicking on the different rules. 
+
+</details>
+
+<details markdown="1">
+<summary><b>Hint: ID Numbers</b></summary>
 
 Remember the general steps for conditional formatting:
+
 1. Select the range of cells
 2. In the ribbon, go to Home -> Styles -> Conditional Formatting
 3. Select the desired rule (in this case, try **Highlight Cell Rules -> Between**)
