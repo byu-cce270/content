@@ -1,12 +1,11 @@
 # Reading: Lookups, Match, and IF Functions
 
 ---
+## Introduction
 
-Excel has many powerful functions that can automate calculations and data analysis. In this reading, we will focus on VLOOKUP, MATCH, IF, and IFS. We will also introduce HLOOKUP for awareness.
+In this chapter, we will learn about four new functions: VLOOKUP, MATCH, IF, and IFS. VLOOKUP and MATCH  are functions that allow us to look up data in other parts of the spreadsheet. IF and IFS are functions that let us create if-then scenarios inside Excel.
 
-Later in the course, you will use Goal Seek to determine the input required to produce a specified result. For now, concentrate on lookup and logical functions.
-
-If cell references are unfamiliar, review [Cells and Formulas](../../resources/excel_review/basic_excel_review.md) before continuing. That overview explains relative, absolute, mixed, and named references.
+Before moving forward, make sure you understand relative, absolute, mixed, and named cell references. If any of those are unclear to you, review [Cells and Formulas](../../resources/excel_review/basic_excel_review.md) before continuing.
 
 !!! note "Reading worksheet and range references"
     - `E6` means the cell at column E and row 6 on the current worksheet.
@@ -26,17 +25,24 @@ If cell references are unfamiliar, review [Cells and Formulas](../../resources/e
 
 The `F4` shortcut is especially useful for locking lookup ranges before filling a formula down a column.
 
+### Set Up Your Workbook
+
+First download the pre-class workbook: [Pre-Lookups-Match-IF.xlsx](Pre-Lookups-Match-IF.xlsx) Make sure to save a copy to the folder you created for this class. 
+
+Read through the workbook. There are two sheets which you can switch between at the bottom of Excel. Ask yourself the following questions:
+- What are the column names? 
+- What kind of data is in each column? 
+- What might be the purpose of this workbook?
+
 ---
 
-## VLOOKUP/HLOOKUP Functions
+## VLOOKUP and HLOOKUP Functions
 
-The VLOOKUP and HLOOKUP functions are used to find values in a lookup range. VLOOKUP searches down the first column, while HLOOKUP searches across the first row. These functions are particularly useful when you have a large dataset and need to find specific information quickly.
+The VLOOKUP and HLOOKUP functions are used to find values in a range of cells elsewhere in the workbook. VLOOKUP searches down a column, while HLOOKUP searches across a row. These functions are particularly useful when you have a large dataset and need to find specific information quickly.
 
 The syntax for the VLOOKUP function is as follows:
 
     =VLOOKUP(lookup_value, table_array, col_index_num, [range_lookup])
-
-Square brackets in function syntax identify an optional argument. They explain the function; do not type the brackets in an Excel formula.
 
 where:
 
@@ -47,65 +53,69 @@ where:
 | col_index_num  | The column number within `table_array` from which the matching value must be returned.                                     |
 | [range_lookup] | A logical value (`TRUE` or `FALSE`) that specifies whether you want VLOOKUP to find an exact match or an approximate match. |  
 
-Excel calls this argument `table_array` even when the source is an ordinary range of cells rather than a formatted Excel Table.
+Square brackets in function syntax identify an optional argument. They explain the function; **do not type the brackets** in an Excel formula.
 
-The HLOOKUP syntax is similar:
+While Excel calls the second argument `table_array`, it can use any range of cells and does not have to be a formatted table.
 
-    =HLOOKUP(lookup_value, table_array, row_index_num, [range_lookup])
+The HLOOKUP syntax is similar to VLOOKUP accept the third argument is row number instead of a column number. We will not practice HLOOKUP in this lesson, but you should recognize what it does and how it differs from VLOOKUP.
 
-HLOOKUP searches for the lookup value in the first row and returns a value from the specified row. We will not practice HLOOKUP in this lesson, but you should recognize what it does and how it differs from VLOOKUP.
+You can find more information on VLOOKUP on the [Microsoft Support Page](https://support.microsoft.com/en-us/office/vlookup-function-0bbc8083-26fe-4963-8ab8-93a18ad188a1){:target="_blank"}.
 
 ### Example of VLOOKUP
-The following workbook computes the volume and weight of a set of cylinders. The weight is computed from the volume and the unit weight. However, the unit weight depends on the material being used. Unit weights for a set of common materials are shown in a lookup range at the top:
 
-![Vlookup_Image_1.png](images/Vlookup_Image_1.png)
+In your workbook, look at the first sheet labeled `LOOKUP-MATCH`. This sheet is a list of customer orders with the service, quantity, and type. Eventually, we'll want the workbook to use the data provided in `K1:N8` to automatically calculate the quote. For simplicity, we'll ignore the `Type` column and focus only the `service` column.
 
-The objective of this example is to determine the appropriate unit weight for each cylinder and calculate the correct weight by multiplying the selected unit weight by the computed volume. We will do this by automatically selecting the correct unit weight from the list using the VLOOKUP function.
+To use a function, follow these general steps:
 
-For our case, we will use VLOOKUP to select a unit weight value from the lookup range using the user-specified material. The unit weight returned by the function is then multiplied by the volume to compute the cylinder weight as follows:
+1. Type the `equal sign`
+2. Type the name of the function
+3. Type the opening `(`
+4. Fill out the arguments (make sure to separate them with `,`)
+5. Type the closing `)`
 
-![Vlookup_Image_2.png](images/Vlookup_Image_2.png)
+#### Start the VLOOKUP function
+ 
+In cell `F2`, start typing the VLOOKUP function as shown in the screenshot below. Notice how Excel provides a tool tip listing the arguments (i.e. inputs) for the function. We can use this tool tip to guide us as we fill out the function.
 
-The first argument (`E13`) refers to the Material value on the same row and is a relative reference. The second argument (`$B$5:$C$10`) is an absolute reference to the lookup range. The `lookup_value` ("Concrete" in this case) is used to search the first column of that range. The match is found on its third row, worksheet cell `B7`. The third argument (`2`) tells VLOOKUP to return a value from the second column of the lookup range. The returned value, 150, is multiplied by the volume, 1.6, to compute the weight. The final argument should be `FALSE` because the material name requires an exact match. After filling this formula down the column, the weight values are computed as follows:
+![enter "=vlookup("](images/start_vlookup.png)
 
-![Vlookup_Image_3.png](images/Vlookup_Image_3.png)
+#### lookup_value
 
-If values in the lookup range are edited, all the weights update automatically.
+Set the lookup value to cell `B2`. Lookup_value determines what row VLOOKUP will pull data from and compares the content of `B2` to the first column of the table we'll point to in the next step.
 
-### The `range_lookup` Argument
-In the example shown in the previous section, we are doing an exact match on the lookup value in the first column. In some cases we are not looking for an exact match, but we need to find a match from a set of numerical ranges. For example, suppose that we wanted to categorize the cylinder weights using the following guidelines:
+#### table_array
 
-|         Range         |  Category   |
-|:---------------------:|:-----------:|
-|    0 ≤ wt < 1,000     | Ultra Light |
-| 1,000 ≤ wt < 2,000    |    Light    |
-| 2,000 ≤ wt < 10,000   |   Medium    |
-| 10,000 ≤ wt < 100,000 |    Heavy    |
-|     wt ≥ 100,000      | Extra Heavy |
+Set the table array to `$K$1:$N$8`. This is the table with the blue header that contains the pricing information. It is important to use the `$` when defining the table array; if you don't use the `$`, the function will break when we try to copy and paste it later.
 
-We will then add a new lookup range and an extra column as follows:
+#### col_index_num
 
-![Vlookup_Image_4.png](images/Vlookup_Image_4.png)
+Set this value to `2` for now. The column index number tells VLOOKUP which column of the table array holds the data we are looking for. Column 1 is the `service` column. Column 2 is the `Full` column. We'll explain how to automatically adjust which column to search when we discuss the MATCH function.
 
-Note that the lower-bound values in the first column of the weight-category lookup range are sorted in ascending order. This is required for an approximate lookup. Next, we enter a formula using VLOOKUP as follows:
+#### [range_lookup]
 
-![Vlookup_Image_5.png](images/Vlookup_Image_5.png)
+Set this value to `false` for now. If we set this value to `true`, VLOOKUP has permission to look for an approximate match for the lookup_value we set earlier. An approximate match works great for numbers, but it is better to specify an exact match when working with text. If you do not explicitly set this value to `false`, VLOOKUP will assume an approximate match is okay.
 
-Notice that the last argument, `range_lookup`, is `TRUE`. Excel takes the `lookup_value` (235.6 in this case) and searches the first column of the lookup range for the largest lower-bound value that is less than or equal to it. In this case, the match occurs on the first row, so the value returned from column 2 is "Ultra Light." After filling the formula down the Category column, the resulting values are as follows:
+Once you're done, it should look like the screenshot below.
 
-![Vlookup_Image_6.png](images/Vlookup_Image_6.png)
+![=VLOOKUP(B2,$K$1:$N$8,2,FALSE)](images/partial_vlookup.png)
 
-The `range_lookup` argument is optional. If it is omitted, Excel assumes `TRUE`. Omitting it when an exact match is intended can return an incorrect value. Always enter `TRUE` for an approximate lookup or `FALSE` for an exact lookup.
+**Copy and paste** cell `F2` into the rest of column F. There are two ways to do this. 
 
-Here is an extra resource for further information on VLOOKUP: [VLOOKUP](https://support.microsoft.com/en-us/office/vlookup-function-0bbc8083-26fe-4963-8ab8-93a18ad188a1){:target="_blank"}
+1. Select the cell and drag the green square in the bottom right corner down to `F25`.
+2. Copy `F2`, select cells `F3:F25` and then paste the function.
 
----
+Excel is smart enough to automatically adjust the cell references so they move with the function. If you select any of the cells in column F, you'll see that the lookup_value has changed from `B2` to `B#` to match whatever row you selected. This is why we have to use the `$` in the table array reference earlier. If we hadn't the table reference would have also moved down, breaking the function.
+
+Once you're done, it should look similar to the screenshot below.
+
+![Image of a the copied and pasted vlookup functions](images/pasted_vlookup.png)
+
 
 ## MATCH Function
 
-The MATCH function returns the position of an item in a range of cells. It is often used with VLOOKUP to find the index of a value in a row or column. MATCH can perform exact or approximate matches, depending on the `match_type` specified.
+The MATCH function returns the position of an item in a range of cells. It is often used with VLOOKUP to find the column index number. MATCH can also perform exact or approximate matches, similar to VLOOKUP, depending on the `match_type` specified.
 
-Let's first look at the syntax of the function.
+The syntax of the MATCH function is as follows:
 
     =MATCH(lookup_value, lookup_array, [match_type])
 
@@ -117,7 +127,7 @@ where:
 | lookup_array | The row or column containing the values to search. Use a cell reference or a defined name.       |
 | [match_type] | An optional parameter that specifies how Excel matches `lookup_value` in `lookup_array`.         |
 
-The `match_type` has three options, as shown below. If it is omitted, Excel uses **1**. This performs an approximate match on values sorted in ascending order and returns the position of the largest value less than or equal to `lookup_value`. A value of **-1** requires descending order and returns the position of the smallest value greater than or equal to `lookup_value`. A value of **0** requires an exact match.
+The `match_type` has three options, as shown in the table below. If it is omitted, Excel defaults to **1**. This performs an approximate match on values sorted in ascending order and returns the position of the largest value less than or equal to `lookup_value`. A value of **-1** requires descending order and returns the position of the smallest value greater than or equal to `lookup_value`. A value of **0** requires an exact match.
 
 | Match Type |        Explanation        |
 |:-----------:|:-------------------------:|
@@ -125,27 +135,77 @@ The `match_type` has three options, as shown below. If it is omitted, Excel uses
 |      0      |        Exact Match        |
 |     -1      |     Descending Order      |
 
-When paired with VLOOKUP, MATCH allows you to perform a two-dimensional lookup in a range containing both rows and columns. For example, consider the following worksheet containing average monthly temperatures in degrees Fahrenheit by elevation.
+When paired with VLOOKUP, MATCH allows you to perform a two-dimensional lookup in a range containing both rows and columns. 
 
-![match_fig1.png](images/match_fig1.png)
+You can find more information on the MATCH function on the [Microsoft Support Page](https://support.microsoft.com/en-us/office/match-function-e8dffd45-c762-47d6-bf89-533f4a37673a){:target="_blank"}.
 
-Starting at row 24, another range is listed and the objective is to fill in the **Temp** column with a formula that
-looks up the temperature corresponding to the elevation from column **C** and the month associated with the date
-provided in column **B**. This requires a double lookup. We use VLOOKUP to find the row we need based on a range lookup of elevation using the VLOOKUP function. Then, for the third argument to VLOOKUP, we need to determine which column to use based on the month desired. To find the right column based on the month, we first need to find the month label ("Jan", "Feb", etc.) from a date value. This can be accomplished using the **[TEXT](https://support.microsoft.com/en-us/office/text-function-20d5ac4d-7b94-49fd-bb38-93d29371225c){:target="_blank"}** function which takes a date as an argument and returns the month or day value depending on the format specified by the second argument as follows:
+### Example of MATCH
 
-    =TEXT(B28,"MMM")
+In your workbook, we'll go back and fix the column index number we put in the VLOOKUP function using the MATCH function. The end result is that the quote can now account for both the service and type of service in the customer order.
 
-For the values shown, the function would return "**Mar**". Then we need to use this text string to automatically find the index of the column corresponding to this month. This can be done with the MATCH function as follows:
+To use a function, follow these general steps:
 
-    =MATCH(TEXT(B28,"MMM"),$B$7:$N$7,0)
+1. Type the `equal sign`
+2. Type the name of the function
+3. Type the opening `(`
+4. Fill out the arguments (make sure to separate them with `,`)
+5. Type the closing `)`
 
-The first argument is the lookup value, the second is the row or column to search, and the third specifies the match type. A value of **0** requires an exact match. For the arguments shown, MATCH returns **4** because the selected range begins in column B and the March heading is its fourth item. That result is the correct VLOOKUP column index. We can now complete the VLOOKUP formula:
+#### Set up the MATCH function 
 
-![match_fig2.png](images/match_fig2.png)
+In cell `E2`, start the MATCH function. It should look similar to the screenshot below. Notice the tool tip that lists the arguments for the function. We'll use the tool tip to guide us as we write out the function.
 
-Note that we are using a range lookup on elevation so the last argument to VLOOKUP is **TRUE**.
+![=MATCH(](images/start_match.png)
 
-Here is an extra resource for further information on Match: [MATCH](https://support.microsoft.com/en-us/office/match-function-e8dffd45-c762-47d6-bf89-533f4a37673a){:target="_blank"}
+#### lookup_value
+
+Set this to cell `D2`, the Type column.
+
+#### lookup_array
+
+Set this to be the header of the pricing table. Make sure to include all four blue cells, and to use `$`.
+
+#### [match_type]
+
+We are working with text, so we want an exact match. Set this value to `0`.
+
+**Copy and paste** the function down to cell `E25`. 
+
+Once you're done, it should look similar to the screenshot below. Column E should only have `2`, `3`, and `4`. If it has anything else, double check that your table array is correct. These numbers refer to columns 2, 3, and 4 of the pricing table with the blue header. 
+
+![=MATCH(D2, $K$1:$N$1, 0)](images/complete_match.png)
+#### Fix the VLOOKUP function
+
+select cell `F2` again. Click into the **formula bar**. Change the col_index_num argument from `2` to `E2`. Copy and paste the updated VLOOKUP function to the rest of column F.
+
+Once you're done, your workbook should look similar to the screenshot below.
+
+![=VLOOKUP(B2,$K$1:$N$8,E2,FALSE)](images/complete_vlookup.png)
+
+### Finish the LOOKUP-MATCH sheet
+
+In your workbook, select cell `G2`. Enter the function: `=F2 * C2`. This function multiplies the calculated cost by the quantity to give a total for a quote.
+
+
+### Practice on Your Own
+
+In a real world application, we would **nest** the MATCH function inside the VLOOKUP  function. We separated the MATCH and VLOOKUP functions into separate columns in this example so you can see how each one works. To **nest** the functions means to put one inside the other. Below is a written example of a MATCH function placed inside a VLOOKUP function.
+
+`=VLOOKUP(B6, $K$1:$N$8, MATCH(D6, $K$1:$N$1, 0) ,FALSE)`
+
+In fact, it is possible to combine the functions we made in columns E, F, and G into a single formula. 
+
+In your workbook, combine all three functions from columns E, F, and G into one formula in column I. The formula should return the exact same cost as quoted in column G.
+
+<details markdown="1">
+<summary><b>Hint: Formula Syntax</b></summary>
+
+The `Quote (Challenge)` column will have the following structure:
+
+`quantity * VLOOKUP(arg, arg, MATCH(arg, arg, arg), arg)`
+
+"arg" is short for argument and represents the various inputs each function requires.
+</details>
 
 ---
 
@@ -231,20 +291,6 @@ The nested IF formula works, but IFS is often easier to read and revise when the
 
 ## Pre-Class Quiz Challenge
 
-1. First download the starter workbook: [Pre-Lookups-Match-IF.xlsx](Pre-Lookups-Match-IF.xlsx)
-    <br>Be sure to make a copy of the workbook.
-
-2. The workbook contains two worksheets: **LOOKUP-MATCH** for practicing VLOOKUP and MATCH, and **IF-IFS** for practicing IF and IFS. Take a minute to review the contents of the LOOKUP-MATCH worksheet.
-
-VLOOKUP and MATCH can be difficult at first, especially when one function is nested inside another. We will first practice each function separately and then combine them.
-
-3. In `E2`, use MATCH with an exact match (`match_type = 0`) to find the position of the service type in `D2` within the header range `$K$1:$N$1`. Fill the formula through `E25`. MATCH should return 2, 3, or 4. The dollar signs keep the header range fixed as the formula is filled; while editing the reference, you can press `F4` on Windows or `Command+T` on Mac to add them.
-
-4. In `F2`, use VLOOKUP with an exact match (`range_lookup = FALSE`) to find the cost of the service in `B2`. Use `$K$1:$N$8` as the complete lookup range and use the MATCH result in `E2` for `col_index_num`. Fill the formula through `F25`.
-
-5. In `G2`, multiply the quantity in `C2` by the cost in `F2`, then fill the formula through `G25`.
-
-6. In `I2`, try combining everything you wrote in columns E, F, and G into one formula. Fill it through `I25`. The formula should return the total cost for each service based on the service type, quantity, and cost per service.
 
 Look below for a solution to see if you did it correctly and for some hints. (Click on the **bold** words to see the hints)
 
@@ -254,13 +300,7 @@ Look below for a solution to see if you did it correctly and for some hints. (Cl
 For any customer with the Service: "Sidewalk Replacement", Quantity: "10", and Type: "Full", the cost should be $1,890. You can test this by overwriting the formulas that are randomly generated in the "Service" and "Type" columns with these values.
 </details>
 
-<details markdown="1">
-<summary><b>Hint 1: Function Syntax</b></summary>
 
-Column B - `lookup_value` for VLOOKUP
-Column C - Quantity used to calculate the total
-Column D - `lookup_value` for MATCH
-</details>
 
 <details markdown="1">
 <summary><b>Hint 2: N/A Errors</b></summary>
