@@ -198,13 +198,13 @@ In fact, it is possible to combine the functions we made in columns E, F, and G 
 In your workbook, combine all three functions from columns E, F, and G into one formula in column I. The formula should return the exact same cost as quoted in column G.
 
 <details markdown="1">
-<summary><b>Hint: Formula Syntax</b></summary>
+<summary><b>Hint: Formula Structure</b></summary>
 
 The `Quote (Challenge)` column will have the following structure:
 
-`quantity * VLOOKUP(arg, arg, MATCH(arg, arg, arg), arg)`
+`= quantity * VLOOKUP(arg, arg, MATCH(arg, arg, arg), arg)`
 
-"arg" is short for argument and represents the various inputs each function requires.
+"arg" is short for argument and represents the various inputs each function requires. You will determine which cell references or values go where.
 </details>
 
 ---
@@ -290,30 +290,6 @@ The nested IF formula works, but IFS is often easier to read and revise when the
 ---
 
 ## Pre-Class Quiz Challenge
-
-
-Look below for a solution to see if you did it correctly and for some hints. (Click on the **bold** words to see the hints)
-
-<details markdown="1">
-<summary><b>Solution</b></summary>
-
-For any customer with the Service: "Sidewalk Replacement", Quantity: "10", and Type: "Full", the cost should be $1,890. You can test this by overwriting the formulas that are randomly generated in the "Service" and "Type" columns with these values.
-</details>
-
-
-
-<details markdown="1">
-<summary><b>Hint 2: N/A Errors</b></summary>
-
-If you are getting several `#N/A` errors, check the `range_lookup` argument in VLOOKUP and the `match_type` argument in MATCH. Review the reading if needed.
-</details>
-
-<details markdown="1">
-<summary><b>Hint 3: N/A Errors Part 2</b></summary>
-  
-Use `FALSE` for `range_lookup` and `0` for `match_type`.
-</details>
-<br>
 
 Next, look at the **IF-IFS** worksheet. It is a simple grade book for a class. You will use IF and IFS to assign points, pass/fail status, and letter grades to students.
 
