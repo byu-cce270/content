@@ -186,6 +186,9 @@ Once you're done, your workbook should look similar to the screenshot below.
 
 In your workbook, select cell `G2`. Enter the function: `=F2 * C2`. This function multiplies the calculated cost by the quantity to give a total for a quote.
 
+Once you're done, it should look similar to the screenshot below.
+
+![completed Quote column](images/quote_column.png)
 
 ### Practice on Your Own
 
@@ -193,7 +196,7 @@ In a real world application, we would **nest** the MATCH function inside the VLO
 
 `=VLOOKUP(B6, $K$1:$N$8, MATCH(D6, $K$1:$N$1, 0) ,FALSE)`
 
-In fact, it is possible to combine the functions we made in columns E, F, and G into a single formula. 
+In fact, it is possible to combine all three of the functions we made in columns E, F, and G into a single formula. 
 
 In your workbook, combine all three functions from columns E, F, and G into one formula in column I. The formula should return the exact same cost as quoted in column G.
 
