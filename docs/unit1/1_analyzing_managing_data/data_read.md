@@ -417,6 +417,21 @@ When you`re done, your worksheet should look similar to the screenshot below.
 
 ![Screenshot of the completed workbook](images/completed_stats.png)
 
+
+<details markdown="1">
+<summary><b>Hint: What functions to use</b></summary>
+  
+For the remaining statistics in cells C35:C38, use the following functions:
+
+1. MAX()
+2. AVERAGE()
+3. MEDIAN()
+4. STDEV()
+
+Remember to read the spreadsheet. Make sure the function you're using aligns with the name found in cells B34:B38.
+
+</details>
+
 ---
 ## Naming a Cell
 
