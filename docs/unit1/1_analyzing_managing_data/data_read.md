@@ -293,9 +293,9 @@ To convert a range of data into an Excel Table, follow these steps:
 4. Select `OK`.
 
 !!! note "A Familiar Pattern"
-    By now, you should have noticed that the general steps for many things in excel are very similar. Select a cell, click a button, pick an option, click `OK`. If you don't know how to do something, there's a good chance you can figure it out on your just by clicking through the menus and trying things out. And remember, there are countless online tutorials if you need help with something specific.
+    By now, you should have noticed that the general steps for many things in excel are very similar. Select a cell, click a button, pick an option, click `OK`. If you don't know how to do something, there's a good chance you can figure it out on your own just by clicking through the menus and trying things out. And remember, there are countless online tutorials if you need help with something specific.
 
-In your workbook, we'll make make the data we've been working with so far into a table.
+In your workbook, we'll make the data we've been working with so far into a table.
 
 **1. Select a range of cells.** Select A1:F30 or any one of the cells inside that range. Excel will automatically detect the surrounding data, and suggest a full range. We will double check that Excel is using the correct range in a later step.
 
@@ -343,7 +343,7 @@ In your workbook, add a total row. Change the cell in the `Days Checked Out` col
 
 ![demonstration of the total row](images/total_row.png)
 
-The total row only uses data shown by the filters. This allows you to quickly summarize data. Remove the filter on the `Days Checked Out` Column and see how the average changes in the total row. Add the filter back by using the undo button, the keyboard shortcut **ctrl + z**, or manually recreating the number filter.
+The total row only uses data shown by the filters. This allows you to quickly summarize data. Remove the filter on the `Days Checked Out` column and see how the average changes in the total row. Add the filter back by using the undo button, the keyboard shortcut **ctrl + z**, or manually recreating the number filter.
 
 Tables become even more useful when working with formulas. Instead of referring to a range such as `F2:F30`, a formula can refer to a named Table column, such as `EquipmentCheckout[Days Checked Out]`. These are called **structured references**. You will work with formulas in the next section.
 
