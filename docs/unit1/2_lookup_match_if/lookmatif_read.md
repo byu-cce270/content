@@ -212,118 +212,77 @@ The `Quote (Challenge)` column will have the following structure:
 
 ---
 
-## IF/IFS Functions
+## IF and IFS Functions
 
-### IF Statements
+The **IF and IFS functions** are the if-then clauses of Excel. They can evaluate yes/no questions and give two different results based on the answer. We call these yes/no questions **logical expressions**. Instead of answering yes or no, logical expressions are either `TRUE` or `FALSE`. This binary true or false result is called a **boolean** value. 
 
-The **IF function** evaluates a logical condition and returns one value when the condition is `TRUE` and another value when it is `FALSE`. A logical condition evaluates to a Boolean value: `TRUE` or `FALSE`.
+Common yes/no questions in Excel are things like:
+
+- Does cell C3 have a value greater than 5? 
+- Is cell B2 and D2 the same value?
+- Does cell F8 contain the word 'concrete' and nothing else?
+
+These questions are then written as logical expressions like this:
+
+- C3 > 5
+- B2=D2
+- F8='concrete'
+
+!!! note "To return a value"
+    When we describe the output of a function, we will often say the function "returns" the output. The formula 3*5 returns the value 15. The MATCH function returns a column index number. We will use the term 'return' moving forward in the book.
+
+IF functions only test a **single** logical expression. IFS functions can test **many** logical expressions one after the other. While they are similar, they are _not_ interchangeable. We'll now explore the syntax of these two functions and how they are different.
 
 #### Syntax
 
-The syntax for an IF statement is as follows:
+The syntax for an **IF function** is as follows:
 
     =IF(logical_expression, value_if_true, value_if_false)
 
-An IF statement has three arguments:
+This is as simple as it gets. There is only one logical expression and only two possible outcomes. Both return values can be either words, numbers, or formulas. If value needs to be a word, make sure to put the word or phrase inside parenthesis like this: `"example"`. 
 
-- **logical_expression**: This is what is known as the conditional statement. This function can compare whether a number is greater than (**>**), less than (**<**), or if a number or text is equal to (**=**) in the given condition
-- **value_if_true**: This is a placeholder for what will be returned if the given condition is found to be true.
-- **value_if_false**: This is a placeholder for what will be returned if the given condition is found to be false.
+The syntax for an **IFS function** is as follows:
 
-#### Example Problem - IF Statement
+    =IFS(logical_test1, value_if_true1, logical_test2, value_if_true2, ...)
 
-Let's look at a simple example of an IF statement using strings. Here are a few fictional locations that have different types of material their driveways are made out of. Using an IF statement, we can quickly differentiate for specifically a concrete driveway.
+Notice that the IFS function does not have a `value_if_false` field, unlike the IF function. When a logical expression returns `TRUE`, the IFS function will return the value associated with that logical test. When a logical expression returns `FALSE`, the IFS function will move onto the next logical expression. If the IFS function goes through all of its logical expressions and none of them return true, the IFS function returns an error which shows up as `
+#N/A` in the cell. 
 
-![readingex1.png](images/readingex1.png)
+Because IFS will return an error if none of the logical expressions returns `TRUE`, sometimes it can be helpful to make the last logical expression the word `TRUE`. While it doesn't look like much of an expression, this guarantees that the IFS function will return whatever final value you provide instead of returning an error.
 
-We can write a single statement in cell C2, drag it down, and watch it populate with either a "Yes" or a "No" depending on the conditional statement we gave the function.
+!!! note "IFS returns the first TRUE result"
+    The IFS function ends as soon as it comes across the first `TRUE` logical expression. Once one of the expressions is true, all others are skipped. Pay attention to the order of your logical expressions.
 
-![readingex2.png](images/readingex2.png)
+If you have a really complicated series of yes/no questions, called a **decision tree**, you can **nest** IF and IFS functions inside one another. Long, nested formulas can be difficult to read and understand. Avoid using overly complicated single-cell formulas and instead spread the different parts over multiple cells.
 
-One more example is using a number. Using the length of a driveway, we can find which of the driveways are longer than the given distance of 75 ft.
+#### Example  - IF and IFS functions
 
-![readingex3.png](images/readingex3.png)
+In your workbook, go to the second sheet titled `IF-IFS`. It is a list of 200 imaginary students and their imaginary exams. We are going to assign them random exam scores ranging from 0 to 100 points. We will then use IF functions to determine if they passed their exam and IFS functions to determine their letter grade.
 
-Again, we can quickly populate the rest of the range by dragging the fill handle down.
+1. Use the function RANDBETWEEN to generate a random score. copy and paste the formula the formula `=RANDBETWEEN(0, 100)` from cells `D2` to `D201`. 
 
-![readingex4.png](images/readingex4.png)
+2. RANDBETWEEN generates new values whenever the workbook recalculates. To make the values static, select the generated cells (i.e. D2:D201), copy them, and use **Home -> Clipboard -> Paste  -> Paste Values -> Values**. Alternatively, you can see the Paste menu if click the clipboard icon that appears in the bottom right of the cell range once you paste the values. This will replace the formulas with their current values.
 
----
+3. In `E2`, write a simple IF formula in the Pass/Fail column. Return "Pass" for a score greater than or equal to 60 and "Fail" for a score below 60. Fill the formula through `E201`.
 
-### IFS Statements
+Your IF function should look similar to the screenshot below. Remember, the points in your workbook will be different than in the example.
 
-The **IFS function** tests multiple logical conditions in order. It is useful for assigning categories when more than two outcomes are possible.
+![Example of IF function](images/IF_function.png)
 
-#### Syntax
+4. In `F2`, use either an IFS formula to assign a letter grade based on the following thresholds. Fill the formula through `F201`.
 
-The syntax for an IFS statement is as follows:
-
-    =IFS(logical_test1, value_if_true1, [logical_test2, value_if_true2], ...)
-
-IFS requires at least one logical-test/value pair. Additional pairs can be added as needed.
-
-**Note:** More than one condition can be true, so IFS returns the value associated with the first condition that evaluates to `TRUE`. Order the conditions carefully. A final condition of `TRUE` can provide a default result.
-
-#### Example Problem - IFS Statement
-
-Using the same data as the IF example, we will categorize the driveway lengths into three tiers: short, medium, and long.
-
-![An IFS formula classifying driveway lengths as long, medium, or short](images/readingex5fixed.png)
-
-**Note:** The final condition is `TRUE`, which acts as the default. Any length that is not greater than 90 or greater than 50 is categorized as "Short," including a length of exactly 50 ft.
-
-Dragging them down, we can see the final result. Now each driveway is nicely categorized by its length.
-
-![Completed driveway-length categories produced by the IFS formula](images/readingex6.png)
-
-#### Nested IF Compared with IFS
-
-Several outcomes can also be handled by placing one IF function inside another. For example, both formulas below assign the same letter grade.
-
-Nested IF:
-
-    =IF(E2>=90,"A",IF(E2>=80,"B",IF(E2>=70,"C",IF(E2>=60,"D","F"))))
-
-IFS:
-
-    =IFS(E2>=90,"A",E2>=80,"B",E2>=70,"C",E2>=60,"D",TRUE,"F")
-
-The nested IF formula works, but IFS is often easier to read and revise when there are many outcomes. In both formulas, the conditions are ordered from the highest grade threshold to the lowest.
-
----
-
-## Pre-Class Quiz Challenge
-
-Next, look at the **IF-IFS** worksheet. It is a simple grade book for a class. You will use IF and IFS to assign points, pass/fail status, and letter grades to students.
-
-7. In `D2`, use RANDBETWEEN to give points to students randomly. Points should be between 0 and 100. Fill the formula through `D201`. RANDBETWEEN generates new values whenever the workbook recalculates. To make the values static, select the generated cells, copy them, and use Paste Special > Values. This replaces the formulas with their current values. If you need help, look at the solution below.
-
-8. In `E2`, write a simple IF formula in the Pass/Fail column. Return "Pass" for a score greater than or equal to 60 and "Fail" for a score below 60. Fill the formula through `E201`.
-
-9. In `F2`, use either a nested IF formula or an IFS formula to assign a letter grade based on the following thresholds. Fill the formula through `F201`. The IFS version is usually easier to read.
-
-| Grading Scale | Letter Grade |
+Grading Scale | Letter Grade |
 |:-------------:|:------------:|
 |   90 - 100    |      A       |
 |    80 - 89    |      B       |
 |    70 - 79    |      C       |
 |    60 - 69    |      D       |
-|     < 60      |      F       |
+|     < 60      |      F
 
-<details markdown="1">
-<summary><b>IF and IFS hint</b></summary>
+Once you're done, your workbook should look similar to the screenshot below. Remember, the points in your workbook will be different than in the example.
 
-For a nested IF, place the next IF in the `value_if_false` argument. For IFS, test the grade thresholds from highest to lowest and use `TRUE` as the final default condition.
-</details>
+![Example of IFS function](images/IFS_function.png)
 
-Look below for a solution to see if you did it correctly and for some hints. (Click on the **bold** words to see the hints)
-
-
-<details markdown="1">
-<summary><b>RANDBETWEEN Function</b></summary>
-  
-=RANDBETWEEN(0,100)
-</details>
 
 ---
 
