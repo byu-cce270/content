@@ -308,12 +308,14 @@ Grading Scale | Letter Grade |
 |    80 - 89    |      B       |
 |    70 - 79    |      C       |
 |    60 - 69    |      D       |
-|     < 60      |      F
+|     < 60      |      F       |
 
 Once you're done, your workbook should look similar to the screenshot below. Remember, the points in your workbook will be different than in the example.
 
 ![Example of IFS function](images/IFS_function.png)
 
+!!! note "More than one way to write an expression"
+    Some logical expressions can be written in different ways. The example in the screenshot uses the less intuitive `D2>89` rather than `D2>=90` to illustrate this point.
 
 ---
 
