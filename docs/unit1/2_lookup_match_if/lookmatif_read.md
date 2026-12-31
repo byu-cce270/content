@@ -210,11 +210,51 @@ The `Quote (Challenge)` column will have the following structure:
 "arg" is short for argument and represents the various inputs each function requires. You will determine which cell references or values go where.
 </details>
 
+
+---
+---
+
+RANDBETWEEN function
+---
+
+There are several functions in Excel that can generate random values. Random values can be useful in creating test data to make sure your future spreadsheets work as you think they should. We will focus only on the RANDBETWEEN function, but you can find info on [RAND](https://support.microsoft.com/en-us/excel/functions/rand-function){:target="blank"} and [RANDARRAY](https://support.microsoft.com/en-us/excel/functions/randarray-function){:target="blank") on their respective Microsoft Support page.
+
+!!! note "To return a value"
+    When we describe the output of a function, we will often say the function "returns" the output. The formula 3*5 returns the value 15. The MATCH function returns a column index number. We will use the term 'return' moving forward in the book.
+
+RANDBETWEEN returns a random integer number between and including the two values that you provide. Integers are whole numbers, so RANDBETWEEN will not generate decimals. If you need a decimal number, you can generate a large number and then divide it by 100 or 1000 to get decimal values. 
+
+The syntax for RANDBETWEEN is very simple:
+
+    =RANDBETWEEN(lowest_value, highest_value)
+
+RANDBETWEEN generates new values whenever the workbook recalculates. To make the values static (important if you want everyone that opens the workbook to see the same values), you can copy the cells, and then only paste the values they show instead of the forumlas. To do this:
+
+1. select the generated cells (i.e. D2:D201), 
+2. copy them, 
+3. and select **Home -> Clipboard -> Paste (text, not image)  -> Paste Values -> Values**. 
+
+Alternatively, you can see the paste menu if you click the clipboard icon that appears in the bottom right of the cell range once you paste the values. An example of the clipboard icon is shown in the screenshot below.
+
+![image of the clipboard icon](images/clipboard_icon.png)
+
+### Example - RANDBETWEEN
+
+In your workbook, go to the second sheet titled `IF-IFS`. It is a list of 200 imaginary students and their imaginary exams. We are going to assign them random exam scores ranging from 0 to 100 points. 
+
+Use the function RANDBETWEEN in cells `D2:D201` , i.e. the 'Points' column, to randomly assign scores from 0 to 100. Your worksheet should look similar to the screenshot below. Remember that exact values will be different in your workbook than in the example.
+
+![Example of RANDBETWEEN](images/randbetween.png)
+
+Copy cells `D2:D201` and paste only the values back. Once you're done, select one of the cells you just pasted. The formula bar should show only a integer, not the RANDBETWEEN function. Your workbook should look similar to the screenshot below. Again, the points in your workbook will be different.
+
+![Image showing only an integer in the formula bar](images/integer_only.png)
+
 ---
 
 ## IF and IFS Functions
 
-The **IF and IFS functions** are the if-then clauses of Excel. They can evaluate yes/no questions and give two different results based on the answer. We call these yes/no questions **logical expressions**. Instead of answering yes or no, logical expressions are either `TRUE` or `FALSE`. This binary true or false result is called a **boolean** value. 
+The **IF and IFS functions** are the if-then clauses of Excel. They can evaluate yes/no questions and return different results based on the answer. We call these yes/no questions **logical expressions**, or logical conditions. Instead of answering yes or no, logical expressions are either `TRUE` or `FALSE`. This binary true or false result is called a **boolean** value. 
 
 Common yes/no questions in Excel are things like:
 
@@ -227,9 +267,6 @@ These questions are then written as logical expressions like this:
 - C3 > 5
 - B2=D2
 - F8='concrete'
-
-!!! note "To return a value"
-    When we describe the output of a function, we will often say the function "returns" the output. The formula 3*5 returns the value 15. The MATCH function returns a column index number. We will use the term 'return' moving forward in the book.
 
 IF functions only test a **single** logical expression. IFS functions can test **many** logical expressions one after the other. While they are similar, they are _not_ interchangeable. We'll now explore the syntax of these two functions and how they are different.
 
@@ -253,23 +290,17 @@ Because IFS will return an error if none of the logical expressions returns `TRU
 !!! note "IFS returns the first TRUE result"
     The IFS function ends as soon as it comes across the first `TRUE` logical expression. Once one of the expressions is true, all others are skipped. Pay attention to the order of your logical expressions.
 
-If you have a really complicated series of yes/no questions, called a **decision tree**, you can **nest** IF and IFS functions inside one another. Long, nested formulas can be difficult to read and understand. Avoid using overly complicated single-cell formulas and instead spread the different parts over multiple cells.
+If you have a really complicated series of yes/no questions, called a **decision tree**, you can **nest** IF and IFS functions inside one another. Long, nested formulas can be difficult to read and understand. Avoid using overly complicated single-cell formulas. Instead, spread the different parts of the formula over multiple cells.
 
 #### Example  - IF and IFS functions
 
-In your workbook, go to the second sheet titled `IF-IFS`. It is a list of 200 imaginary students and their imaginary exams. We are going to assign them random exam scores ranging from 0 to 100 points. We will then use IF functions to determine if they passed their exam and IFS functions to determine their letter grade.
+In your workbook, we will use IF functions to determine if students passed their exam and IFS functions to determine their letter grade.
 
-1. Use the function RANDBETWEEN to generate a random score. copy and paste the formula the formula `=RANDBETWEEN(0, 100)` from cells `D2` to `D201`. 
-
-2. RANDBETWEEN generates new values whenever the workbook recalculates. To make the values static, select the generated cells (i.e. D2:D201), copy them, and use **Home -> Clipboard -> Paste  -> Paste Values -> Values**. Alternatively, you can see the Paste menu if click the clipboard icon that appears in the bottom right of the cell range once you paste the values. This will replace the formulas with their current values.
-
-3. In `E2`, write a simple IF formula in the Pass/Fail column. Return "Pass" for a score greater than or equal to 60 and "Fail" for a score below 60. Fill the formula through `E201`.
-
-Your IF function should look similar to the screenshot below. Remember, the points in your workbook will be different than in the example.
+In `E2`, write a simple IF formula in the Pass/Fail column. Return "Pass" for a score greater than or equal to 60 and "Fail" for a score below 60. Fill the formula through `E201`. Your IF function should look similar to the screenshot below. Remember, the points in your workbook will be different than in the example.
 
 ![Example of IF function](images/IF_function.png)
 
-4. In `F2`, use either an IFS formula to assign a letter grade based on the following thresholds. Fill the formula through `F201`.
+In `F2`, use either an IFS formula to assign a letter grade based on the thresholds in the table below. Fill the formula through `F201`.
 
 Grading Scale | Letter Grade |
 |:-------------:|:------------:|
