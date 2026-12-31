@@ -310,7 +310,7 @@ Grading Scale | Letter Grade |
 |    60 - 69    |      D       |
 |     < 60      |      F       |
 
-Once you're done, your workbook should look similar to the screenshot below. Remember, the points in your workbook will be different than in the example.
+Once you're done, your workbook should look similar to the screenshot below. Notice how the last logical expression is set to `TRUE` rather than testing for a particular point value. Why is that? Remember, the points in your workbook will be different than in the example.
 
 ![Example of IFS function](images/IFS_function.png)
 
