@@ -1,15 +1,22 @@
-# Reading: PivotTables, Goal Seek, and Data Validation
+# Reading: Data Validation, PivotTables, and Goal Seek
 
 ---
 
 !!! note "Excel reference refresher"
       Review [Cells and Formulas](../../resources/excel_review/basic_excel_review.md) if you need a reminder about worksheets, ranges, relative and absolute references, or named references. For example, `Data!A1:P1001` means cells `A1` through `P1001` on the **Data** worksheet. Excel may display this as `Data!$A$1:$P$1001`; the dollar signs make the range absolute but do not identify different cells.
 
+## Set Up the Pre-Class Workbook
+
+Here is a link for the pre-class starter workbook: [Pre-Pivot-GoalSeek-DataV.xlsx](Pre-Pivot-GoalSeek-DataV.xlsx). Make sure to save it to the folder you created for the class. Look through it and see what is inside it. The PivotTable and Fishing sheets are mostly empty. We'll explain their purpose later in the chapter.
+
+
 ## Data Validation
 
-Data Validation controls what users may enter in a cell. For example, it can require a positive number, a date within a specified range, or an item from a list. Validation helps prevent entry errors; filtering only changes which existing rows are visible.
+As you've seen, Excel can be used to make all sorts of forms and calculators. However, if you put the wrong information into a cell, it can break the functionality of a worksheet. If you misspell an employee's name, filters won't work properly. If you put text where the worksheet is expecting a number, it can cause errors in future calculations. To prevent these kind of errors, we can use a tool in Excel called Data Validation. 
 
-To add Data Validation:
+Data validation is a tool in Excel that allows us to control what kind of information is put into a cell and create error messages if the wrong kind of information is used. Data validation has several options ranging from only allowing whole numbers to only accepting one item from a list of choices. We'll explore a couple options in the pre-class workbook. For additional examples, see Microsoft's [Apply data validation to cells](https://support.microsoft.com/en-us/office/apply-data-validation-to-cells-29fecbcc-d1b9-42c1-9d76-eff3ce5f7249){:target="_blank"}.
+
+To add Data Validation, follow the steps below:
 
 1. Select the cells to validate.
 2. Select **Data > Data Validation**.
@@ -18,24 +25,64 @@ To add Data Validation:
 5. Optional: use **Error Alert** to stop an invalid entry or warn the user about it.
 6. Select **OK**.
 
-!!! Note
-      A cell normally has one Data Validation rule. When an input must satisfy several conditions, a **Custom** validation formula can combine them. For example, a custom formula could require a value to be both numeric and positive.
 
 ---
 
-### Dropdown
+### Data Validation - Dropdown List
 
-Use a list when entries must come from a set of allowed choices. In **Data Validation**, select **List** and identify the source. The source can be typed choices or, preferably, a range of cells containing the allowed values. The example below accepts values from a drop-down list.
+Use a dropdown list if a cell should only have one of finite list of choice. A finite list could be anything such as a list of names, objects, or settings options. In your workbook, we'll use a list of dog breeds.
+
+In your workbook, on the sheet `Dogshow`, you will see a table listing names of competing dogs, their breed, and the score from each of three judges. We are going to use data validation to make sure each dog's breed is entered correctly.
+
+Select cells `C6:C23`. Select **Data -> Data Tools -> Data Validation**. A dialog box will appear. See the screenshot below to visualize where all the buttons are. The screenshot was taken when Excel was only taking up half a screen. If you have Excel full screened, the ribbon will look slightly different.
+
+![path to Data Validation](datav_images/datav_path.png)
+
+ In **Data Validation dialog box**, select **List** from the allowable options. Notice how the other options in the dialog box change. Make sure the `Ignore blank` and `in-cell dropdown` options are checked. The source textbox is where you give Excel the list of options. While you can type the options manually, as shown in the screenshot below, it is much easier to select a range of cells with the list of options. 
 
 ![datavdropdown.png](datav_images/datavdropdown.png)
 
-### Dates
+Click inside the textbox under `Source`. Then use your mouse to select cells `J5` through `J16`. You can also type the cell range manually, but remember to include the `$` and the `=` at the beginning. Once you're done, it should look similar to the screenshot below. Click `OK`.
 
-Date validation can limit entries to dates before, after, or between specified dates. The example below allows only dates from June 1 through June 30, 2021.
+![completed dialog box](datav_images/list_dialog_box.png)
 
-![datavdates.png](datav_images/datavdates.png)
+We can now fill out each participant's breed. Click each cell in the `Breed` column. A little grey box will appear to the right of the cell with a down arrow inside of it. Click the box and select a breed from the list that appears. Make sure to fill out the entire `Breed` column. Your workbook should look similar to the screenshot below.
 
-For additional examples, see Microsoft's [Apply data validation to cells](https://support.microsoft.com/en-us/office/apply-data-validation-to-cells-29fecbcc-d1b9-42c1-9d76-eff3ce5f7249){:target="_blank"}.
+![Dropdown list](datav_images/dropdown_list.png)
+
+### Data Validation - Whole Numbers
+
+In your workbook, select the cells where judges can put in their scores, cells `D6:F23`. Select data validation as before (**Data -> Data Tools -> Data Validation**). In the dialog box, click through all the options listed under `Allow:` and watch how the rest of the dialog box changes. Notice that the options for `Whole number`, `Decimal`, `Date`, `Time`, and `Text length` are identical and intuitive. There is a **Data** field that lets you choose options like `greater than`, `between`, or `less than`. There are then one or two more fields to enter the required values.
+
+In your workbook, we will select **Whole number** but know that the steps for the other allowable data types is very similar. Limit the judges' scores to whole numbers `between` 0 and 10.
+
+!!! Note "Custom Data Validation"
+      A cell normally has one Data Validation rule. When an input must satisfy several conditions, a **Custom** validation formula can combine them. For example, a custom formula could require a value to be both numeric and positive.
+
+### Practice On Your Own
+
+Finish filling out the `Dogshow` sheet in your workbook by doing the following: 
+
+- Use Data Validation to limit the winners (`C28:C30`) to the participant names found in cells `C6` through `C23`.
+- Use the RANDBETWEEN function to generate random judges' scores. Make the scores static just like you did in the previous pre-class assignment.
+- Use the SUM function to find each dog's total score.
+- Manually select 1st, 2nd, and 3rd place winners and their scores. (you may need to adjust the randomized scores to break any ties)
+
+!!! note "The Sky's the limit"
+    There is definitely a way to use the various functions we've covered so far to automatically determine the three winning dogs. Such a formula requires more effort to setup than it's worth and is _not_ required for this assignment. Conditional Formatting, however, will make it easier to find the top 3 dogs and is easy to set up. Conditional Formatting is not required.
+
+<details markdown="1">
+<summary><b>Hint: Conditional Formatting</b></summary>
+
+You can use Conditional Formatting to highlight the top three scores. 
+
+Go to **Home -> Styles -> Conditional Formatting -> Top/Bottom Rules -> Top 10 Items**. Fill out the dialog to only highlight the top 3.
+</details>
+
+Once done, you're workbook should look similar to the screenshot below.
+
+![Screenshot of a completed Dogshow](datav_images/complete_dogshow.png)
+
 
 ---
 
@@ -145,7 +192,6 @@ Goal Seek repeatedly tests input values until the formula result is sufficiently
 
 ## Pre-Class Quiz Challenge
 
-Here is a link for the pre-class starter workbook: [Pre-Pivot-GoalSeek-DataV.xlsx](Pre-Pivot-GoalSeek-DataV.xlsx)
 
 The `Reg_sales_data` worksheet contains the regional sales dataset used in the PivotTable example above. The workbook also includes the Data Validation and Goal Seek exercises below.
 
